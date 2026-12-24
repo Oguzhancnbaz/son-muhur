@@ -1,0 +1,2184 @@
+{
+  "tag": "v91",
+  "timestamp": "2026-12-22T16:20:14.493Z",
+  "elapsedSec": 201.16,
+  "totalRuns": 10080,
+  "stagesTested": 84,
+  "profiles": 10,
+  "seedsPerPair": 12,
+  "globalWinRate": 76.67,
+  "treasureCatchPct": 98.6,
+  "totalEventsResolved": 15463,
+  "totalElitesKilled": 298912,
+  "damageSharePct": {
+    "tower": 78.26,
+    "element": 16.28,
+    "fusion": 1.06,
+    "spec": 3.07,
+    "shrine": 1.33
+  },
+  "byRealm": {
+    "r1": {
+      "runs": 1440,
+      "winRate": 99.9,
+      "avgWave": 9.75,
+      "avgSec": 190.7,
+      "crPerMin": 94.4,
+      "star1Pct": 99.9,
+      "star2Pct": 76.1,
+      "star3Pct": 87.4,
+      "threeStarPct": 63.5,
+      "avgBossKillSec": 6,
+      "avgFusions": 0.41,
+      "avgRelics": 1,
+      "treasureCatchPct": 97
+    },
+    "r2": {
+      "runs": 1440,
+      "winRate": 91.5,
+      "avgWave": 10.51,
+      "avgSec": 199.2,
+      "crPerMin": 101.9,
+      "star1Pct": 91.5,
+      "star2Pct": 75.7,
+      "star3Pct": 83.5,
+      "threeStarPct": 68.1,
+      "avgBossKillSec": 7.5,
+      "avgFusions": 0.5,
+      "avgRelics": 1,
+      "treasureCatchPct": 95.2
+    },
+    "r3": {
+      "runs": 1440,
+      "winRate": 67.6,
+      "avgWave": 8.66,
+      "avgSec": 169.5,
+      "crPerMin": 116.5,
+      "star1Pct": 67.6,
+      "star2Pct": 51.7,
+      "star3Pct": 61,
+      "threeStarPct": 45.1,
+      "avgBossKillSec": 5.3,
+      "avgFusions": 0.4,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 98.1
+    },
+    "r4": {
+      "runs": 1440,
+      "winRate": 83,
+      "avgWave": 10.4,
+      "avgSec": 196.7,
+      "crPerMin": 135.6,
+      "star1Pct": 83,
+      "star2Pct": 63.1,
+      "star3Pct": 64.1,
+      "threeStarPct": 48.4,
+      "avgBossKillSec": 4.3,
+      "avgFusions": 0.53,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r5": {
+      "runs": 1440,
+      "winRate": 76.2,
+      "avgWave": 10.23,
+      "avgSec": 191.7,
+      "crPerMin": 149.4,
+      "star1Pct": 76.2,
+      "star2Pct": 59.6,
+      "star3Pct": 67,
+      "threeStarPct": 50.4,
+      "avgBossKillSec": 5.1,
+      "avgFusions": 0.55,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r6": {
+      "runs": 1440,
+      "winRate": 68.8,
+      "avgWave": 9.49,
+      "avgSec": 175,
+      "crPerMin": 181.5,
+      "star1Pct": 68.8,
+      "star2Pct": 52.2,
+      "star3Pct": 54.6,
+      "threeStarPct": 40.3,
+      "avgBossKillSec": 5.3,
+      "avgFusions": 0.51,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r7": {
+      "runs": 1440,
+      "winRate": 49.8,
+      "avgWave": 7.46,
+      "avgSec": 140.8,
+      "crPerMin": 206,
+      "star1Pct": 49.8,
+      "star2Pct": 35.6,
+      "star3Pct": 49.3,
+      "threeStarPct": 35.1,
+      "avgBossKillSec": 5.5,
+      "avgFusions": 0.34,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 99.9
+    }
+  },
+  "byProfile": {
+    "beginner": {
+      "runs": 1008,
+      "winRate": 26.1,
+      "avgWave": 3.5,
+      "avgSec": 64.8,
+      "crPerMin": 72.5,
+      "star1Pct": 26.1,
+      "star2Pct": 18.3,
+      "star3Pct": 23.4,
+      "threeStarPct": 15.6,
+      "avgBossKillSec": 7.7,
+      "avgFusions": 0.1,
+      "avgRelics": 0,
+      "treasureCatchPct": 93.2
+    },
+    "random": {
+      "runs": 1008,
+      "winRate": 43.8,
+      "avgWave": 5.35,
+      "avgSec": 101,
+      "crPerMin": 90.3,
+      "star1Pct": 43.8,
+      "star2Pct": 30.2,
+      "star3Pct": 40.4,
+      "threeStarPct": 27,
+      "avgBossKillSec": 6.4,
+      "avgFusions": 0.2,
+      "avgRelics": 0,
+      "treasureCatchPct": 97.4
+    },
+    "offense": {
+      "runs": 1008,
+      "winRate": 87.7,
+      "avgWave": 10.8,
+      "avgSec": 206.8,
+      "crPerMin": 132.5,
+      "star1Pct": 87.7,
+      "star2Pct": 57,
+      "star3Pct": 72.6,
+      "threeStarPct": 44.3,
+      "avgBossKillSec": 5.1,
+      "avgFusions": 0.36,
+      "avgRelics": 2.14,
+      "treasureCatchPct": 98.1
+    },
+    "defense": {
+      "runs": 1008,
+      "winRate": 82.6,
+      "avgWave": 10.1,
+      "avgSec": 201.7,
+      "crPerMin": 119.9,
+      "star1Pct": 82.6,
+      "star2Pct": 62,
+      "star3Pct": 71.2,
+      "threeStarPct": 51.6,
+      "avgBossKillSec": 8,
+      "avgFusions": 0.41,
+      "avgRelics": 2.14,
+      "treasureCatchPct": 98.4
+    },
+    "economy": {
+      "runs": 1008,
+      "winRate": 89.4,
+      "avgWave": 11.2,
+      "avgSec": 212.1,
+      "crPerMin": 147.3,
+      "star1Pct": 89.4,
+      "star2Pct": 58.7,
+      "star3Pct": 76.7,
+      "threeStarPct": 47.6,
+      "avgBossKillSec": 4.8,
+      "avgFusions": 0.65,
+      "avgRelics": 2.14,
+      "treasureCatchPct": 98.9
+    },
+    "crit": {
+      "runs": 1008,
+      "winRate": 84.6,
+      "avgWave": 10.34,
+      "avgSec": 198.3,
+      "crPerMin": 128.8,
+      "star1Pct": 84.6,
+      "star2Pct": 55.4,
+      "star3Pct": 69.4,
+      "threeStarPct": 42.3,
+      "avgBossKillSec": 5,
+      "avgFusions": 0.34,
+      "avgRelics": 2.14,
+      "treasureCatchPct": 98.1
+    },
+    "shrine_master": {
+      "runs": 1008,
+      "winRate": 85.6,
+      "avgWave": 10.46,
+      "avgSec": 198.6,
+      "crPerMin": 131.7,
+      "star1Pct": 85.6,
+      "star2Pct": 72.4,
+      "star3Pct": 77.1,
+      "threeStarPct": 64.1,
+      "avgBossKillSec": 7.2,
+      "avgFusions": 0.78,
+      "avgRelics": 2.14,
+      "treasureCatchPct": 99.5
+    },
+    "fusion": {
+      "runs": 1008,
+      "winRate": 86.2,
+      "avgWave": 10.56,
+      "avgSec": 201.1,
+      "crPerMin": 132,
+      "star1Pct": 86.2,
+      "star2Pct": 72.5,
+      "star3Pct": 76.2,
+      "threeStarPct": 63.2,
+      "avgBossKillSec": 5.6,
+      "avgFusions": 0.67,
+      "avgRelics": 2.14,
+      "treasureCatchPct": 98.9
+    },
+    "optimized": {
+      "runs": 1008,
+      "winRate": 89.4,
+      "avgWave": 11.16,
+      "avgSec": 211.8,
+      "crPerMin": 136.5,
+      "star1Pct": 89.4,
+      "star2Pct": 81.9,
+      "star3Pct": 79.4,
+      "threeStarPct": 72.8,
+      "avgBossKillSec": 5.7,
+      "avgFusions": 0.55,
+      "avgRelics": 2.14,
+      "treasureCatchPct": 98.9
+    },
+    "maxed": {
+      "runs": 1008,
+      "winRate": 91.2,
+      "avgWave": 11.55,
+      "avgSec": 208.9,
+      "crPerMin": 215.2,
+      "star1Pct": 91.2,
+      "star2Pct": 82.9,
+      "star3Pct": 80.5,
+      "threeStarPct": 72.9,
+      "avgBossKillSec": 3.4,
+      "avgFusions": 0.57,
+      "avgRelics": 3,
+      "treasureCatchPct": 99.8
+    }
+  },
+  "bySpec": {
+    "alchemist": {
+      "runs": 1164,
+      "winRate": 97.9
+    },
+    "executioner": {
+      "runs": 2076,
+      "winRate": 97.7
+    },
+    "soulbinder": {
+      "runs": 766,
+      "winRate": 98.4
+    },
+    "chronomancer": {
+      "runs": 766,
+      "winRate": 99
+    },
+    "guardian": {
+      "runs": 931,
+      "winRate": 98.9
+    },
+    "stormcaller": {
+      "runs": 2176,
+      "winRate": 97.7
+    }
+  },
+  "byModifier": {
+    "obsidian_resonance": {
+      "runs": 360,
+      "winRate": 99.7,
+      "avgWave": 11.33
+    },
+    "iron_phalanx": {
+      "runs": 600,
+      "winRate": 83.7,
+      "avgWave": 9.24
+    },
+    "double_elite": {
+      "runs": 1080,
+      "winRate": 80.6,
+      "avgWave": 10.99
+    },
+    "dark_mist": {
+      "runs": 480,
+      "winRate": 92.5,
+      "avgWave": 9.7
+    },
+    "rapid_march": {
+      "runs": 480,
+      "winRate": 96.7,
+      "avgWave": 9.45
+    },
+    "gold_rain": {
+      "runs": 960,
+      "winRate": 89.2,
+      "avgWave": 9.98
+    },
+    "blood_moon": {
+      "runs": 960,
+      "winRate": 76.5,
+      "avgWave": 9.91
+    },
+    "mana_storm": {
+      "runs": 960,
+      "winRate": 62,
+      "avgWave": 9.75
+    },
+    "crystal_surge": {
+      "runs": 960,
+      "winRate": 69.3,
+      "avgWave": 9.44
+    },
+    "toxic_spores": {
+      "runs": 720,
+      "winRate": 98.1,
+      "avgWave": 11.71
+    },
+    "sacred_grounds": {
+      "runs": 240,
+      "winRate": 97.9,
+      "avgWave": 13
+    },
+    "silent_shrines": {
+      "runs": 360,
+      "winRate": 89.4,
+      "avgWave": 10.17
+    },
+    "arcane_frenzy": {
+      "runs": 600,
+      "winRate": 79,
+      "avgWave": 9.29
+    },
+    "mirror_foes": {
+      "runs": 840,
+      "winRate": 1.5,
+      "avgWave": 2.26
+    },
+    "shrine_blessing": {
+      "runs": 360,
+      "winRate": 34.2,
+      "avgWave": 5.14
+    },
+    "bounty_hunt": {
+      "runs": 840,
+      "winRate": 73.6,
+      "avgWave": 10.81
+    },
+    "frost_armor": {
+      "runs": 480,
+      "winRate": 76.9,
+      "avgWave": 8.94
+    },
+    "ice_age": {
+      "runs": 600,
+      "winRate": 66.2,
+      "avgWave": 9.47
+    },
+    "time_fracture": {
+      "runs": 960,
+      "winRate": 85.6,
+      "avgWave": 10.2
+    },
+    "ember_heat": {
+      "runs": 960,
+      "winRate": 82.8,
+      "avgWave": 10.35
+    },
+    "volcanic_eruption": {
+      "runs": 600,
+      "winRate": 80.7,
+      "avgWave": 11.38
+    },
+    "glass_battlefield": {
+      "runs": 240,
+      "winRate": 91.3,
+      "avgWave": 10.63
+    },
+    "clockwork_overdrive": {
+      "runs": 840,
+      "winRate": 71.1,
+      "avgWave": 10.17
+    },
+    "void_warp": {
+      "runs": 720,
+      "winRate": 55,
+      "avgWave": 8.39
+    },
+    "chaotic_portals": {
+      "runs": 840,
+      "winRate": 70.1,
+      "avgWave": 10.22
+    },
+    "seal_convergence": {
+      "runs": 600,
+      "winRate": 31.2,
+      "avgWave": 6.47
+    }
+  },
+  "byRelic": {
+    "obsidian_prism": {
+      "runs": 4176,
+      "winRate": 87.8
+    },
+    "ruin_bulwark": {
+      "runs": 1008,
+      "winRate": 82.6
+    },
+    "merchant_seal": {
+      "runs": 1008,
+      "winRate": 89.4
+    },
+    "shrine_bell": {
+      "runs": 1008,
+      "winRate": 85.6
+    },
+    "final_seal_crown": {
+      "runs": 1008,
+      "winRate": 91.2
+    },
+    "brass_repeater": {
+      "runs": 1440,
+      "winRate": 88.9
+    },
+    "void_lens": {
+      "runs": 1296,
+      "winRate": 85.7
+    },
+    "viper_fang": {
+      "runs": 1152,
+      "winRate": 84.2
+    },
+    "frost_aegis": {
+      "runs": 720,
+      "winRate": 77.4
+    },
+    "guild_ledger": {
+      "runs": 1440,
+      "winRate": 86.8
+    },
+    "glacier_lance": {
+      "runs": 720,
+      "winRate": 80.1
+    },
+    "horizon_astrolabe": {
+      "runs": 720,
+      "winRate": 81.5
+    },
+    "ember_core": {
+      "runs": 1296,
+      "winRate": 85.2
+    },
+    "eclipse_blade": {
+      "runs": 288,
+      "winRate": 76.7
+    },
+    "fever_conduit": {
+      "runs": 576,
+      "winRate": 68.9
+    },
+    "sanctuary_heart": {
+      "runs": 144,
+      "winRate": 38.2
+    },
+    "astral_vault": {
+      "runs": 144,
+      "winRate": 75.7
+    }
+  },
+  "starReachability": {
+    "mainStarsReachable": 199,
+    "mainTotal": 210,
+    "secretStarsReachable": 36,
+    "secretTotal": 42
+  },
+  "goldLimitStages": [
+    {
+      "id": "r1_s07",
+      "name": "Sisli Siperler",
+      "star": 2,
+      "target": 450,
+      "hitPct": 100,
+      "optHitPct": 100,
+      "winPct": 100
+    },
+    {
+      "id": "r2_s09",
+      "name": "Soluyan Orman",
+      "star": 2,
+      "target": 700,
+      "hitPct": 99.2,
+      "optHitPct": 100,
+      "winPct": 99.2
+    },
+    {
+      "id": "r3_s07",
+      "name": "Kuzey Cephaneliği",
+      "star": 2,
+      "target": 900,
+      "hitPct": 83.3,
+      "optHitPct": 100,
+      "winPct": 83.3
+    },
+    {
+      "id": "r4_s04",
+      "name": "Dökümhane Avlusu",
+      "star": 2,
+      "target": 1100,
+      "hitPct": 83.3,
+      "optHitPct": 100,
+      "winPct": 83.3
+    },
+    {
+      "id": "r5_s06",
+      "name": "Sessiz Dişli Odası",
+      "star": 2,
+      "target": 1350,
+      "hitPct": 87.5,
+      "optHitPct": 100,
+      "winPct": 87.5
+    },
+    {
+      "id": "r6_s07",
+      "name": "Astral Hazine Yarığı",
+      "star": 2,
+      "target": 1600,
+      "hitPct": 80,
+      "optHitPct": 100,
+      "winPct": 80
+    },
+    {
+      "id": "r7_s07",
+      "name": "Yakınsama Hazinesi",
+      "star": 2,
+      "target": 2000,
+      "hitPct": 80,
+      "optHitPct": 100,
+      "winPct": 80
+    },
+    {
+      "id": "r1_x01",
+      "name": "Gizli Mahzen: Altın Damarı",
+      "star": 2,
+      "target": 750,
+      "hitPct": 100,
+      "optHitPct": 100,
+      "winPct": 100
+    },
+    {
+      "id": "r3_x02",
+      "name": "Kuzey Lonca Kasası",
+      "star": 2,
+      "target": 1150,
+      "hitPct": 53.3,
+      "optHitPct": 100,
+      "winPct": 53.3
+    }
+  ],
+  "topCards": [
+    {
+      "id": 24,
+      "name": "Çifte atış",
+      "count": 1772
+    },
+    {
+      "id": 26,
+      "name": "Kara delik",
+      "count": 1692
+    },
+    {
+      "id": 30,
+      "name": "Sunak Nabzı",
+      "count": 1622
+    },
+    {
+      "id": 39,
+      "name": "Taşkınlık Çekirdeği",
+      "count": 1601
+    },
+    {
+      "id": 10,
+      "name": "İnfaz",
+      "count": 1516
+    },
+    {
+      "id": 29,
+      "name": "Üç diş",
+      "count": 1473
+    },
+    {
+      "id": 28,
+      "name": "Kıyamet",
+      "count": 1394
+    },
+    {
+      "id": 38,
+      "name": "Altın Hırsı",
+      "count": 1364
+    },
+    {
+      "id": 3,
+      "name": "Şans taşı",
+      "count": 1337
+    },
+    {
+      "id": 0,
+      "name": "Keskin uç",
+      "count": 1275
+    },
+    {
+      "id": 7,
+      "name": "Akıntı",
+      "count": 1251
+    },
+    {
+      "id": 25,
+      "name": "Zaman bükülmesi",
+      "count": 1158
+    },
+    {
+      "id": 35,
+      "name": "Mühür Kırıcı",
+      "count": 1154
+    },
+    {
+      "id": 5,
+      "name": "Tüccar",
+      "count": 1142
+    },
+    {
+      "id": 4,
+      "name": "Çelik kalp",
+      "count": 1104
+    }
+  ],
+  "fusionActivations": [
+    {
+      "id": "golden_apocalypse",
+      "count": 795,
+      "pctOfRuns": 7.89
+    },
+    {
+      "id": "soul_legion",
+      "count": 602,
+      "pctOfRuns": 5.97
+    },
+    {
+      "id": "inferno_plague",
+      "count": 552,
+      "pctOfRuns": 5.48
+    },
+    {
+      "id": "bullet_tempest",
+      "count": 539,
+      "pctOfRuns": 5.35
+    },
+    {
+      "id": "supernova",
+      "count": 511,
+      "pctOfRuns": 5.07
+    },
+    {
+      "id": "polar_storm",
+      "count": 461,
+      "pctOfRuns": 4.57
+    },
+    {
+      "id": "eternal_echo",
+      "count": 456,
+      "pctOfRuns": 4.52
+    },
+    {
+      "id": "mirror_citadel",
+      "count": 325,
+      "pctOfRuns": 3.22
+    },
+    {
+      "id": "crimson_harvest",
+      "count": 222,
+      "pctOfRuns": 2.2
+    },
+    {
+      "id": "godspear",
+      "count": 207,
+      "pctOfRuns": 2.05
+    }
+  ],
+  "flags": {
+    "tooHard": [
+      {
+        "id": "r2_s07",
+        "name": "Dikenli Geçit",
+        "optWinPct": 0,
+        "maxWinPct": 91.7
+      },
+      {
+        "id": "r3_s06",
+        "name": "Donmuş Aynalar",
+        "optWinPct": 0,
+        "maxWinPct": 8.3
+      },
+      {
+        "id": "r5_s04",
+        "name": "Yansıma Laboratuvarı",
+        "optWinPct": 0,
+        "maxWinPct": 0
+      },
+      {
+        "id": "r6_s03",
+        "name": "Yıldız Aynası",
+        "optWinPct": 0,
+        "maxWinPct": 0
+      },
+      {
+        "id": "r7_s06",
+        "name": "Yansıyan Kırık Ayna",
+        "optWinPct": 0,
+        "maxWinPct": 0
+      },
+      {
+        "id": "r7_s10",
+        "name": "Son Mühür: Arkhon'un Tahtı",
+        "optWinPct": 8.3,
+        "maxWinPct": 33.3
+      },
+      {
+        "id": "r3_x01",
+        "name": "Donmuş Gözlemevi",
+        "optWinPct": 0,
+        "maxWinPct": 8.3
+      },
+      {
+        "id": "r6_x02",
+        "name": "Tutulma Kılıcı Mabedi",
+        "optWinPct": 0,
+        "maxWinPct": 0
+      },
+      {
+        "id": "r7_x02",
+        "name": "Kadim Mimar'ın Ebedi Salonu",
+        "optWinPct": 0,
+        "maxWinPct": 16.7
+      }
+    ],
+    "tooEasy": [],
+    "unreachableStars": [
+      {
+        "id": "r3_s06",
+        "name": "Donmuş Aynalar",
+        "star": 3,
+        "objective": "En az 7 dalgada hiç can kaybetme",
+        "kind": "no_hp_loss_waves",
+        "target": 7
+      },
+      {
+        "id": "r3_s08",
+        "name": "Buzul Kraliyet Köprüsü",
+        "star": 2,
+        "objective": "Boss yeteneğini en az 1 kez kes",
+        "kind": "boss_interrupt",
+        "target": 1
+      },
+      {
+        "id": "r5_s04",
+        "name": "Yansıma Laboratuvarı",
+        "star": 1,
+        "objective": "Bölümü tamamla",
+        "kind": "complete",
+        "target": 1
+      },
+      {
+        "id": "r5_s04",
+        "name": "Yansıma Laboratuvarı",
+        "star": 2,
+        "objective": "En az 70 kritik vuruş yap",
+        "kind": "crits",
+        "target": 70
+      },
+      {
+        "id": "r5_s04",
+        "name": "Yansıma Laboratuvarı",
+        "star": 3,
+        "objective": "Bölümü %75+ canla bitir",
+        "kind": "hp_pct",
+        "target": 75
+      },
+      {
+        "id": "r6_s03",
+        "name": "Yıldız Aynası",
+        "star": 1,
+        "objective": "Bölümü tamamla",
+        "kind": "complete",
+        "target": 1
+      },
+      {
+        "id": "r6_s03",
+        "name": "Yıldız Aynası",
+        "star": 2,
+        "objective": "En az 1 Füzyon sinerjisi aç",
+        "kind": "fusion",
+        "target": 1
+      },
+      {
+        "id": "r6_s03",
+        "name": "Yıldız Aynası",
+        "star": 3,
+        "objective": "En az 7 dalgada hiç can kaybetme",
+        "kind": "no_hp_loss_waves",
+        "target": 7
+      },
+      {
+        "id": "r7_s06",
+        "name": "Yansıyan Kırık Ayna",
+        "star": 1,
+        "objective": "Bölümü tamamla",
+        "kind": "complete",
+        "target": 1
+      },
+      {
+        "id": "r7_s06",
+        "name": "Yansıyan Kırık Ayna",
+        "star": 2,
+        "objective": "En az 100 kritik vuruş yap",
+        "kind": "crits",
+        "target": 100
+      },
+      {
+        "id": "r7_s06",
+        "name": "Yansıyan Kırık Ayna",
+        "star": 3,
+        "objective": "En az 7 dalgada hiç can kaybetme",
+        "kind": "no_hp_loss_waves",
+        "target": 7
+      },
+      {
+        "id": "r3_x01",
+        "name": "Donmuş Gözlemevi",
+        "star": 3,
+        "objective": "Bölümü %75+ canla bitir",
+        "kind": "hp_pct",
+        "target": 75
+      },
+      {
+        "id": "r4_x02",
+        "name": "Yanmaz Elçi Mezarı",
+        "star": 2,
+        "objective": "Boss yeteneğini en az 1 kez kes",
+        "kind": "boss_interrupt",
+        "target": 1
+      },
+      {
+        "id": "r6_x02",
+        "name": "Tutulma Kılıcı Mabedi",
+        "star": 1,
+        "objective": "Bölümü tamamla",
+        "kind": "complete",
+        "target": 1
+      },
+      {
+        "id": "r6_x02",
+        "name": "Tutulma Kılıcı Mabedi",
+        "star": 2,
+        "objective": "Boss'u 68 saniye içinde yen",
+        "kind": "boss_time",
+        "target": 68
+      },
+      {
+        "id": "r6_x02",
+        "name": "Tutulma Kılıcı Mabedi",
+        "star": 3,
+        "objective": "En az 100 kritik vuruş yap",
+        "kind": "crits",
+        "target": 100
+      },
+      {
+        "id": "r7_x02",
+        "name": "Kadim Mimar'ın Ebedi Salonu",
+        "star": 3,
+        "objective": "Kadim Mimar yeteneğini en az 1 kez kes",
+        "kind": "boss_interrupt",
+        "target": 1
+      }
+    ]
+  },
+  "byStage": {
+    "r1_s01": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 5,
+      "avgSec": 86.6,
+      "crPerMin": 106.8,
+      "star1Pct": 100,
+      "star2Pct": 100,
+      "star3Pct": 100,
+      "threeStarPct": 100,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.07,
+      "avgRelics": 1,
+      "treasureCatchPct": 100
+    },
+    "r1_s02": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 6,
+      "avgSec": 113.9,
+      "crPerMin": 95.2,
+      "star1Pct": 100,
+      "star2Pct": 91.7,
+      "star3Pct": 100,
+      "threeStarPct": 91.7,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.05,
+      "avgRelics": 1,
+      "treasureCatchPct": 100
+    },
+    "r1_s03": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 7,
+      "avgSec": 132,
+      "crPerMin": 85.6,
+      "star1Pct": 100,
+      "star2Pct": 40,
+      "star3Pct": 100,
+      "threeStarPct": 40,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.27,
+      "avgRelics": 1,
+      "treasureCatchPct": 100
+    },
+    "r1_s04": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 8,
+      "avgSec": 164.1,
+      "crPerMin": 79.3,
+      "star1Pct": 100,
+      "star2Pct": 100,
+      "star3Pct": 100,
+      "threeStarPct": 100,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.17,
+      "avgRelics": 1,
+      "treasureCatchPct": 99.2
+    },
+    "r1_s05": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 12,
+      "avgSec": 244.9,
+      "crPerMin": 112.2,
+      "star1Pct": 100,
+      "star2Pct": 100,
+      "star3Pct": 100,
+      "threeStarPct": 100,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.54,
+      "avgRelics": 1,
+      "treasureCatchPct": 100
+    },
+    "r1_s06": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 9,
+      "avgSec": 170.2,
+      "crPerMin": 78.8,
+      "star1Pct": 100,
+      "star2Pct": 40,
+      "star3Pct": 100,
+      "threeStarPct": 40,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.49,
+      "avgRelics": 1,
+      "treasureCatchPct": 56.3
+    },
+    "r1_s07": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 10,
+      "avgSec": 178.8,
+      "crPerMin": 87.7,
+      "star1Pct": 100,
+      "star2Pct": 100,
+      "star3Pct": 100,
+      "threeStarPct": 100,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.25,
+      "avgRelics": 1,
+      "treasureCatchPct": 100
+    },
+    "r1_s08": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 13,
+      "avgSec": 259,
+      "crPerMin": 92.9,
+      "star1Pct": 100,
+      "star2Pct": 2.5,
+      "star3Pct": 100,
+      "threeStarPct": 2.5,
+      "avgBossKillSec": 5.1,
+      "avgFusions": 0.69,
+      "avgRelics": 1,
+      "treasureCatchPct": 100
+    },
+    "r1_s09": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 10,
+      "avgSec": 202.4,
+      "crPerMin": 76.3,
+      "star1Pct": 100,
+      "star2Pct": 40,
+      "star3Pct": 100,
+      "threeStarPct": 40,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.25,
+      "avgRelics": 1,
+      "treasureCatchPct": 100
+    },
+    "r1_s10": {
+      "runs": 120,
+      "winRate": 99.2,
+      "avgWave": 15,
+      "avgSec": 312.5,
+      "crPerMin": 107.7,
+      "star1Pct": 99.2,
+      "star2Pct": 99.2,
+      "star3Pct": 5.8,
+      "threeStarPct": 5.8,
+      "avgBossKillSec": 7.1,
+      "avgFusions": 1.17,
+      "avgRelics": 1,
+      "treasureCatchPct": 99.6
+    },
+    "r2_s01": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 9,
+      "avgSec": 167.2,
+      "crPerMin": 89.8,
+      "star1Pct": 100,
+      "star2Pct": 100,
+      "star3Pct": 100,
+      "threeStarPct": 100,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.38,
+      "avgRelics": 1,
+      "treasureCatchPct": 98.4
+    },
+    "r2_s02": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 9,
+      "avgSec": 166.5,
+      "crPerMin": 93.6,
+      "star1Pct": 100,
+      "star2Pct": 100,
+      "star3Pct": 100,
+      "threeStarPct": 100,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.39,
+      "avgRelics": 1,
+      "treasureCatchPct": 100
+    },
+    "r2_s03": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 10,
+      "avgSec": 184.1,
+      "crPerMin": 88.5,
+      "star1Pct": 100,
+      "star2Pct": 30.8,
+      "star3Pct": 100,
+      "threeStarPct": 30.8,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.45,
+      "avgRelics": 1,
+      "treasureCatchPct": 100
+    },
+    "r2_s04": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 10,
+      "avgSec": 186.2,
+      "crPerMin": 111.4,
+      "star1Pct": 100,
+      "star2Pct": 40,
+      "star3Pct": 100,
+      "threeStarPct": 40,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.31,
+      "avgRelics": 1,
+      "treasureCatchPct": 97.8
+    },
+    "r2_s05": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 12,
+      "avgSec": 225.7,
+      "crPerMin": 129.9,
+      "star1Pct": 100,
+      "star2Pct": 100,
+      "star3Pct": 100,
+      "threeStarPct": 100,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.51,
+      "avgRelics": 1,
+      "treasureCatchPct": 96.7
+    },
+    "r2_s06": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 10,
+      "avgSec": 184,
+      "crPerMin": 91.9,
+      "star1Pct": 100,
+      "star2Pct": 100,
+      "star3Pct": 100,
+      "threeStarPct": 100,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.48,
+      "avgRelics": 1,
+      "treasureCatchPct": 47.6
+    },
+    "r2_s07": {
+      "runs": 120,
+      "winRate": 9.2,
+      "avgWave": 3.83,
+      "avgSec": 67.1,
+      "crPerMin": 73.1,
+      "star1Pct": 9.2,
+      "star2Pct": 2.5,
+      "star3Pct": 5,
+      "threeStarPct": 2.5,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.09,
+      "avgRelics": 1,
+      "treasureCatchPct": 100
+    },
+    "r2_s08": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 13,
+      "avgSec": 246.8,
+      "crPerMin": 118.9,
+      "star1Pct": 100,
+      "star2Pct": 100,
+      "star3Pct": 100,
+      "threeStarPct": 100,
+      "avgBossKillSec": 5.6,
+      "avgFusions": 0.68,
+      "avgRelics": 1,
+      "treasureCatchPct": 100
+    },
+    "r2_s09": {
+      "runs": 120,
+      "winRate": 99.2,
+      "avgWave": 10.92,
+      "avgSec": 214.4,
+      "crPerMin": 87.2,
+      "star1Pct": 99.2,
+      "star2Pct": 99.2,
+      "star3Pct": 99.2,
+      "threeStarPct": 99.2,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.44,
+      "avgRelics": 1,
+      "treasureCatchPct": 100
+    },
+    "r2_s10": {
+      "runs": 120,
+      "winRate": 95.8,
+      "avgWave": 16,
+      "avgSec": 328.9,
+      "crPerMin": 91.9,
+      "star1Pct": 95.8,
+      "star2Pct": 95.8,
+      "star3Pct": 4.2,
+      "threeStarPct": 4.2,
+      "avgBossKillSec": 9.6,
+      "avgFusions": 1.15,
+      "avgRelics": 1,
+      "treasureCatchPct": 98.1
+    },
+    "r3_s01": {
+      "runs": 120,
+      "winRate": 89.2,
+      "avgWave": 9.03,
+      "avgSec": 182.3,
+      "crPerMin": 91.5,
+      "star1Pct": 89.2,
+      "star2Pct": 88.3,
+      "star3Pct": 89.2,
+      "threeStarPct": 88.3,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.31,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r3_s02": {
+      "runs": 120,
+      "winRate": 88.3,
+      "avgWave": 8.95,
+      "avgSec": 172.2,
+      "crPerMin": 112.5,
+      "star1Pct": 88.3,
+      "star2Pct": 41.7,
+      "star3Pct": 88.3,
+      "threeStarPct": 41.7,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.3,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r3_s03": {
+      "runs": 120,
+      "winRate": 81.7,
+      "avgWave": 8.35,
+      "avgSec": 166.3,
+      "crPerMin": 95,
+      "star1Pct": 81.7,
+      "star2Pct": 50,
+      "star3Pct": 80.8,
+      "threeStarPct": 49.2,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.3,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r3_s04": {
+      "runs": 120,
+      "winRate": 90,
+      "avgWave": 10,
+      "avgSec": 190.4,
+      "crPerMin": 97.7,
+      "star1Pct": 90,
+      "star2Pct": 90,
+      "star3Pct": 90,
+      "threeStarPct": 90,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.45,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 78.4
+    },
+    "r3_s05": {
+      "runs": 120,
+      "winRate": 80.8,
+      "avgWave": 10.7,
+      "avgSec": 209.2,
+      "crPerMin": 176.7,
+      "star1Pct": 80.8,
+      "star2Pct": 80.8,
+      "star3Pct": 80.8,
+      "threeStarPct": 80.8,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.5,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r3_s06": {
+      "runs": 120,
+      "winRate": 0.8,
+      "avgWave": 2.46,
+      "avgSec": 40.4,
+      "crPerMin": 30.2,
+      "star1Pct": 0.8,
+      "star2Pct": 0.8,
+      "star3Pct": 0,
+      "threeStarPct": 0,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.04,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r3_s07": {
+      "runs": 120,
+      "winRate": 83.3,
+      "avgWave": 9.34,
+      "avgSec": 180.7,
+      "crPerMin": 98.5,
+      "star1Pct": 83.3,
+      "star2Pct": 83.3,
+      "star3Pct": 83.3,
+      "threeStarPct": 83.3,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.38,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r3_s08": {
+      "runs": 120,
+      "winRate": 80,
+      "avgWave": 11.4,
+      "avgSec": 223.4,
+      "crPerMin": 138.3,
+      "star1Pct": 80,
+      "star2Pct": 0,
+      "star3Pct": 80,
+      "threeStarPct": 0,
+      "avgBossKillSec": 4,
+      "avgFusions": 0.57,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r3_s09": {
+      "runs": 120,
+      "winRate": 81.7,
+      "avgWave": 9.99,
+      "avgSec": 199.9,
+      "crPerMin": 120.4,
+      "star1Pct": 81.7,
+      "star2Pct": 50,
+      "star3Pct": 81.7,
+      "threeStarPct": 50,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.38,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r3_s10": {
+      "runs": 120,
+      "winRate": 80.8,
+      "avgWave": 13.94,
+      "avgSec": 283.5,
+      "crPerMin": 121.4,
+      "star1Pct": 80.8,
+      "star2Pct": 80.8,
+      "star3Pct": 4.2,
+      "threeStarPct": 4.2,
+      "avgBossKillSec": 7.4,
+      "avgFusions": 1.18,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r4_s01": {
+      "runs": 120,
+      "winRate": 88.3,
+      "avgWave": 8.97,
+      "avgSec": 162,
+      "crPerMin": 112.2,
+      "star1Pct": 88.3,
+      "star2Pct": 88.3,
+      "star3Pct": 88.3,
+      "threeStarPct": 88.3,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.32,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r4_s02": {
+      "runs": 120,
+      "winRate": 86.7,
+      "avgWave": 8.8,
+      "avgSec": 159.9,
+      "crPerMin": 129.1,
+      "star1Pct": 86.7,
+      "star2Pct": 30,
+      "star3Pct": 86.7,
+      "threeStarPct": 30,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.33,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r4_s03": {
+      "runs": 120,
+      "winRate": 82.5,
+      "avgWave": 9.25,
+      "avgSec": 173,
+      "crPerMin": 109.2,
+      "star1Pct": 82.5,
+      "star2Pct": 82.5,
+      "star3Pct": 50,
+      "threeStarPct": 50,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.4,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r4_s04": {
+      "runs": 120,
+      "winRate": 83.3,
+      "avgWave": 9.33,
+      "avgSec": 172.7,
+      "crPerMin": 109.9,
+      "star1Pct": 83.3,
+      "star2Pct": 83.3,
+      "star3Pct": 41.7,
+      "threeStarPct": 41.7,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.55,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r4_s05": {
+      "runs": 120,
+      "winRate": 78.3,
+      "avgWave": 10.4,
+      "avgSec": 201.7,
+      "crPerMin": 194.4,
+      "star1Pct": 78.3,
+      "star2Pct": 78.3,
+      "star3Pct": 78.3,
+      "threeStarPct": 78.3,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.53,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r4_s06": {
+      "runs": 120,
+      "winRate": 86.7,
+      "avgWave": 9.69,
+      "avgSec": 172.9,
+      "crPerMin": 133.4,
+      "star1Pct": 86.7,
+      "star2Pct": 86.7,
+      "star3Pct": 86.7,
+      "threeStarPct": 86.7,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.53,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r4_s07": {
+      "runs": 120,
+      "winRate": 83.3,
+      "avgWave": 10.17,
+      "avgSec": 193.2,
+      "crPerMin": 107.4,
+      "star1Pct": 83.3,
+      "star2Pct": 50,
+      "star3Pct": 83.3,
+      "threeStarPct": 50,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.42,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r4_s08": {
+      "runs": 120,
+      "winRate": 80.8,
+      "avgWave": 11.51,
+      "avgSec": 221.8,
+      "crPerMin": 155.6,
+      "star1Pct": 80.8,
+      "star2Pct": 80.8,
+      "star3Pct": 80.8,
+      "threeStarPct": 80.8,
+      "avgBossKillSec": 3.9,
+      "avgFusions": 0.53,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r4_s09": {
+      "runs": 120,
+      "winRate": 80.8,
+      "avgWave": 9.89,
+      "avgSec": 191.5,
+      "crPerMin": 142.1,
+      "star1Pct": 80.8,
+      "star2Pct": 31.7,
+      "star3Pct": 80.8,
+      "threeStarPct": 31.7,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.41,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r4_s10": {
+      "runs": 120,
+      "winRate": 78.3,
+      "avgWave": 14.91,
+      "avgSec": 299.8,
+      "crPerMin": 132.1,
+      "star1Pct": 78.3,
+      "star2Pct": 78.3,
+      "star3Pct": 0.8,
+      "threeStarPct": 0.8,
+      "avgBossKillSec": 5.1,
+      "avgFusions": 1.24,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r5_s01": {
+      "runs": 120,
+      "winRate": 90,
+      "avgWave": 10,
+      "avgSec": 179.3,
+      "crPerMin": 127.5,
+      "star1Pct": 90,
+      "star2Pct": 90,
+      "star3Pct": 90,
+      "threeStarPct": 90,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.53,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r5_s02": {
+      "runs": 120,
+      "winRate": 88.3,
+      "avgWave": 9.83,
+      "avgSec": 179.3,
+      "crPerMin": 123.9,
+      "star1Pct": 88.3,
+      "star2Pct": 31.7,
+      "star3Pct": 88.3,
+      "threeStarPct": 31.7,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.48,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r5_s03": {
+      "runs": 120,
+      "winRate": 80,
+      "avgWave": 9,
+      "avgSec": 173.7,
+      "crPerMin": 118.5,
+      "star1Pct": 80,
+      "star2Pct": 50,
+      "star3Pct": 80,
+      "threeStarPct": 50,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.52,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r5_s04": {
+      "runs": 120,
+      "winRate": 0,
+      "avgWave": 2.25,
+      "avgSec": 31.3,
+      "crPerMin": 31.5,
+      "star1Pct": 0,
+      "star2Pct": 0,
+      "star3Pct": 0,
+      "threeStarPct": 0,
+      "avgBossKillSec": 0,
+      "avgFusions": 0,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r5_s05": {
+      "runs": 120,
+      "winRate": 80,
+      "avgWave": 11.4,
+      "avgSec": 217.1,
+      "crPerMin": 189.1,
+      "star1Pct": 80,
+      "star2Pct": 80,
+      "star3Pct": 44.2,
+      "threeStarPct": 44.2,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.56,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r5_s06": {
+      "runs": 120,
+      "winRate": 87.5,
+      "avgWave": 10.63,
+      "avgSec": 197.3,
+      "crPerMin": 160,
+      "star1Pct": 87.5,
+      "star2Pct": 87.5,
+      "star3Pct": 87.5,
+      "threeStarPct": 87.5,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.52,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r5_s07": {
+      "runs": 120,
+      "winRate": 80.8,
+      "avgWave": 9.89,
+      "avgSec": 182.2,
+      "crPerMin": 127,
+      "star1Pct": 80.8,
+      "star2Pct": 50,
+      "star3Pct": 80.8,
+      "threeStarPct": 50,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.47,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r5_s08": {
+      "runs": 120,
+      "winRate": 82.5,
+      "avgWave": 12.55,
+      "avgSec": 238.9,
+      "crPerMin": 150.8,
+      "star1Pct": 82.5,
+      "star2Pct": 0.8,
+      "star3Pct": 82.5,
+      "threeStarPct": 0.8,
+      "avgBossKillSec": 3.7,
+      "avgFusions": 0.73,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r5_s09": {
+      "runs": 120,
+      "winRate": 80,
+      "avgWave": 9.81,
+      "avgSec": 181.3,
+      "crPerMin": 172.1,
+      "star1Pct": 80,
+      "star2Pct": 80,
+      "star3Pct": 80,
+      "threeStarPct": 80,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.39,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r5_s10": {
+      "runs": 120,
+      "winRate": 78.3,
+      "avgWave": 14.6,
+      "avgSec": 291,
+      "crPerMin": 132.2,
+      "star1Pct": 78.3,
+      "star2Pct": 78.3,
+      "star3Pct": 4.2,
+      "threeStarPct": 4.2,
+      "avgBossKillSec": 7.5,
+      "avgFusions": 1.17,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r6_s01": {
+      "runs": 120,
+      "winRate": 90,
+      "avgWave": 10,
+      "avgSec": 178.9,
+      "crPerMin": 144,
+      "star1Pct": 90,
+      "star2Pct": 90,
+      "star3Pct": 90,
+      "threeStarPct": 90,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.43,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r6_s02": {
+      "runs": 120,
+      "winRate": 87.5,
+      "avgWave": 9.75,
+      "avgSec": 178,
+      "crPerMin": 162.7,
+      "star1Pct": 87.5,
+      "star2Pct": 20,
+      "star3Pct": 87.5,
+      "threeStarPct": 20,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.57,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r6_s03": {
+      "runs": 120,
+      "winRate": 0,
+      "avgWave": 2.07,
+      "avgSec": 28.2,
+      "crPerMin": 25.4,
+      "star1Pct": 0,
+      "star2Pct": 0,
+      "star3Pct": 0,
+      "threeStarPct": 0,
+      "avgBossKillSec": 0,
+      "avgFusions": 0,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 0
+    },
+    "r6_s04": {
+      "runs": 120,
+      "winRate": 80.8,
+      "avgWave": 9.89,
+      "avgSec": 180.6,
+      "crPerMin": 206.4,
+      "star1Pct": 80.8,
+      "star2Pct": 50,
+      "star3Pct": 80.8,
+      "threeStarPct": 50,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.42,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r6_s05": {
+      "runs": 120,
+      "winRate": 80,
+      "avgWave": 11.4,
+      "avgSec": 216.5,
+      "crPerMin": 210,
+      "star1Pct": 80,
+      "star2Pct": 80,
+      "star3Pct": 80,
+      "threeStarPct": 80,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.53,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r6_s06": {
+      "runs": 120,
+      "winRate": 85.8,
+      "avgWave": 10.44,
+      "avgSec": 183,
+      "crPerMin": 177.7,
+      "star1Pct": 85.8,
+      "star2Pct": 85.8,
+      "star3Pct": 85.8,
+      "threeStarPct": 85.8,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.54,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r6_s07": {
+      "runs": 120,
+      "winRate": 80,
+      "avgWave": 9.8,
+      "avgSec": 181.3,
+      "crPerMin": 189.5,
+      "star1Pct": 80,
+      "star2Pct": 80,
+      "star3Pct": 50,
+      "threeStarPct": 50,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.38,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r6_s08": {
+      "runs": 120,
+      "winRate": 80.8,
+      "avgWave": 12.32,
+      "avgSec": 230.5,
+      "crPerMin": 216.6,
+      "star1Pct": 80.8,
+      "star2Pct": 80.8,
+      "star3Pct": 80.8,
+      "threeStarPct": 80.8,
+      "avgBossKillSec": 4.1,
+      "avgFusions": 0.72,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r6_s09": {
+      "runs": 120,
+      "winRate": 80,
+      "avgWave": 9.8,
+      "avgSec": 186.1,
+      "crPerMin": 140.8,
+      "star1Pct": 80,
+      "star2Pct": 10,
+      "star3Pct": 80,
+      "threeStarPct": 10,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.44,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r6_s10": {
+      "runs": 120,
+      "winRate": 80,
+      "avgWave": 15.4,
+      "avgSec": 303.9,
+      "crPerMin": 176.9,
+      "star1Pct": 80,
+      "star2Pct": 80,
+      "star3Pct": 4.2,
+      "threeStarPct": 4.2,
+      "avgBossKillSec": 6.5,
+      "avgFusions": 1.37,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r7_s01": {
+      "runs": 120,
+      "winRate": 54.2,
+      "avgWave": 6.42,
+      "avgSec": 124.6,
+      "crPerMin": 193.7,
+      "star1Pct": 54.2,
+      "star2Pct": 54.2,
+      "star3Pct": 54.2,
+      "threeStarPct": 54.2,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.23,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r7_s02": {
+      "runs": 120,
+      "winRate": 80,
+      "avgWave": 9,
+      "avgSec": 164.5,
+      "crPerMin": 159.4,
+      "star1Pct": 80,
+      "star2Pct": 30,
+      "star3Pct": 80,
+      "threeStarPct": 30,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.39,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r7_s03": {
+      "runs": 120,
+      "winRate": 80,
+      "avgWave": 9.8,
+      "avgSec": 182.4,
+      "crPerMin": 181.6,
+      "star1Pct": 80,
+      "star2Pct": 50,
+      "star3Pct": 80,
+      "threeStarPct": 50,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.41,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 99.5
+    },
+    "r7_s04": {
+      "runs": 120,
+      "winRate": 76.7,
+      "avgWave": 9.43,
+      "avgSec": 185.2,
+      "crPerMin": 147.2,
+      "star1Pct": 76.7,
+      "star2Pct": 7.5,
+      "star3Pct": 76.7,
+      "threeStarPct": 7.5,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.39,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r7_s05": {
+      "runs": 120,
+      "winRate": 51.7,
+      "avgWave": 8.23,
+      "avgSec": 156.4,
+      "crPerMin": 287.6,
+      "star1Pct": 51.7,
+      "star2Pct": 51.7,
+      "star3Pct": 51.7,
+      "threeStarPct": 51.7,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.35,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r7_s06": {
+      "runs": 120,
+      "winRate": 0,
+      "avgWave": 1.23,
+      "avgSec": 15.3,
+      "crPerMin": 21.1,
+      "star1Pct": 0,
+      "star2Pct": 0,
+      "star3Pct": 0,
+      "threeStarPct": 0,
+      "avgBossKillSec": 0,
+      "avgFusions": 0,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 0
+    },
+    "r7_s07": {
+      "runs": 120,
+      "winRate": 80,
+      "avgWave": 9.8,
+      "avgSec": 172.7,
+      "crPerMin": 205.3,
+      "star1Pct": 80,
+      "star2Pct": 80,
+      "star3Pct": 80,
+      "threeStarPct": 80,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.38,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r7_s08": {
+      "runs": 120,
+      "winRate": 43.3,
+      "avgWave": 7.51,
+      "avgSec": 145.1,
+      "crPerMin": 259.8,
+      "star1Pct": 43.3,
+      "star2Pct": 43.3,
+      "star3Pct": 43.3,
+      "threeStarPct": 43.3,
+      "avgBossKillSec": 4.5,
+      "avgFusions": 0.35,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r7_s09": {
+      "runs": 120,
+      "winRate": 50.8,
+      "avgWave": 6.59,
+      "avgSec": 126.1,
+      "crPerMin": 214.7,
+      "star1Pct": 50.8,
+      "star2Pct": 30,
+      "star3Pct": 50.8,
+      "threeStarPct": 30,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.22,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r7_s10": {
+      "runs": 120,
+      "winRate": 5,
+      "avgWave": 7.18,
+      "avgSec": 144.5,
+      "crPerMin": 136.1,
+      "star1Pct": 5,
+      "star2Pct": 5,
+      "star3Pct": 0.8,
+      "threeStarPct": 0.8,
+      "avgBossKillSec": 9.4,
+      "avgFusions": 0.55,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r1_x01": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 10,
+      "avgSec": 186.2,
+      "crPerMin": 89.3,
+      "star1Pct": 100,
+      "star2Pct": 100,
+      "star3Pct": 75,
+      "threeStarPct": 75,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.47,
+      "avgRelics": 1,
+      "treasureCatchPct": 100
+    },
+    "r1_x02": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 12,
+      "avgSec": 237.1,
+      "crPerMin": 106.2,
+      "star1Pct": 100,
+      "star2Pct": 100,
+      "star3Pct": 67.5,
+      "threeStarPct": 67.5,
+      "avgBossKillSec": 5.7,
+      "avgFusions": 0.48,
+      "avgRelics": 1,
+      "treasureCatchPct": 100
+    },
+    "r2_x01": {
+      "runs": 120,
+      "winRate": 93.3,
+      "avgWave": 10.36,
+      "avgSec": 196.6,
+      "crPerMin": 111.6,
+      "star1Pct": 93.3,
+      "star2Pct": 40,
+      "star3Pct": 93.3,
+      "threeStarPct": 40,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.57,
+      "avgRelics": 1,
+      "treasureCatchPct": 98.7
+    },
+    "r2_x02": {
+      "runs": 120,
+      "winRate": 100,
+      "avgWave": 12,
+      "avgSec": 222.5,
+      "crPerMin": 110.4,
+      "star1Pct": 100,
+      "star2Pct": 100,
+      "star3Pct": 100,
+      "threeStarPct": 100,
+      "avgBossKillSec": 7.2,
+      "avgFusions": 0.54,
+      "avgRelics": 1,
+      "treasureCatchPct": 100
+    },
+    "r3_x01": {
+      "runs": 120,
+      "winRate": 0.8,
+      "avgWave": 2.36,
+      "avgSec": 39.3,
+      "crPerMin": 35.2,
+      "star1Pct": 0.8,
+      "star2Pct": 0.8,
+      "star3Pct": 0,
+      "threeStarPct": 0,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.03,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r3_x02": {
+      "runs": 120,
+      "winRate": 53.3,
+      "avgWave": 7.4,
+      "avgSec": 146,
+      "crPerMin": 135.6,
+      "star1Pct": 53.3,
+      "star2Pct": 53.3,
+      "star3Pct": 53.3,
+      "threeStarPct": 53.3,
+      "avgBossKillSec": 4.2,
+      "avgFusions": 0.39,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r4_x01": {
+      "runs": 120,
+      "winRate": 87.5,
+      "avgWave": 10.63,
+      "avgSec": 195.4,
+      "crPerMin": 119,
+      "star1Pct": 87.5,
+      "star2Pct": 66.7,
+      "star3Pct": 50,
+      "threeStarPct": 42.5,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.57,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r4_x02": {
+      "runs": 120,
+      "winRate": 79.2,
+      "avgWave": 11.29,
+      "avgSec": 216.6,
+      "crPerMin": 165.4,
+      "star1Pct": 79.2,
+      "star2Pct": 0,
+      "star3Pct": 41.7,
+      "threeStarPct": 0,
+      "avgBossKillSec": 3.8,
+      "avgFusions": 0.51,
+      "avgRelics": 1.7,
+      "treasureCatchPct": 100
+    },
+    "r5_x01": {
+      "runs": 120,
+      "winRate": 86.7,
+      "avgWave": 11.4,
+      "avgSec": 207.2,
+      "crPerMin": 136.4,
+      "star1Pct": 86.7,
+      "star2Pct": 86.7,
+      "star3Pct": 86.7,
+      "threeStarPct": 86.7,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.68,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r5_x02": {
+      "runs": 120,
+      "winRate": 80,
+      "avgWave": 11.4,
+      "avgSec": 222.2,
+      "crPerMin": 213.3,
+      "star1Pct": 80,
+      "star2Pct": 80,
+      "star3Pct": 80,
+      "threeStarPct": 80,
+      "avgBossKillSec": 4.2,
+      "avgFusions": 0.54,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r6_x01": {
+      "runs": 120,
+      "winRate": 80,
+      "avgWave": 11.4,
+      "avgSec": 212.6,
+      "crPerMin": 214.6,
+      "star1Pct": 80,
+      "star2Pct": 50,
+      "star3Pct": 15.8,
+      "threeStarPct": 13.3,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.73,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r6_x02": {
+      "runs": 120,
+      "winRate": 0,
+      "avgWave": 1.65,
+      "avgSec": 20,
+      "crPerMin": 23.3,
+      "star1Pct": 0,
+      "star2Pct": 0,
+      "star3Pct": 0,
+      "threeStarPct": 0,
+      "avgBossKillSec": 0,
+      "avgFusions": 0,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 0
+    },
+    "r7_x01": {
+      "runs": 120,
+      "winRate": 74.2,
+      "avgWave": 11.38,
+      "avgSec": 218.1,
+      "crPerMin": 288,
+      "star1Pct": 74.2,
+      "star2Pct": 74.2,
+      "star3Pct": 74.2,
+      "threeStarPct": 74.2,
+      "avgBossKillSec": 0,
+      "avgFusions": 0.78,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    },
+    "r7_x02": {
+      "runs": 120,
+      "winRate": 1.7,
+      "avgWave": 3,
+      "avgSec": 54.2,
+      "crPerMin": 169.7,
+      "star1Pct": 1.7,
+      "star2Pct": 1.7,
+      "star3Pct": 0,
+      "threeStarPct": 0,
+      "avgBossKillSec": 9.9,
+      "avgFusions": 0.08,
+      "avgRelics": 2.4,
+      "treasureCatchPct": 100
+    }
+  }
+}

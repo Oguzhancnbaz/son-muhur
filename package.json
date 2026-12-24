@@ -1,0 +1,32 @@
+{
+  "name": "son-muhur",
+  "version": "1.8.0",
+  "description": "",
+  "scripts": {
+    "test": "vitest run --testTimeout=20000",
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test:chrome": "node tests/run-chrome.mjs",
+    "check": "npm test && npm run build && npm run test:chrome"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/inter": "^5.3.2",
+    "animejs": "^4.5.0",
+    "pixi-filters": "^6.1.5",
+    "pixi.js": "^8.24.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^4.1.12"
+  }
+}

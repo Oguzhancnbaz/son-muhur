@@ -1,0 +1,343 @@
+{
+  "shrines": { "duration": 4, "cooldown": 12, "interval": 0.5, "repeat": 0.7, "echoRadius": 165, "lineWidth": 30 },
+  "overcharge": { "cost": 340, "growth": 1.18, "damageStep": 0.08, "heal": 25 },
+  "fortify": { "cost": 140, "growth": 1.16, "barrier": 45, "heal": 45 },
+  "bossVolley": { "side": 0.4 },
+  "evolutionLife": 25,
+  "seferMidBossHP": 0.8,
+  "bossRush": { "hp": 0.95, "attack": 0.88, "from": 3, "steps": 5, "hpStep": 0.88, "attackStep": 0.95 },
+  "daily": { "hp": 1.25, "attack": 1.15 },
+  "gamble": { "cost": 260, "growth": 1.35 },
+  "fever": { "duration": 6, "chargePerKill": 0.58, "streakWindow": 2.4, "rateBonus": 0.55, "dmgBonus": 0.35, "goldBonus": 1.0 },
+  "interest": { "rate": 0.1, "baseCap": 60, "waveCap": 10 },
+  "wave": {
+    "total": 20,
+    "count": 14,
+    "growth": 1.12,
+    "health": 1.355,
+    "speed": 1.028,
+    "damage": 1.175,
+    "loot": 1.036,
+    "evolutions": [4, 9, 15],
+    "tankStart": 2,
+    "tankEvery": 6,
+    "rangedStart": 3,
+    "rangedEvery": 8,
+    "splitterStart": 6,
+    "splitterEvery": 9,
+    "shielderStart": 9,
+    "shielderEvery": 11,
+    "dasherStart": 13,
+    "dasherEvery": 10,
+    "bossEvery": 5,
+    "duration": 10,
+    "extraSeconds": 0.35,
+    "break": 3.5,
+    "waveHeal": 17,
+    "crystalBase": 5,
+    "crystalInterval": 2,
+    "bossCrystals": 22,
+    "finishBonus": 45,
+    "runPerWave": 2,
+    "lateHP": 1.12,
+    "lateCount": 3.4,
+    "lateSpeed": 1.007,
+    "lateAttack": 1.06,
+    "lateLoot": 1.02,
+    "endlessHPStart": 26,
+    "endlessHP": 1.07,
+    "endlessAttackStart": 20,
+    "endlessAttack": 0.97,
+    "limit": 320
+  },
+  "enemies": {
+    "swarm": {
+      "hp": 16,
+      "armor": 0,
+      "damage": 5,
+      "speed": 52,
+      "r": 13,
+      "range": 0,
+      "cool": 1.25,
+      "gold": 3
+    },
+    "tank": {
+      "hp": 61,
+      "armor": 0.2,
+      "damage": 12,
+      "speed": 27,
+      "r": 21,
+      "range": 0,
+      "cool": 1.8,
+      "gold": 8
+    },
+    "ranged": {
+      "hp": 29,
+      "armor": 0,
+      "damage": 8,
+      "speed": 39,
+      "r": 16,
+      "range": 185,
+      "cool": 2.6,
+      "gold": 6
+    },
+    "boss": {
+      "hp": 300,
+      "armor": 0.12,
+      "damage": 10,
+      "speed": 22,
+      "r": 33,
+      "range": 132,
+      "cool": 3.7,
+      "gold": 45
+    },
+    "splitter": {
+      "hp": 34,
+      "armor": 0,
+      "damage": 6,
+      "speed": 44,
+      "r": 16,
+      "range": 0,
+      "cool": 1.3,
+      "gold": 6
+    },
+    "shielder": {
+      "hp": 58,
+      "armor": 0.15,
+      "damage": 7,
+      "speed": 32,
+      "r": 19,
+      "range": 0,
+      "cool": 1.7,
+      "gold": 9
+    },
+    "dasher": {
+      "hp": 24,
+      "armor": 0,
+      "damage": 8,
+      "speed": 56,
+      "r": 14,
+      "range": 0,
+      "cool": 1.1,
+      "gold": 7
+    },
+    "treasure": {
+      "hp": 125,
+      "armor": 0,
+      "damage": 0,
+      "speed": 78,
+      "r": 18,
+      "range": 0,
+      "cool": 99,
+      "gold": 40
+    }
+  },
+  "tower": {
+    "hp": 155,
+    "damage": 14,
+    "rate": 2.5,
+    "range": 242,
+    "crit": 0.08,
+    "critMult": 2,
+    "radius": 33,
+    "projectileSpeed": 540,
+    "enemyShot": 116,
+    "burstCool": 12,
+    "burstMult": 3.5,
+    "burstRadius": 282,
+    "evolution": [5, 13, 24]
+  },
+  "upgrades": [
+    {
+      "name": "Hasar",
+      "cost": 17,
+      "growth": 1.31,
+      "step": 0.225,
+      "max": 24
+    },
+    {
+      "name": "Atış hızı",
+      "cost": 20,
+      "growth": 1.32,
+      "step": 0.18,
+      "max": 20
+    },
+    {
+      "name": "Menzil",
+      "cost": 19,
+      "growth": 1.48,
+      "step": 17,
+      "max": 6
+    },
+    {
+      "name": "Kritik",
+      "cost": 24,
+      "growth": 1.41,
+      "step": 0.055,
+      "max": 12
+    },
+    {
+      "name": "Çoklu atış",
+      "cost": 65,
+      "growth": 2.25,
+      "step": 1,
+      "max": 4
+    },
+    {
+      "name": "Sekme",
+      "cost": 55,
+      "growth": 2.05,
+      "step": 0.68,
+      "max": 4
+    }
+  ],
+  "meta": [
+    {
+      "name": "Saldırı",
+      "cost": 10,
+      "growth": 1.32,
+      "step": 0.045,
+      "max": 18
+    },
+    {
+      "name": "Savunma",
+      "cost": 8,
+      "growth": 1.39,
+      "step": 0.075,
+      "max": 16
+    },
+    {
+      "name": "Ekonomi",
+      "cost": 12,
+      "growth": 1.38,
+      "step": 0.05,
+      "max": 12
+    },
+    {
+      "name": "Seri ateş",
+      "cost": 10,
+      "growth": 1.27,
+      "step": 0.02,
+      "max": 15
+    },
+    {
+      "name": "Keskin nişancı",
+      "cost": 14,
+      "growth": 1.27,
+      "step": 0.007,
+      "max": 15
+    },
+    {
+      "name": "Kritik güç",
+      "cost": 18,
+      "growth": 1.27,
+      "step": 0.045,
+      "max": 15
+    },
+    {
+      "name": "Menzil",
+      "cost": 22,
+      "growth": 1.27,
+      "step": 3,
+      "max": 15
+    },
+    {
+      "name": "Element gücü",
+      "cost": 26,
+      "growth": 1.27,
+      "step": 0.04,
+      "max": 15
+    },
+    {
+      "name": "Boss avcısı",
+      "cost": 30,
+      "growth": 1.27,
+      "step": 0.03,
+      "max": 15
+    },
+    {
+      "name": "Zırh",
+      "cost": 10,
+      "growth": 1.27,
+      "step": 0.016,
+      "max": 15
+    },
+    {
+      "name": "Onarım",
+      "cost": 14,
+      "growth": 1.27,
+      "step": 2,
+      "max": 15
+    },
+    {
+      "name": "Bariyer",
+      "cost": 18,
+      "growth": 1.27,
+      "step": 3,
+      "max": 15
+    },
+    {
+      "name": "Can emme",
+      "cost": 22,
+      "growth": 1.27,
+      "step": 0.1,
+      "max": 15
+    },
+    {
+      "name": "Son şans",
+      "cost": 26,
+      "growth": 1.27,
+      "step": 0.025,
+      "max": 15
+    },
+    {
+      "name": "Şok şarjı",
+      "cost": 30,
+      "growth": 1.27,
+      "step": 0.22,
+      "max": 15
+    },
+    {
+      "name": "Kristal",
+      "cost": 10,
+      "growth": 1.27,
+      "step": 0.05,
+      "max": 15
+    },
+    {
+      "name": "İlk sermaye",
+      "cost": 14,
+      "growth": 1.27,
+      "step": 15,
+      "max": 15
+    },
+    {
+      "name": "İndirim",
+      "cost": 18,
+      "growth": 1.27,
+      "step": 0.012,
+      "max": 15
+    },
+    {
+      "name": "Ganimet şansı",
+      "cost": 22,
+      "growth": 1.27,
+      "step": 0.015,
+      "max": 15
+    },
+    {
+      "name": "Dalga primi",
+      "cost": 26,
+      "growth": 1.27,
+      "step": 3,
+      "max": 15
+    },
+    {
+      "name": "Yenileme",
+      "cost": 30,
+      "growth": 1.27,
+      "step": 1,
+      "max": 5
+    }
+  ]
+}

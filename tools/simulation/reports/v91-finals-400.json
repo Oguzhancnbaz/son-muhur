@@ -1,0 +1,114 @@
+{
+  "r7_s10:optimized": {
+    "stageId": "r7_s10",
+    "profile": "optimized",
+    "runs": 100,
+    "wins": 20,
+    "winPct": 20,
+    "avgWave": 20,
+    "avgSec": 417.7,
+    "reachedBossPct": 100,
+    "avgBossMinHpPct": 37.6,
+    "avgInterrupts": 0.14,
+    "avgOc": 12.56,
+    "avgFusions": 1.47,
+    "star1Pct": 20,
+    "star2Pct": 20,
+    "star3Pct": 1,
+    "deathWaves": {
+      "20": 80
+    },
+    "deathCauses": [
+      [
+        "Arkhon",
+        80
+      ]
+    ]
+  },
+  "r7_s10:maxed": {
+    "stageId": "r7_s10",
+    "profile": "maxed",
+    "runs": 100,
+    "wins": 81,
+    "winPct": 81,
+    "avgWave": 20,
+    "avgSec": 407.5,
+    "reachedBossPct": 100,
+    "avgBossMinHpPct": 2.2,
+    "avgInterrupts": 0.14,
+    "avgOc": 12.76,
+    "avgFusions": 1.41,
+    "star1Pct": 81,
+    "star2Pct": 81,
+    "star3Pct": 1,
+    "deathWaves": {
+      "20": 19
+    },
+    "deathCauses": [
+      [
+        "Arkhon",
+        19
+      ]
+    ]
+  },
+  "r7_x02:optimized": {
+    "stageId": "r7_x02",
+    "profile": "optimized",
+    "runs": 100,
+    "wins": 13,
+    "winPct": 13,
+    "avgWave": 16,
+    "avgSec": 322.7,
+    "reachedBossPct": 100,
+    "avgBossMinHpPct": 41.9,
+    "avgInterrupts": 0.07,
+    "avgOc": 11.17,
+    "avgFusions": 0.92,
+    "star1Pct": 13,
+    "star2Pct": 13,
+    "star3Pct": 2,
+    "deathWaves": {
+      "16": 87
+    },
+    "deathCauses": [
+      [
+        "Kadim Mimar",
+        84
+      ],
+      [
+        "Volkanik Patlama",
+        3
+      ]
+    ]
+  },
+  "r7_x02:maxed": {
+    "stageId": "r7_x02",
+    "profile": "maxed",
+    "runs": 100,
+    "wins": 54,
+    "winPct": 54,
+    "avgWave": 16,
+    "avgSec": 315.9,
+    "reachedBossPct": 100,
+    "avgBossMinHpPct": 10.2,
+    "avgInterrupts": 0.12,
+    "avgOc": 11.69,
+    "avgFusions": 0.9,
+    "star1Pct": 54,
+    "star2Pct": 54,
+    "star3Pct": 9,
+    "deathWaves": {
+      "16": 46
+    },
+    "deathCauses": [
+      [
+        "Kadim Mimar",
+        45
+      ],
+      [
+        "Volkanik Patlama",
+        1
+      ]
+    ]
+  }
+}

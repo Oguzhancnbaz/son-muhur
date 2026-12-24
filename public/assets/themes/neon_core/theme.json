@@ -1,0 +1,83 @@
+{
+  "id": "neon_core",
+  "name": "Neon Çekirdek",
+  "previewColors": [
+    "#031427",
+    "#38efff",
+    "#ff5cbd"
+  ],
+  "unlockRule": [
+    "free"
+  ],
+  "assets": {
+    "tower": "tower/atlas.json",
+    "turret": "turret/atlas.json",
+    "ground": "ground/atlas.json",
+    "swarm": "swarm/atlas.json",
+    "tank": "tank/atlas.json",
+    "ranged": "ranged/atlas.json",
+    "boss": "boss/atlas.json",
+    "projectile": "projectile/atlas.json",
+    "impact": "impact/atlas.json",
+    "death": "death/atlas.json",
+    "charge": "charge/atlas.json",
+    "heart": "heart/atlas.json",
+    "storm": "storm/atlas.json",
+    "sun": "sun/atlas.json",
+    "moon": "moon/atlas.json",
+    "boss0": "boss0/atlas.json",
+    "boss1": "boss1/atlas.json",
+    "boss2": "boss2/atlas.json",
+    "boss3": "boss3/atlas.json",
+    "boss4": "boss4/atlas.json",
+    "boss5": "boss5/atlas.json",
+    "boss6": "boss6/atlas.json",
+    "boss7": "boss7/atlas.json",
+    "boss8": "boss8/atlas.json",
+    "boss9": "boss9/atlas.json",
+    "splitter": "splitter/atlas.json",
+    "shielder": "shielder/atlas.json",
+    "dasher": "dasher/atlas.json",
+    "treasure": "treasure/atlas.json",
+    "ally0": "ally0/atlas.json",
+    "ally1": "ally1/atlas.json",
+    "towerglow": "towerglow/atlas.json",
+    "rotor": "rotor/atlas.json"
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "geometry": {
+    "shape": "square",
+    "stroke": 1,
+    "sides": 6
+  },
+  "vfx": {
+    "bg": "#031427",
+    "pattern": "grid",
+    "primary": "#38efff",
+    "accent": "#ff5cbd",
+    "particle": "square",
+    "trail": "#38efff",
+    "bloom": 0.65,
+    "vignette": 0.75,
+    "shake": 1
+  },
+  "ui": {
+    "font": "Barlow Condensed",
+    "panel": "#071929",
+    "border": "solid",
+    "button": "#ff5cbd",
+    "health": "#38efff",
+    "text": "#fff6e1"
+  },
+  "audio": {
+    "wave": "triangle",
+    "hz": 329,
+    "shot": "",
+    "impact": "",
+    "kill": "",
+    "music": ""
+  }
+}

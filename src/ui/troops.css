@@ -1,0 +1,72 @@
+.funds .troop {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  background: #111324ed;
+  border: 1px solid #b18c51;
+  color: #ffe19b;
+  border-radius: 9px;
+  padding: 3px 9px 3px 2px;
+  gap: 2px;
+  text-align: left;
+  font: 600 14px/1.1 "Barlow Condensed";
+  white-space: pre;
+  min-height: 40px;
+}
+.funds .troops {
+  display: contents;
+}
+.funds .troop em {
+  font-style: normal;
+  background: none;
+  border: 0;
+}
+@media (max-width: 1080px) {
+  .funds .troop em {
+    display: none;
+  }
+}
+.funds .troop i {
+  width: 36px;
+  height: 36px;
+  flex: none;
+  background: 0 0 / contain no-repeat;
+}
+.funds .troop:disabled {
+  opacity: 0.82;
+  color: #c1bdd2;
+  border-color: #696478;
+}
+.funds .troop:hover:enabled {
+  background: #383148;
+}
+@media (max-width: 960px) {
+  .funds .troop {
+    font-size: 12px;
+    padding: 2px 4px;
+    min-height: 33px;
+  }
+  .funds .troop i {
+    width: 23px;
+    height: 26px;
+  }
+}
+@media (max-width: 430px) {
+  .funds .troop i {
+    display: none;
+  }
+}
+@media (max-width: 1080px), (max-height: 575px) {
+  body:has(.hud) #toast {
+    left: 68%;
+    max-width: 49vw;
+    white-space: normal;
+    text-align: center;
+    padding: 6px 10px;
+  }
+}
+@media (max-width: 730px) {
+  .funds .troop i {
+    display: none;
+  }
+}

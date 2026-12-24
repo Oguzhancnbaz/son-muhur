@@ -1,0 +1,3007 @@
+{
+  "generatedAt": "2026-12-22T11:49:12.041Z",
+  "totalRuns": 601,
+  "elapsedSec": 170.1,
+  "groups": [
+    {
+      "label": "profile:beginner|meta0|heat0|sefer",
+      "runs": 31,
+      "winRate": 0.065,
+      "avgWave": 14.77,
+      "avgDeathWave": 14.41,
+      "avgSec": 311.8,
+      "avgCrystals": 284,
+      "avgGoldEarned": 6885,
+      "avgGoldSpent": 6663,
+      "avgShrineUses": 0,
+      "avgFusions": 0.58,
+      "treasureCatchRate": 0.905,
+      "caughtTr": 57,
+      "missedTr": 6,
+      "avgBuyCounts": [
+        12.2,
+        11.4,
+        3.6,
+        5.1,
+        3,
+        3.7
+      ],
+      "damageShare": {
+        "tower": 0.861,
+        "element": 0.118,
+        "fusion": 0.015,
+        "spec": 0.006,
+        "shrine": 0
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 6,
+          "winRate": 0.17
+        },
+        {
+          "el": 1,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 2,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 3,
+          "runs": 5,
+          "winRate": 0.2
+        },
+        {
+          "el": 4,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 5,
+          "runs": 5,
+          "winRate": 0
+        }
+      ],
+      "specWinRate": {
+        "executioner": {
+          "n": 8,
+          "winRate": 0
+        },
+        "soulbinder": {
+          "n": 5,
+          "winRate": 0
+        },
+        "chronomancer": {
+          "n": 4,
+          "winRate": 0
+        },
+        "stormcaller": {
+          "n": 10,
+          "winRate": 0.1
+        },
+        "guardian": {
+          "n": 3,
+          "winRate": 0.33
+        },
+        "alchemist": {
+          "n": 1,
+          "winRate": 0
+        }
+      },
+      "bossDeathCounts": {
+        "Karanlık Hükümdar": 6,
+        "Mühür Yiyen": 4,
+        "Ay Avcısı": 4,
+        "Kadim Ejderha": 4,
+        "Dişli Dev": 2
+      },
+      "bossAvgKill": {
+        "Örümcek Kraliçe": 9.9,
+        "Dişli Dev": 9.4,
+        "Boşluğun Gözü": 9.7,
+        "Kadim Ejderha": 9.8,
+        "Ay Avcısı": 7.9,
+        "Ölü Kral": 10.5,
+        "Buz Hanı": 9.6,
+        "Mühür Yiyen": 5.6,
+        "Karanlık Hükümdar": 7.9
+      },
+      "topCards": [
+        {
+          "id": 4,
+          "rate": 0.35
+        },
+        {
+          "id": 39,
+          "rate": 0.35
+        },
+        {
+          "id": 1,
+          "rate": 0.32
+        },
+        {
+          "id": 24,
+          "rate": 0.29
+        },
+        {
+          "id": 27,
+          "rate": 0.29
+        }
+      ],
+      "waveDeaths": {
+        "10": 9,
+        "13": 1,
+        "15": 13,
+        "20": 6
+      }
+    },
+    {
+      "label": "profile:random|meta0|heat0|sefer",
+      "runs": 31,
+      "winRate": 0,
+      "avgWave": 13.65,
+      "avgDeathWave": 13.65,
+      "avgSec": 289.3,
+      "avgCrystals": 245,
+      "avgGoldEarned": 6113,
+      "avgGoldSpent": 5829,
+      "avgShrineUses": 0,
+      "avgFusions": 0.48,
+      "treasureCatchRate": 0.714,
+      "caughtTr": 40,
+      "missedTr": 16,
+      "avgBuyCounts": [
+        11.3,
+        10.4,
+        5.5,
+        8,
+        2.4,
+        2.9
+      ],
+      "damageShare": {
+        "tower": 0.893,
+        "element": 0.087,
+        "fusion": 0.007,
+        "spec": 0.012,
+        "shrine": 0
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 6,
+          "winRate": 0
+        },
+        {
+          "el": 1,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 2,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 3,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 4,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 5,
+          "runs": 5,
+          "winRate": 0
+        }
+      ],
+      "specWinRate": {
+        "executioner": {
+          "n": 3,
+          "winRate": 0
+        },
+        "alchemist": {
+          "n": 4,
+          "winRate": 0
+        },
+        "none": {
+          "n": 3,
+          "winRate": 0
+        },
+        "stormcaller": {
+          "n": 5,
+          "winRate": 0
+        },
+        "guardian": {
+          "n": 6,
+          "winRate": 0
+        },
+        "chronomancer": {
+          "n": 5,
+          "winRate": 0
+        },
+        "soulbinder": {
+          "n": 5,
+          "winRate": 0
+        }
+      },
+      "bossDeathCounts": {
+        "Ay Avcısı": 5,
+        "Mühür Yiyen": 6,
+        "Karanlık Hükümdar": 4,
+        "Örümcek Kraliçe": 1,
+        "Ölü Kral": 2,
+        "Buz Hanı": 4,
+        "Kadim Ejderha": 3,
+        "Dişli Dev": 2
+      },
+      "bossAvgKill": {
+        "Örümcek Kraliçe": 15.2,
+        "Boşluğun Gözü": 8.3,
+        "Buz Hanı": 11.1,
+        "Kadim Ejderha": 7.4,
+        "Ölü Kral": 14.5,
+        "Dişli Dev": 9.1,
+        "Ay Avcısı": 7.3,
+        "Karanlık Hükümdar": 11.6
+      },
+      "topCards": [
+        {
+          "id": 35,
+          "rate": 0.32
+        },
+        {
+          "id": 25,
+          "rate": 0.29
+        },
+        {
+          "id": 27,
+          "rate": 0.26
+        },
+        {
+          "id": 29,
+          "rate": 0.26
+        },
+        {
+          "id": 5,
+          "rate": 0.23
+        }
+      ],
+      "waveDeaths": {
+        "5": 4,
+        "6": 1,
+        "10": 5,
+        "15": 14,
+        "17": 1,
+        "20": 6
+      }
+    },
+    {
+      "label": "profile:auto|meta0|heat0|sefer",
+      "runs": 31,
+      "winRate": 0.161,
+      "avgWave": 16.48,
+      "avgDeathWave": 15.81,
+      "avgSec": 352.9,
+      "avgCrystals": 359,
+      "avgGoldEarned": 9633,
+      "avgGoldSpent": 9245,
+      "avgShrineUses": 0,
+      "avgFusions": 0.87,
+      "treasureCatchRate": 0.986,
+      "caughtTr": 72,
+      "missedTr": 1,
+      "avgBuyCounts": [
+        12.9,
+        12.1,
+        4.3,
+        6,
+        3.6,
+        3.8
+      ],
+      "damageShare": {
+        "tower": 0.885,
+        "element": 0.092,
+        "fusion": 0.011,
+        "spec": 0.012,
+        "shrine": 0
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 6,
+          "winRate": 0
+        },
+        {
+          "el": 1,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 2,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 3,
+          "runs": 5,
+          "winRate": 0.4
+        },
+        {
+          "el": 4,
+          "runs": 5,
+          "winRate": 0.4
+        },
+        {
+          "el": 5,
+          "runs": 5,
+          "winRate": 0.2
+        }
+      ],
+      "specWinRate": {
+        "stormcaller": {
+          "n": 6,
+          "winRate": 0.17
+        },
+        "executioner": {
+          "n": 10,
+          "winRate": 0
+        },
+        "chronomancer": {
+          "n": 5,
+          "winRate": 0
+        },
+        "alchemist": {
+          "n": 5,
+          "winRate": 0.2
+        },
+        "soulbinder": {
+          "n": 2,
+          "winRate": 1
+        },
+        "guardian": {
+          "n": 3,
+          "winRate": 0.33
+        }
+      },
+      "bossDeathCounts": {
+        "Karanlık Hükümdar": 4,
+        "Kadim Ejderha": 4,
+        "Mühür Yiyen": 5,
+        "Ay Avcısı": 3,
+        "Dişli Dev": 1
+      },
+      "bossAvgKill": {
+        "Örümcek Kraliçe": 10.5,
+        "Boşluğun Gözü": 9.9,
+        "Dişli Dev": 9.5,
+        "Buz Hanı": 9.8,
+        "Mühür Yiyen": 5.1,
+        "Ölü Kral": 10.6,
+        "Karanlık Hükümdar": 9.1,
+        "Ay Avcısı": 6.8,
+        "Kadim Ejderha": 9
+      },
+      "topCards": [
+        {
+          "id": 25,
+          "rate": 0.39
+        },
+        {
+          "id": 29,
+          "rate": 0.39
+        },
+        {
+          "id": 24,
+          "rate": 0.32
+        },
+        {
+          "id": 9,
+          "rate": 0.29
+        },
+        {
+          "id": 27,
+          "rate": 0.29
+        }
+      ],
+      "waveDeaths": {
+        "10": 6,
+        "15": 9,
+        "16": 1,
+        "20": 10
+      }
+    },
+    {
+      "label": "profile:shrine_active|meta0|heat0|sefer",
+      "runs": 31,
+      "winRate": 0.226,
+      "avgWave": 17.94,
+      "avgDeathWave": 17.33,
+      "avgSec": 387.8,
+      "avgCrystals": 415,
+      "avgGoldEarned": 10243,
+      "avgGoldSpent": 9842,
+      "avgShrineUses": 40.3,
+      "avgFusions": 1.03,
+      "treasureCatchRate": 1,
+      "caughtTr": 80,
+      "missedTr": 0,
+      "avgBuyCounts": [
+        13.5,
+        12.7,
+        4.9,
+        6.5,
+        3.7,
+        4
+      ],
+      "damageShare": {
+        "tower": 0.838,
+        "element": 0.122,
+        "fusion": 0.011,
+        "spec": 0.013,
+        "shrine": 0.017
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 6,
+          "winRate": 0.33
+        },
+        {
+          "el": 1,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 2,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 3,
+          "runs": 5,
+          "winRate": 0.6
+        },
+        {
+          "el": 4,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 5,
+          "runs": 5,
+          "winRate": 0.4
+        }
+      ],
+      "specWinRate": {
+        "stormcaller": {
+          "n": 6,
+          "winRate": 0
+        },
+        "soulbinder": {
+          "n": 15,
+          "winRate": 0.27
+        },
+        "chronomancer": {
+          "n": 3,
+          "winRate": 0.67
+        },
+        "executioner": {
+          "n": 3,
+          "winRate": 0
+        },
+        "guardian": {
+          "n": 1,
+          "winRate": 0
+        },
+        "alchemist": {
+          "n": 3,
+          "winRate": 0.33
+        }
+      },
+      "bossDeathCounts": {
+        "Mühür Yiyen": 4,
+        "Karanlık Hükümdar": 4,
+        "Ay Avcısı": 2
+      },
+      "bossAvgKill": {
+        "Örümcek Kraliçe": 9.4,
+        "Kadim Ejderha": 10.2,
+        "Ay Avcısı": 8.3,
+        "Mühür Yiyen": 5.5,
+        "Dişli Dev": 9.2,
+        "Buz Hanı": 10.3,
+        "Boşluğun Gözü": 9.3,
+        "Karanlık Hükümdar": 9.6,
+        "Ölü Kral": 9.8
+      },
+      "topCards": [
+        {
+          "id": 26,
+          "rate": 0.42
+        },
+        {
+          "id": 35,
+          "rate": 0.39
+        },
+        {
+          "id": 28,
+          "rate": 0.35
+        },
+        {
+          "id": 29,
+          "rate": 0.35
+        },
+        {
+          "id": 24,
+          "rate": 0.32
+        }
+      ],
+      "waveDeaths": {
+        "15": 12,
+        "16": 1,
+        "20": 11
+      }
+    },
+    {
+      "label": "profile:economy|meta0|heat0|sefer",
+      "runs": 31,
+      "winRate": 0.194,
+      "avgWave": 16.06,
+      "avgDeathWave": 15.12,
+      "avgSec": 337.6,
+      "avgCrystals": 341,
+      "avgGoldEarned": 11399,
+      "avgGoldSpent": 10943,
+      "avgShrineUses": 0,
+      "avgFusions": 1.03,
+      "treasureCatchRate": 1,
+      "caughtTr": 73,
+      "missedTr": 0,
+      "avgBuyCounts": [
+        13.7,
+        13,
+        4.8,
+        6.6,
+        3.8,
+        3.8
+      ],
+      "damageShare": {
+        "tower": 0.864,
+        "element": 0.096,
+        "fusion": 0.013,
+        "spec": 0.028,
+        "shrine": 0
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 6,
+          "winRate": 0.17
+        },
+        {
+          "el": 1,
+          "runs": 5,
+          "winRate": 0.4
+        },
+        {
+          "el": 2,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 3,
+          "runs": 5,
+          "winRate": 0.4
+        },
+        {
+          "el": 4,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 5,
+          "runs": 5,
+          "winRate": 0.2
+        }
+      ],
+      "specWinRate": {
+        "soulbinder": {
+          "n": 5,
+          "winRate": 0.2
+        },
+        "alchemist": {
+          "n": 11,
+          "winRate": 0.09
+        },
+        "chronomancer": {
+          "n": 6,
+          "winRate": 0.17
+        },
+        "guardian": {
+          "n": 4,
+          "winRate": 0.75
+        },
+        "stormcaller": {
+          "n": 2,
+          "winRate": 0
+        },
+        "executioner": {
+          "n": 3,
+          "winRate": 0
+        }
+      },
+      "bossDeathCounts": {
+        "Buz Hanı": 2,
+        "Mühür Yiyen": 4,
+        "Dişli Dev": 3,
+        "Karanlık Hükümdar": 6,
+        "Ay Avcısı": 2,
+        "Kadim Ejderha": 1
+      },
+      "bossAvgKill": {
+        "Örümcek Kraliçe": 8.8,
+        "Boşluğun Gözü": 8.1,
+        "Karanlık Hükümdar": 7.6,
+        "Mühür Yiyen": 5,
+        "Ay Avcısı": 7.5,
+        "Kadim Ejderha": 8.2,
+        "Buz Hanı": 8.1,
+        "Ölü Kral": 10.1,
+        "Dişli Dev": 9.6
+      },
+      "topCards": [
+        {
+          "id": 5,
+          "rate": 0.61
+        },
+        {
+          "id": 7,
+          "rate": 0.58
+        },
+        {
+          "id": 38,
+          "rate": 0.52
+        },
+        {
+          "id": 9,
+          "rate": 0.45
+        },
+        {
+          "id": 15,
+          "rate": 0.45
+        }
+      ],
+      "waveDeaths": {
+        "10": 5,
+        "13": 1,
+        "15": 13,
+        "20": 6
+      }
+    },
+    {
+      "label": "profile:crit|meta0|heat0|sefer",
+      "runs": 31,
+      "winRate": 0.258,
+      "avgWave": 16.77,
+      "avgDeathWave": 15.65,
+      "avgSec": 353.9,
+      "avgCrystals": 381,
+      "avgGoldEarned": 9916,
+      "avgGoldSpent": 9604,
+      "avgShrineUses": 0,
+      "avgFusions": 1.06,
+      "treasureCatchRate": 0.923,
+      "caughtTr": 72,
+      "missedTr": 6,
+      "avgBuyCounts": [
+        13.3,
+        12,
+        3.9,
+        8.1,
+        3.4,
+        3.8
+      ],
+      "damageShare": {
+        "tower": 0.922,
+        "element": 0.053,
+        "fusion": 0.013,
+        "spec": 0.012,
+        "shrine": 0
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 6,
+          "winRate": 0.33
+        },
+        {
+          "el": 1,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 2,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 3,
+          "runs": 5,
+          "winRate": 0.2
+        },
+        {
+          "el": 4,
+          "runs": 5,
+          "winRate": 0.4
+        },
+        {
+          "el": 5,
+          "runs": 5,
+          "winRate": 0.6
+        }
+      ],
+      "specWinRate": {
+        "guardian": {
+          "n": 6,
+          "winRate": 0.67
+        },
+        "executioner": {
+          "n": 15,
+          "winRate": 0.2
+        },
+        "alchemist": {
+          "n": 4,
+          "winRate": 0
+        },
+        "stormcaller": {
+          "n": 5,
+          "winRate": 0
+        },
+        "soulbinder": {
+          "n": 1,
+          "winRate": 1
+        }
+      },
+      "bossDeathCounts": {
+        "Kadim Ejderha": 4,
+        "Mühür Yiyen": 3,
+        "Ay Avcısı": 1
+      },
+      "bossAvgKill": {
+        "Örümcek Kraliçe": 10.4,
+        "Boşluğun Gözü": 8.4,
+        "Karanlık Hükümdar": 8.8,
+        "Mühür Yiyen": 4.9,
+        "Dişli Dev": 8.9,
+        "Buz Hanı": 7.7,
+        "Ölü Kral": 9.9,
+        "Ay Avcısı": 5.7,
+        "Kadim Ejderha": 8.5
+      },
+      "topCards": [
+        {
+          "id": 29,
+          "rate": 0.55
+        },
+        {
+          "id": 24,
+          "rate": 0.52
+        },
+        {
+          "id": 10,
+          "rate": 0.45
+        },
+        {
+          "id": 3,
+          "rate": 0.42
+        },
+        {
+          "id": 18,
+          "rate": 0.42
+        }
+      ],
+      "waveDeaths": {
+        "10": 6,
+        "15": 8,
+        "20": 9
+      }
+    },
+    {
+      "label": "profile:defense|meta0|heat0|sefer",
+      "runs": 31,
+      "winRate": 0.323,
+      "avgWave": 17.39,
+      "avgDeathWave": 16.14,
+      "avgSec": 388,
+      "avgCrystals": 396,
+      "avgGoldEarned": 9731,
+      "avgGoldSpent": 9491,
+      "avgShrineUses": 41.4,
+      "avgFusions": 0.71,
+      "treasureCatchRate": 0.95,
+      "caughtTr": 76,
+      "missedTr": 4,
+      "avgBuyCounts": [
+        13.1,
+        12.3,
+        5.1,
+        6.4,
+        3.6,
+        4
+      ],
+      "damageShare": {
+        "tower": 0.859,
+        "element": 0.109,
+        "fusion": 0.008,
+        "spec": 0.01,
+        "shrine": 0.015
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 6,
+          "winRate": 0.5
+        },
+        {
+          "el": 1,
+          "runs": 5,
+          "winRate": 0.2
+        },
+        {
+          "el": 2,
+          "runs": 5,
+          "winRate": 0.2
+        },
+        {
+          "el": 3,
+          "runs": 5,
+          "winRate": 0.8
+        },
+        {
+          "el": 4,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 5,
+          "runs": 5,
+          "winRate": 0.2
+        }
+      ],
+      "specWinRate": {
+        "guardian": {
+          "n": 13,
+          "winRate": 0.23
+        },
+        "alchemist": {
+          "n": 4,
+          "winRate": 0.25
+        },
+        "stormcaller": {
+          "n": 2,
+          "winRate": 0
+        },
+        "soulbinder": {
+          "n": 1,
+          "winRate": 1
+        },
+        "chronomancer": {
+          "n": 4,
+          "winRate": 0.75
+        },
+        "executioner": {
+          "n": 7,
+          "winRate": 0.29
+        }
+      },
+      "bossDeathCounts": {
+        "Karanlık Hükümdar": 6,
+        "Mühür Yiyen": 4,
+        "Buz Hanı": 3,
+        "Dişli Dev": 1,
+        "Ay Avcısı": 2
+      },
+      "bossAvgKill": {
+        "Örümcek Kraliçe": 10.6,
+        "Boşluğun Gözü": 10.5,
+        "Ay Avcısı": 12.4,
+        "Mühür Yiyen": 8.6,
+        "Kadim Ejderha": 10.1,
+        "Buz Hanı": 10.9,
+        "Ölü Kral": 10.5,
+        "Dişli Dev": 10.9,
+        "Karanlık Hükümdar": 11
+      },
+      "topCards": [
+        {
+          "id": 27,
+          "rate": 0.65
+        },
+        {
+          "id": 4,
+          "rate": 0.52
+        },
+        {
+          "id": 6,
+          "rate": 0.52
+        },
+        {
+          "id": 30,
+          "rate": 0.52
+        },
+        {
+          "id": 25,
+          "rate": 0.48
+        }
+      ],
+      "waveDeaths": {
+        "10": 1,
+        "14": 1,
+        "15": 13,
+        "20": 6
+      }
+    },
+    {
+      "label": "profile:optimized|meta0|heat0|sefer",
+      "runs": 31,
+      "winRate": 0.161,
+      "avgWave": 16.39,
+      "avgDeathWave": 15.69,
+      "avgSec": 351.3,
+      "avgCrystals": 348,
+      "avgGoldEarned": 8928,
+      "avgGoldSpent": 8574,
+      "avgShrineUses": 35.9,
+      "avgFusions": 1.19,
+      "treasureCatchRate": 1,
+      "caughtTr": 73,
+      "missedTr": 0,
+      "avgBuyCounts": [
+        12.4,
+        11.5,
+        3.9,
+        6.4,
+        3.5,
+        3.9
+      ],
+      "damageShare": {
+        "tower": 0.792,
+        "element": 0.161,
+        "fusion": 0.016,
+        "spec": 0.013,
+        "shrine": 0.018
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 6,
+          "winRate": 0
+        },
+        {
+          "el": 1,
+          "runs": 5,
+          "winRate": 0.2
+        },
+        {
+          "el": 2,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 3,
+          "runs": 5,
+          "winRate": 0.2
+        },
+        {
+          "el": 4,
+          "runs": 5,
+          "winRate": 0.4
+        },
+        {
+          "el": 5,
+          "runs": 5,
+          "winRate": 0.2
+        }
+      ],
+      "specWinRate": {
+        "soulbinder": {
+          "n": 5,
+          "winRate": 0
+        },
+        "stormcaller": {
+          "n": 17,
+          "winRate": 0.24
+        },
+        "chronomancer": {
+          "n": 3,
+          "winRate": 0
+        },
+        "executioner": {
+          "n": 3,
+          "winRate": 0.33
+        },
+        "alchemist": {
+          "n": 1,
+          "winRate": 0
+        },
+        "guardian": {
+          "n": 2,
+          "winRate": 0
+        }
+      },
+      "bossDeathCounts": {
+        "Buz Hanı": 3,
+        "Mühür Yiyen": 5,
+        "Kadim Ejderha": 1,
+        "Karanlık Hükümdar": 3,
+        "Ay Avcısı": 3,
+        "Dişli Dev": 1
+      },
+      "bossAvgKill": {
+        "Örümcek Kraliçe": 9.6,
+        "Dişli Dev": 9.6,
+        "Boşluğun Gözü": 10.2,
+        "Buz Hanı": 9.7,
+        "Mühür Yiyen": 5.4,
+        "Karanlık Hükümdar": 10.1,
+        "Kadim Ejderha": 9.6,
+        "Ay Avcısı": 8.7,
+        "Ölü Kral": 9.8
+      },
+      "topCards": [
+        {
+          "id": 26,
+          "rate": 0.52
+        },
+        {
+          "id": 39,
+          "rate": 0.52
+        },
+        {
+          "id": 29,
+          "rate": 0.45
+        },
+        {
+          "id": 32,
+          "rate": 0.39
+        },
+        {
+          "id": 35,
+          "rate": 0.39
+        }
+      ],
+      "waveDeaths": {
+        "10": 4,
+        "15": 12,
+        "16": 3,
+        "20": 7
+      }
+    },
+    {
+      "label": "tier:meta0|optimized|heat0|sefer",
+      "runs": 25,
+      "winRate": 0.2,
+      "avgWave": 16,
+      "avgDeathWave": 15,
+      "avgSec": 339.2,
+      "avgCrystals": 337,
+      "avgGoldEarned": 9341,
+      "avgGoldSpent": 8985,
+      "avgShrineUses": 35.6,
+      "avgFusions": 0.84,
+      "treasureCatchRate": 1,
+      "caughtTr": 58,
+      "missedTr": 0,
+      "avgBuyCounts": [
+        12.8,
+        11.8,
+        4.2,
+        6.7,
+        3.6,
+        3.8
+      ],
+      "damageShare": {
+        "tower": 0.807,
+        "element": 0.157,
+        "fusion": 0.008,
+        "spec": 0.009,
+        "shrine": 0.019
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 5,
+          "winRate": 0.2
+        },
+        {
+          "el": 1,
+          "runs": 4,
+          "winRate": 0
+        },
+        {
+          "el": 2,
+          "runs": 4,
+          "winRate": 0.25
+        },
+        {
+          "el": 3,
+          "runs": 4,
+          "winRate": 0.5
+        },
+        {
+          "el": 4,
+          "runs": 4,
+          "winRate": 0.25
+        },
+        {
+          "el": 5,
+          "runs": 4,
+          "winRate": 0
+        }
+      ],
+      "specWinRate": {
+        "stormcaller": {
+          "n": 15,
+          "winRate": 0.13
+        },
+        "chronomancer": {
+          "n": 4,
+          "winRate": 0.25
+        },
+        "alchemist": {
+          "n": 3,
+          "winRate": 0.33
+        },
+        "guardian": {
+          "n": 2,
+          "winRate": 0
+        },
+        "executioner": {
+          "n": 1,
+          "winRate": 1
+        }
+      },
+      "bossDeathCounts": {
+        "Mühür Yiyen": 3,
+        "Kadim Ejderha": 1,
+        "Karanlık Hükümdar": 4,
+        "Ay Avcısı": 4,
+        "Dişli Dev": 1,
+        "Buz Hanı": 1
+      },
+      "bossAvgKill": {
+        "Taş Muhafız": 10.4,
+        "Dişli Dev": 10.2,
+        "Ay Avcısı": 9.7,
+        "Boşluğun Gözü": 8.3,
+        "Buz Hanı": 7.5,
+        "Kadim Ejderha": 9.3,
+        "Karanlık Hükümdar": 7,
+        "Mühür Yiyen": 5.1,
+        "Örümcek Kraliçe": 9.3
+      },
+      "topCards": [
+        {
+          "id": 1,
+          "rate": 0.52
+        },
+        {
+          "id": 30,
+          "rate": 0.4
+        },
+        {
+          "id": 39,
+          "rate": 0.4
+        },
+        {
+          "id": 28,
+          "rate": 0.36
+        },
+        {
+          "id": 0,
+          "rate": 0.32
+        }
+      ],
+      "waveDeaths": {
+        "10": 4,
+        "15": 12,
+        "20": 4
+      }
+    },
+    {
+      "label": "tier:early|optimized|heat0|sefer",
+      "runs": 25,
+      "winRate": 0.88,
+      "avgWave": 20,
+      "avgDeathWave": 20,
+      "avgSec": 417.9,
+      "avgCrystals": 592,
+      "avgGoldEarned": 18577,
+      "avgGoldSpent": 17999,
+      "avgShrineUses": 43.6,
+      "avgFusions": 1.68,
+      "treasureCatchRate": 1,
+      "caughtTr": 76,
+      "missedTr": 0,
+      "avgBuyCounts": [
+        16.3,
+        15.2,
+        6,
+        9.8,
+        4,
+        4
+      ],
+      "damageShare": {
+        "tower": 0.796,
+        "element": 0.152,
+        "fusion": 0.016,
+        "spec": 0.016,
+        "shrine": 0.021
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 5,
+          "winRate": 1
+        },
+        {
+          "el": 1,
+          "runs": 4,
+          "winRate": 0.75
+        },
+        {
+          "el": 2,
+          "runs": 4,
+          "winRate": 0.75
+        },
+        {
+          "el": 3,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 4,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 5,
+          "runs": 4,
+          "winRate": 0.75
+        }
+      ],
+      "specWinRate": {
+        "alchemist": {
+          "n": 4,
+          "winRate": 1
+        },
+        "executioner": {
+          "n": 3,
+          "winRate": 0.67
+        },
+        "stormcaller": {
+          "n": 11,
+          "winRate": 0.82
+        },
+        "guardian": {
+          "n": 3,
+          "winRate": 1
+        },
+        "chronomancer": {
+          "n": 2,
+          "winRate": 1
+        },
+        "soulbinder": {
+          "n": 2,
+          "winRate": 1
+        }
+      },
+      "bossDeathCounts": {
+        "Mühür Yiyen": 1
+      },
+      "bossAvgKill": {
+        "Taş Muhafız": 8.9,
+        "Dişli Dev": 6.8,
+        "Buz Hanı": 6,
+        "Mühür Yiyen": 4.5,
+        "Kadim Ejderha": 6.5,
+        "Karanlık Hükümdar": 6.4,
+        "Boşluğun Gözü": 7.1,
+        "Ay Avcısı": 5.2,
+        "Örümcek Kraliçe": 8
+      },
+      "topCards": [
+        {
+          "id": 1,
+          "rate": 0.52
+        },
+        {
+          "id": 10,
+          "rate": 0.48
+        },
+        {
+          "id": 26,
+          "rate": 0.48
+        },
+        {
+          "id": 39,
+          "rate": 0.48
+        },
+        {
+          "id": 3,
+          "rate": 0.44
+        }
+      ],
+      "waveDeaths": {
+        "20": 3
+      }
+    },
+    {
+      "label": "tier:mid|optimized|heat0|sefer",
+      "runs": 25,
+      "winRate": 1,
+      "avgWave": 20,
+      "avgDeathWave": null,
+      "avgSec": 405.8,
+      "avgCrystals": 682,
+      "avgGoldEarned": 21489,
+      "avgGoldSpent": 20731,
+      "avgShrineUses": 46.4,
+      "avgFusions": 1.28,
+      "treasureCatchRate": 1,
+      "caughtTr": 77,
+      "missedTr": 0,
+      "avgBuyCounts": [
+        17.2,
+        16,
+        6,
+        10.2,
+        4,
+        4
+      ],
+      "damageShare": {
+        "tower": 0.776,
+        "element": 0.161,
+        "fusion": 0.012,
+        "spec": 0.024,
+        "shrine": 0.028
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 5,
+          "winRate": 1
+        },
+        {
+          "el": 1,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 2,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 3,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 4,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 5,
+          "runs": 4,
+          "winRate": 1
+        }
+      ],
+      "specWinRate": {
+        "executioner": {
+          "n": 5,
+          "winRate": 1
+        },
+        "stormcaller": {
+          "n": 12,
+          "winRate": 1
+        },
+        "alchemist": {
+          "n": 1,
+          "winRate": 1
+        },
+        "chronomancer": {
+          "n": 3,
+          "winRate": 1
+        },
+        "guardian": {
+          "n": 3,
+          "winRate": 1
+        },
+        "soulbinder": {
+          "n": 1,
+          "winRate": 1
+        }
+      },
+      "bossDeathCounts": {},
+      "bossAvgKill": {
+        "Taş Muhafız": 7.4,
+        "Dişli Dev": 5.3,
+        "Karanlık Hükümdar": 3.4,
+        "Mühür Yiyen": 3.5,
+        "Kadim Ejderha": 5.6,
+        "Ay Avcısı": 4.8,
+        "Boşluğun Gözü": 4.5,
+        "Buz Hanı": 4.9,
+        "Örümcek Kraliçe": 6.4
+      },
+      "topCards": [
+        {
+          "id": 5,
+          "rate": 0.56
+        },
+        {
+          "id": 29,
+          "rate": 0.56
+        },
+        {
+          "id": 1,
+          "rate": 0.48
+        },
+        {
+          "id": 10,
+          "rate": 0.44
+        },
+        {
+          "id": 26,
+          "rate": 0.44
+        }
+      ],
+      "waveDeaths": {}
+    },
+    {
+      "label": "tier:late|optimized|heat0|sefer",
+      "runs": 25,
+      "winRate": 1,
+      "avgWave": 20,
+      "avgDeathWave": null,
+      "avgSec": 398.3,
+      "avgCrystals": 740,
+      "avgGoldEarned": 26182,
+      "avgGoldSpent": 25345,
+      "avgShrineUses": 44.1,
+      "avgFusions": 1.48,
+      "treasureCatchRate": 1,
+      "caughtTr": 75,
+      "missedTr": 0,
+      "avgBuyCounts": [
+        18.2,
+        16.8,
+        6,
+        10.6,
+        4,
+        4
+      ],
+      "damageShare": {
+        "tower": 0.739,
+        "element": 0.176,
+        "fusion": 0.024,
+        "spec": 0.025,
+        "shrine": 0.035
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 5,
+          "winRate": 1
+        },
+        {
+          "el": 1,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 2,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 3,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 4,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 5,
+          "runs": 4,
+          "winRate": 1
+        }
+      ],
+      "specWinRate": {
+        "stormcaller": {
+          "n": 13,
+          "winRate": 1
+        },
+        "chronomancer": {
+          "n": 2,
+          "winRate": 1
+        },
+        "soulbinder": {
+          "n": 3,
+          "winRate": 1
+        },
+        "guardian": {
+          "n": 4,
+          "winRate": 1
+        },
+        "executioner": {
+          "n": 1,
+          "winRate": 1
+        },
+        "alchemist": {
+          "n": 2,
+          "winRate": 1
+        }
+      },
+      "bossDeathCounts": {},
+      "bossAvgKill": {
+        "Taş Muhafız": 5.9,
+        "Dişli Dev": 3.5,
+        "Ay Avcısı": 3,
+        "Mühür Yiyen": 2.7,
+        "Kadim Ejderha": 3.6,
+        "Buz Hanı": 3.8,
+        "Boşluğun Gözü": 3.9,
+        "Karanlık Hükümdar": 3.7,
+        "Örümcek Kraliçe": 5.6
+      },
+      "topCards": [
+        {
+          "id": 35,
+          "rate": 0.56
+        },
+        {
+          "id": 28,
+          "rate": 0.52
+        },
+        {
+          "id": 30,
+          "rate": 0.52
+        },
+        {
+          "id": 10,
+          "rate": 0.48
+        },
+        {
+          "id": 1,
+          "rate": 0.44
+        }
+      ],
+      "waveDeaths": {}
+    },
+    {
+      "label": "tier:max|optimized|heat0|sefer",
+      "runs": 25,
+      "winRate": 1,
+      "avgWave": 20,
+      "avgDeathWave": null,
+      "avgSec": 393.5,
+      "avgCrystals": 895,
+      "avgGoldEarned": 29196,
+      "avgGoldSpent": 28207,
+      "avgShrineUses": 41.7,
+      "avgFusions": 1.12,
+      "treasureCatchRate": 1,
+      "caughtTr": 77,
+      "missedTr": 0,
+      "avgBuyCounts": [
+        18.6,
+        17.3,
+        6,
+        11.2,
+        4,
+        4
+      ],
+      "damageShare": {
+        "tower": 0.715,
+        "element": 0.189,
+        "fusion": 0.016,
+        "spec": 0.04,
+        "shrine": 0.04
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 5,
+          "winRate": 1
+        },
+        {
+          "el": 1,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 2,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 3,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 4,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 5,
+          "runs": 4,
+          "winRate": 1
+        }
+      ],
+      "specWinRate": {
+        "stormcaller": {
+          "n": 11,
+          "winRate": 1
+        },
+        "chronomancer": {
+          "n": 2,
+          "winRate": 1
+        },
+        "alchemist": {
+          "n": 4,
+          "winRate": 1
+        },
+        "guardian": {
+          "n": 1,
+          "winRate": 1
+        },
+        "soulbinder": {
+          "n": 5,
+          "winRate": 1
+        },
+        "executioner": {
+          "n": 2,
+          "winRate": 1
+        }
+      },
+      "bossDeathCounts": {},
+      "bossAvgKill": {
+        "Taş Muhafız": 5,
+        "Kadim Ejderha": 2.9,
+        "Karanlık Hükümdar": 2.8,
+        "Mühür Yiyen": 2.4,
+        "Ay Avcısı": 3.4,
+        "Boşluğun Gözü": 2.7,
+        "Dişli Dev": 2.9,
+        "Buz Hanı": 3.1,
+        "Örümcek Kraliçe": 4.6
+      },
+      "topCards": [
+        {
+          "id": 1,
+          "rate": 0.56
+        },
+        {
+          "id": 26,
+          "rate": 0.52
+        },
+        {
+          "id": 33,
+          "rate": 0.48
+        },
+        {
+          "id": 7,
+          "rate": 0.44
+        },
+        {
+          "id": 35,
+          "rate": 0.44
+        }
+      ],
+      "waveDeaths": {}
+    },
+    {
+      "label": "heat:0|late|optimized|sefer",
+      "runs": 20,
+      "winRate": 1,
+      "avgWave": 20,
+      "avgDeathWave": null,
+      "avgSec": 400,
+      "avgCrystals": 740,
+      "avgGoldEarned": 26485,
+      "avgGoldSpent": 25713,
+      "avgShrineUses": 43.5,
+      "avgFusions": 1.3,
+      "treasureCatchRate": 1,
+      "caughtTr": 61,
+      "missedTr": 0,
+      "avgBuyCounts": [
+        18.1,
+        16.8,
+        6,
+        10.8,
+        4,
+        4
+      ],
+      "damageShare": {
+        "tower": 0.719,
+        "element": 0.191,
+        "fusion": 0.019,
+        "spec": 0.039,
+        "shrine": 0.032
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 1,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 2,
+          "runs": 3,
+          "winRate": 1
+        },
+        {
+          "el": 3,
+          "runs": 3,
+          "winRate": 1
+        },
+        {
+          "el": 4,
+          "runs": 3,
+          "winRate": 1
+        },
+        {
+          "el": 5,
+          "runs": 3,
+          "winRate": 1
+        }
+      ],
+      "specWinRate": {
+        "chronomancer": {
+          "n": 4,
+          "winRate": 1
+        },
+        "executioner": {
+          "n": 2,
+          "winRate": 1
+        },
+        "stormcaller": {
+          "n": 9,
+          "winRate": 1
+        },
+        "alchemist": {
+          "n": 4,
+          "winRate": 1
+        },
+        "soulbinder": {
+          "n": 1,
+          "winRate": 1
+        }
+      },
+      "bossDeathCounts": {},
+      "bossAvgKill": {
+        "Örümcek Kraliçe": 5.6,
+        "Boşluğun Gözü": 3.8,
+        "Buz Hanı": 4.2,
+        "Mühür Yiyen": 3,
+        "Kadim Ejderha": 3.9,
+        "Karanlık Hükümdar": 4,
+        "Ay Avcısı": 3.8,
+        "Dişli Dev": 4.1,
+        "Ölü Kral": 6
+      },
+      "topCards": [
+        {
+          "id": 7,
+          "rate": 0.5
+        },
+        {
+          "id": 24,
+          "rate": 0.5
+        },
+        {
+          "id": 39,
+          "rate": 0.5
+        },
+        {
+          "id": 28,
+          "rate": 0.45
+        },
+        {
+          "id": 0,
+          "rate": 0.4
+        }
+      ],
+      "waveDeaths": {}
+    },
+    {
+      "label": "heat:1|late|optimized|sefer",
+      "runs": 20,
+      "winRate": 1,
+      "avgWave": 20,
+      "avgDeathWave": null,
+      "avgSec": 397.6,
+      "avgCrystals": 1099,
+      "avgGoldEarned": 26574,
+      "avgGoldSpent": 25820,
+      "avgShrineUses": 41.4,
+      "avgFusions": 1.65,
+      "treasureCatchRate": 1,
+      "caughtTr": 60,
+      "missedTr": 0,
+      "avgBuyCounts": [
+        18.1,
+        16.9,
+        6,
+        10.7,
+        4,
+        4
+      ],
+      "damageShare": {
+        "tower": 0.757,
+        "element": 0.174,
+        "fusion": 0.015,
+        "spec": 0.021,
+        "shrine": 0.033
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 1,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 2,
+          "runs": 3,
+          "winRate": 1
+        },
+        {
+          "el": 3,
+          "runs": 3,
+          "winRate": 1
+        },
+        {
+          "el": 4,
+          "runs": 3,
+          "winRate": 1
+        },
+        {
+          "el": 5,
+          "runs": 3,
+          "winRate": 1
+        }
+      ],
+      "specWinRate": {
+        "stormcaller": {
+          "n": 12,
+          "winRate": 1
+        },
+        "soulbinder": {
+          "n": 4,
+          "winRate": 1
+        },
+        "alchemist": {
+          "n": 2,
+          "winRate": 1
+        },
+        "chronomancer": {
+          "n": 2,
+          "winRate": 1
+        }
+      },
+      "bossDeathCounts": {},
+      "bossAvgKill": {
+        "Örümcek Kraliçe": 5.5,
+        "Boşluğun Gözü": 3.4,
+        "Buz Hanı": 4.7,
+        "Mühür Yiyen": 3,
+        "Karanlık Hükümdar": 3.8,
+        "Kadim Ejderha": 3.6,
+        "Ay Avcısı": 3.9,
+        "Dişli Dev": 3.7,
+        "Ölü Kral": 5.8
+      },
+      "topCards": [
+        {
+          "id": 3,
+          "rate": 0.5
+        },
+        {
+          "id": 26,
+          "rate": 0.5
+        },
+        {
+          "id": 39,
+          "rate": 0.5
+        },
+        {
+          "id": 28,
+          "rate": 0.45
+        },
+        {
+          "id": 10,
+          "rate": 0.4
+        }
+      ],
+      "waveDeaths": {}
+    },
+    {
+      "label": "heat:2|late|optimized|sefer",
+      "runs": 20,
+      "winRate": 1,
+      "avgWave": 20,
+      "avgDeathWave": null,
+      "avgSec": 395.9,
+      "avgCrystals": 1296,
+      "avgGoldEarned": 27168,
+      "avgGoldSpent": 26185,
+      "avgShrineUses": 41.9,
+      "avgFusions": 1.8,
+      "treasureCatchRate": 1,
+      "caughtTr": 63,
+      "missedTr": 0,
+      "avgBuyCounts": [
+        18.3,
+        16.8,
+        6,
+        10.7,
+        4,
+        4
+      ],
+      "damageShare": {
+        "tower": 0.791,
+        "element": 0.153,
+        "fusion": 0.014,
+        "spec": 0.018,
+        "shrine": 0.024
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 1,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 2,
+          "runs": 3,
+          "winRate": 1
+        },
+        {
+          "el": 3,
+          "runs": 3,
+          "winRate": 1
+        },
+        {
+          "el": 4,
+          "runs": 3,
+          "winRate": 1
+        },
+        {
+          "el": 5,
+          "runs": 3,
+          "winRate": 1
+        }
+      ],
+      "specWinRate": {
+        "stormcaller": {
+          "n": 10,
+          "winRate": 1
+        },
+        "alchemist": {
+          "n": 2,
+          "winRate": 1
+        },
+        "executioner": {
+          "n": 3,
+          "winRate": 1
+        },
+        "soulbinder": {
+          "n": 2,
+          "winRate": 1
+        },
+        "guardian": {
+          "n": 2,
+          "winRate": 1
+        },
+        "chronomancer": {
+          "n": 1,
+          "winRate": 1
+        }
+      },
+      "bossDeathCounts": {},
+      "bossAvgKill": {
+        "Örümcek Kraliçe": 5.2,
+        "Dişli Dev": 3.7,
+        "Buz Hanı": 4.4,
+        "Mühür Yiyen": 3.1,
+        "Boşluğun Gözü": 3.6,
+        "Karanlık Hükümdar": 3.9,
+        "Kadim Ejderha": 3.9,
+        "Ay Avcısı": 3.9,
+        "Ölü Kral": 5.5
+      },
+      "topCards": [
+        {
+          "id": 39,
+          "rate": 0.55
+        },
+        {
+          "id": 7,
+          "rate": 0.5
+        },
+        {
+          "id": 31,
+          "rate": 0.45
+        },
+        {
+          "id": 1,
+          "rate": 0.4
+        },
+        {
+          "id": 15,
+          "rate": 0.4
+        }
+      ],
+      "waveDeaths": {}
+    },
+    {
+      "label": "heat:3|late|optimized|sefer",
+      "runs": 20,
+      "winRate": 0.7,
+      "avgWave": 20,
+      "avgDeathWave": 20,
+      "avgSec": 401.7,
+      "avgCrystals": 1542,
+      "avgGoldEarned": 26151,
+      "avgGoldSpent": 25409,
+      "avgShrineUses": 47.3,
+      "avgFusions": 1.45,
+      "treasureCatchRate": 1,
+      "caughtTr": 61,
+      "missedTr": 0,
+      "avgBuyCounts": [
+        18.1,
+        16.8,
+        6,
+        10.7,
+        4,
+        4
+      ],
+      "damageShare": {
+        "tower": 0.842,
+        "element": 0.131,
+        "fusion": 0.006,
+        "spec": 0.006,
+        "shrine": 0.014
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 4,
+          "winRate": 1
+        },
+        {
+          "el": 1,
+          "runs": 4,
+          "winRate": 0.5
+        },
+        {
+          "el": 2,
+          "runs": 3,
+          "winRate": 1
+        },
+        {
+          "el": 3,
+          "runs": 3,
+          "winRate": 0.67
+        },
+        {
+          "el": 4,
+          "runs": 3,
+          "winRate": 1
+        },
+        {
+          "el": 5,
+          "runs": 3,
+          "winRate": 0
+        }
+      ],
+      "specWinRate": {
+        "stormcaller": {
+          "n": 11,
+          "winRate": 0.55
+        },
+        "executioner": {
+          "n": 2,
+          "winRate": 1
+        },
+        "guardian": {
+          "n": 1,
+          "winRate": 1
+        },
+        "chronomancer": {
+          "n": 5,
+          "winRate": 0.8
+        },
+        "soulbinder": {
+          "n": 1,
+          "winRate": 1
+        }
+      },
+      "bossDeathCounts": {},
+      "bossAvgKill": {
+        "Örümcek Kraliçe": 5.2,
+        "Dişli Dev": 4.3,
+        "Ay Avcısı": 5.1,
+        "Mühür Yiyen": 4.1,
+        "Buz Hanı": 5.3,
+        "Boşluğun Gözü": 4.5,
+        "Karanlık Hükümdar": 5.5,
+        "Kadim Ejderha": 4.2,
+        "Ölü Kral": 5.7
+      },
+      "topCards": [
+        {
+          "id": 35,
+          "rate": 0.7
+        },
+        {
+          "id": 28,
+          "rate": 0.5
+        },
+        {
+          "id": 10,
+          "rate": 0.45
+        },
+        {
+          "id": 29,
+          "rate": 0.45
+        },
+        {
+          "id": 5,
+          "rate": 0.4
+        }
+      ],
+      "waveDeaths": {
+        "20": 6
+      }
+    },
+    {
+      "label": "heat:4|late|optimized|sefer",
+      "runs": 20,
+      "winRate": 0.2,
+      "avgWave": 18.95,
+      "avgDeathWave": 18.69,
+      "avgSec": 383.5,
+      "avgCrystals": 1738,
+      "avgGoldEarned": 26322,
+      "avgGoldSpent": 25412,
+      "avgShrineUses": 39.9,
+      "avgFusions": 1.5,
+      "treasureCatchRate": 1,
+      "caughtTr": 56,
+      "missedTr": 0,
+      "avgBuyCounts": [
+        17,
+        15.8,
+        5.8,
+        10,
+        4,
+        4
+      ],
+      "damageShare": {
+        "tower": 0.864,
+        "element": 0.11,
+        "fusion": 0.005,
+        "spec": 0.008,
+        "shrine": 0.013
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 4,
+          "winRate": 0.5
+        },
+        {
+          "el": 1,
+          "runs": 4,
+          "winRate": 0
+        },
+        {
+          "el": 2,
+          "runs": 3,
+          "winRate": 0
+        },
+        {
+          "el": 3,
+          "runs": 3,
+          "winRate": 0
+        },
+        {
+          "el": 4,
+          "runs": 3,
+          "winRate": 0.67
+        },
+        {
+          "el": 5,
+          "runs": 3,
+          "winRate": 0
+        }
+      ],
+      "specWinRate": {
+        "soulbinder": {
+          "n": 5,
+          "winRate": 0.2
+        },
+        "stormcaller": {
+          "n": 9,
+          "winRate": 0.11
+        },
+        "alchemist": {
+          "n": 3,
+          "winRate": 0.33
+        },
+        "chronomancer": {
+          "n": 1,
+          "winRate": 1
+        },
+        "executioner": {
+          "n": 2,
+          "winRate": 0
+        }
+      },
+      "bossDeathCounts": {
+        "Karanlık Hükümdar": 1,
+        "Mühür Yiyen": 1
+      },
+      "bossAvgKill": {
+        "Örümcek Kraliçe": 6.1,
+        "Kadim Ejderha": 4.9,
+        "Ay Avcısı": 4.6,
+        "Mühür Yiyen": 4.6,
+        "Dişli Dev": 6.9,
+        "Buz Hanı": 6.2,
+        "Boşluğun Gözü": 5.1,
+        "Karanlık Hükümdar": 7.3,
+        "Ölü Kral": 6.4
+      },
+      "topCards": [
+        {
+          "id": 39,
+          "rate": 0.55
+        },
+        {
+          "id": 38,
+          "rate": 0.5
+        },
+        {
+          "id": 32,
+          "rate": 0.45
+        },
+        {
+          "id": 5,
+          "rate": 0.4
+        },
+        {
+          "id": 21,
+          "rate": 0.4
+        }
+      ],
+      "waveDeaths": {
+        "10": 1,
+        "15": 2,
+        "19": 1,
+        "20": 12
+      }
+    },
+    {
+      "label": "heat:5|late|optimized|sefer",
+      "runs": 20,
+      "winRate": 0,
+      "avgWave": 16,
+      "avgDeathWave": 16,
+      "avgSec": 315,
+      "avgCrystals": 1497,
+      "avgGoldEarned": 21013,
+      "avgGoldSpent": 20316,
+      "avgShrineUses": 30.7,
+      "avgFusions": 0.8,
+      "treasureCatchRate": 1,
+      "caughtTr": 47,
+      "missedTr": 0,
+      "avgBuyCounts": [
+        15.7,
+        14.7,
+        5.5,
+        9.3,
+        4,
+        4
+      ],
+      "damageShare": {
+        "tower": 0.862,
+        "element": 0.116,
+        "fusion": 0.005,
+        "spec": 0.006,
+        "shrine": 0.012
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 4,
+          "winRate": 0
+        },
+        {
+          "el": 1,
+          "runs": 4,
+          "winRate": 0
+        },
+        {
+          "el": 2,
+          "runs": 3,
+          "winRate": 0
+        },
+        {
+          "el": 3,
+          "runs": 3,
+          "winRate": 0
+        },
+        {
+          "el": 4,
+          "runs": 3,
+          "winRate": 0
+        },
+        {
+          "el": 5,
+          "runs": 3,
+          "winRate": 0
+        }
+      ],
+      "specWinRate": {
+        "guardian": {
+          "n": 1,
+          "winRate": 0
+        },
+        "stormcaller": {
+          "n": 11,
+          "winRate": 0
+        },
+        "executioner": {
+          "n": 4,
+          "winRate": 0
+        },
+        "chronomancer": {
+          "n": 1,
+          "winRate": 0
+        },
+        "soulbinder": {
+          "n": 3,
+          "winRate": 0
+        }
+      },
+      "bossDeathCounts": {
+        "Ay Avcısı": 2,
+        "Karanlık Hükümdar": 2,
+        "Kadim Ejderha": 1
+      },
+      "bossAvgKill": {
+        "Örümcek Kraliçe": 5.9,
+        "Kadim Ejderha": 5.1,
+        "Buz Hanı": 7.4,
+        "Mühür Yiyen": 5.4,
+        "Dişli Dev": 5.7,
+        "Karanlık Hükümdar": 4.8,
+        "Boşluğun Gözü": 5,
+        "Ay Avcısı": 4.9,
+        "Ölü Kral": 5.9
+      },
+      "topCards": [
+        {
+          "id": 28,
+          "rate": 0.4
+        },
+        {
+          "id": 5,
+          "rate": 0.35
+        },
+        {
+          "id": 7,
+          "rate": 0.35
+        },
+        {
+          "id": 14,
+          "rate": 0.35
+        },
+        {
+          "id": 35,
+          "rate": 0.35
+        }
+      ],
+      "waveDeaths": {
+        "10": 2,
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "15": 6,
+        "16": 1,
+        "18": 2,
+        "20": 6
+      }
+    },
+    {
+      "label": "mode:cetin|meta0|optimized",
+      "runs": 31,
+      "winRate": 0.065,
+      "avgWave": 15.35,
+      "avgDeathWave": 15.03,
+      "avgSec": 327.8,
+      "avgCrystals": 301,
+      "avgGoldEarned": 8175,
+      "avgGoldSpent": 7932,
+      "avgShrineUses": 32.9,
+      "avgFusions": 1.1,
+      "treasureCatchRate": 1,
+      "caughtTr": 69,
+      "missedTr": 0,
+      "avgBuyCounts": [
+        12,
+        11.2,
+        3.7,
+        6.1,
+        3.4,
+        3.8
+      ],
+      "damageShare": {
+        "tower": 0.814,
+        "element": 0.149,
+        "fusion": 0.011,
+        "spec": 0.009,
+        "shrine": 0.017
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 6,
+          "winRate": 0.17
+        },
+        {
+          "el": 1,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 2,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 3,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 4,
+          "runs": 5,
+          "winRate": 0.2
+        },
+        {
+          "el": 5,
+          "runs": 5,
+          "winRate": 0
+        }
+      ],
+      "specWinRate": {
+        "guardian": {
+          "n": 7,
+          "winRate": 0
+        },
+        "alchemist": {
+          "n": 3,
+          "winRate": 0
+        },
+        "executioner": {
+          "n": 4,
+          "winRate": 0
+        },
+        "stormcaller": {
+          "n": 13,
+          "winRate": 0.08
+        },
+        "chronomancer": {
+          "n": 3,
+          "winRate": 0.33
+        },
+        "soulbinder": {
+          "n": 1,
+          "winRate": 0
+        }
+      },
+      "bossDeathCounts": {
+        "Ay Avcısı": 8,
+        "Karanlık Hükümdar": 3,
+        "Kadim Ejderha": 2,
+        "Buz Hanı": 2,
+        "Mühür Yiyen": 6
+      },
+      "bossAvgKill": {
+        "Ölü Kral": 10,
+        "Kadim Ejderha": 9.7,
+        "Dişli Dev": 10.7,
+        "Boşluğun Gözü": 9.1,
+        "Ay Avcısı": 7.1,
+        "Karanlık Hükümdar": 7.9,
+        "Buz Hanı": 12.5,
+        "Taş Muhafız": 11,
+        "Mühür Yiyen": 4.5
+      },
+      "topCards": [
+        {
+          "id": 24,
+          "rate": 0.52
+        },
+        {
+          "id": 39,
+          "rate": 0.48
+        },
+        {
+          "id": 5,
+          "rate": 0.45
+        },
+        {
+          "id": 29,
+          "rate": 0.39
+        },
+        {
+          "id": 35,
+          "rate": 0.39
+        }
+      ],
+      "waveDeaths": {
+        "10": 5,
+        "11": 1,
+        "15": 17,
+        "20": 6
+      }
+    },
+    {
+      "label": "mode:bossrush|meta0|optimized",
+      "runs": 31,
+      "winRate": 0,
+      "avgWave": 6.13,
+      "avgDeathWave": 6.13,
+      "avgSec": 76.7,
+      "avgCrystals": 166,
+      "avgGoldEarned": 4758,
+      "avgGoldSpent": 5006,
+      "avgShrineUses": 7.8,
+      "avgFusions": 0.55,
+      "treasureCatchRate": null,
+      "caughtTr": 0,
+      "missedTr": 0,
+      "avgBuyCounts": [
+        11.4,
+        10.7,
+        3.2,
+        6,
+        4,
+        4
+      ],
+      "damageShare": {
+        "tower": 0.856,
+        "element": 0.106,
+        "fusion": 0.007,
+        "spec": 0,
+        "shrine": 0.031
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 6,
+          "winRate": 0
+        },
+        {
+          "el": 1,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 2,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 3,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 4,
+          "runs": 5,
+          "winRate": 0
+        },
+        {
+          "el": 5,
+          "runs": 5,
+          "winRate": 0
+        }
+      ],
+      "specWinRate": {
+        "alchemist": {
+          "n": 7,
+          "winRate": 0
+        },
+        "chronomancer": {
+          "n": 3,
+          "winRate": 0
+        },
+        "stormcaller": {
+          "n": 12,
+          "winRate": 0
+        },
+        "executioner": {
+          "n": 4,
+          "winRate": 0
+        },
+        "soulbinder": {
+          "n": 4,
+          "winRate": 0
+        },
+        "guardian": {
+          "n": 1,
+          "winRate": 0
+        }
+      },
+      "bossDeathCounts": {
+        "Dişli Dev": 5,
+        "Karanlık Hükümdar": 17
+      },
+      "bossAvgKill": {
+        "Taş Muhafız": 10.3,
+        "Örümcek Kraliçe": 7.8,
+        "Ölü Kral": 7.1,
+        "Kadim Ejderha": 6.9,
+        "Boşluğun Gözü": 9.1,
+        "Karanlık Hükümdar": 10.2
+      },
+      "topCards": [
+        {
+          "id": 24,
+          "rate": 0.42
+        },
+        {
+          "id": 5,
+          "rate": 0.29
+        },
+        {
+          "id": 10,
+          "rate": 0.29
+        },
+        {
+          "id": 39,
+          "rate": 0.29
+        },
+        {
+          "id": 28,
+          "rate": 0.26
+        }
+      ],
+      "waveDeaths": {
+        "5": 1,
+        "6": 25,
+        "7": 5
+      }
+    },
+    {
+      "label": "mode:bossrush|late|optimized",
+      "runs": 31,
+      "winRate": 1,
+      "avgWave": 10,
+      "avgDeathWave": null,
+      "avgSec": 87.2,
+      "avgCrystals": 507,
+      "avgGoldEarned": 14287,
+      "avgGoldSpent": 12450,
+      "avgShrineUses": 9.4,
+      "avgFusions": 1.23,
+      "treasureCatchRate": null,
+      "caughtTr": 0,
+      "missedTr": 0,
+      "avgBuyCounts": [
+        16.1,
+        15,
+        6,
+        9.9,
+        4,
+        4
+      ],
+      "damageShare": {
+        "tower": 0.913,
+        "element": 0.076,
+        "fusion": 0.001,
+        "spec": 0,
+        "shrine": 0.01
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 6,
+          "winRate": 1
+        },
+        {
+          "el": 1,
+          "runs": 5,
+          "winRate": 1
+        },
+        {
+          "el": 2,
+          "runs": 5,
+          "winRate": 1
+        },
+        {
+          "el": 3,
+          "runs": 5,
+          "winRate": 1
+        },
+        {
+          "el": 4,
+          "runs": 5,
+          "winRate": 1
+        },
+        {
+          "el": 5,
+          "runs": 5,
+          "winRate": 1
+        }
+      ],
+      "specWinRate": {
+        "guardian": {
+          "n": 2,
+          "winRate": 1
+        },
+        "stormcaller": {
+          "n": 16,
+          "winRate": 1
+        },
+        "executioner": {
+          "n": 5,
+          "winRate": 1
+        },
+        "chronomancer": {
+          "n": 3,
+          "winRate": 1
+        },
+        "alchemist": {
+          "n": 3,
+          "winRate": 1
+        },
+        "soulbinder": {
+          "n": 2,
+          "winRate": 1
+        }
+      },
+      "bossDeathCounts": {},
+      "bossAvgKill": {
+        "Taş Muhafız": 6,
+        "Örümcek Kraliçe": 5.1,
+        "Ölü Kral": 3.7,
+        "Kadim Ejderha": 3.9,
+        "Boşluğun Gözü": 4.2,
+        "Karanlık Hükümdar": 3.7,
+        "Dişli Dev": 5.2,
+        "Ay Avcısı": 4.2,
+        "Buz Hanı": 4.8,
+        "Mühür Yiyen": 4.3
+      },
+      "topCards": [
+        {
+          "id": 28,
+          "rate": 0.52
+        },
+        {
+          "id": 1,
+          "rate": 0.48
+        },
+        {
+          "id": 5,
+          "rate": 0.45
+        },
+        {
+          "id": 7,
+          "rate": 0.39
+        },
+        {
+          "id": 24,
+          "rate": 0.39
+        }
+      ],
+      "waveDeaths": {}
+    },
+    {
+      "label": "mode:endless_w60|late|optimized",
+      "runs": 15,
+      "winRate": 0,
+      "avgWave": 47.13,
+      "avgDeathWave": 47.13,
+      "avgSec": 1037,
+      "avgCrystals": 3082,
+      "avgGoldEarned": 294073,
+      "avgGoldSpent": 205823,
+      "avgShrineUses": 140.6,
+      "avgFusions": 6.47,
+      "treasureCatchRate": 1,
+      "caughtTr": 88,
+      "missedTr": 0,
+      "avgBuyCounts": [
+        23.9,
+        20,
+        6,
+        12,
+        4,
+        4
+      ],
+      "damageShare": {
+        "tower": 0.838,
+        "element": 0.096,
+        "fusion": 0.027,
+        "spec": 0.017,
+        "shrine": 0.022
+      },
+      "elementWinRate": [
+        {
+          "el": 0,
+          "runs": 3,
+          "winRate": 0
+        },
+        {
+          "el": 1,
+          "runs": 3,
+          "winRate": 0
+        },
+        {
+          "el": 2,
+          "runs": 3,
+          "winRate": 0
+        },
+        {
+          "el": 3,
+          "runs": 2,
+          "winRate": 0
+        },
+        {
+          "el": 4,
+          "runs": 2,
+          "winRate": 0
+        },
+        {
+          "el": 5,
+          "runs": 2,
+          "winRate": 0
+        }
+      ],
+      "specWinRate": {
+        "soulbinder": {
+          "n": 7,
+          "winRate": 0
+        },
+        "chronomancer": {
+          "n": 1,
+          "winRate": 0
+        },
+        "executioner": {
+          "n": 1,
+          "winRate": 0
+        },
+        "stormcaller": {
+          "n": 3,
+          "winRate": 0
+        },
+        "guardian": {
+          "n": 1,
+          "winRate": 0
+        },
+        "alchemist": {
+          "n": 2,
+          "winRate": 0
+        }
+      },
+      "bossDeathCounts": {},
+      "bossAvgKill": {
+        "Taş Muhafız": 5.7,
+        "Örümcek Kraliçe": 3.3,
+        "Ölü Kral": 3.4,
+        "Kadim Ejderha": 3,
+        "Boşluğun Gözü": 3.1,
+        "Karanlık Hükümdar": 2.6,
+        "Dişli Dev": 2.8,
+        "Ay Avcısı": 2.8,
+        "Buz Hanı": 3.2,
+        "Mühür Yiyen": 2.7
+      },
+      "topCards": [
+        {
+          "id": 28,
+          "rate": 1
+        },
+        {
+          "id": 35,
+          "rate": 0.93
+        },
+        {
+          "id": 5,
+          "rate": 0.87
+        },
+        {
+          "id": 16,
+          "rate": 0.87
+        },
+        {
+          "id": 20,
+          "rate": 0.87
+        }
+      ],
+      "waveDeaths": {
+        "35": 3,
+        "40": 2,
+        "50": 8,
+        "61": 2
+      }
+    }
+  ],
+  "benchmark": {
+    "enemiesSeeded": 325,
+    "frames": 600,
+    "speedMult": 4,
+    "avgFrameMs": 0.295,
+    "p95FrameMs": 2.502,
+    "p99FrameMs": 5.259,
+    "estSimFps": 3396,
+    "heapStartMB": 61.99,
+    "heapEndMB": 25.59,
+    "heapDeltaMB": -36.4,
+    "endlessSafety": [
+      {
+        "wave": 500,
+        "bossHp": 79665882978,
+        "bossGold": 535,
+        "upgradeCost": 1000000000000,
+        "finite": true
+      },
+      {
+        "wave": 1000,
+        "bossHp": 79665882978,
+        "bossGold": 535,
+        "upgradeCost": 1000000000000,
+        "finite": true
+      }
+    ]
+  }
+}

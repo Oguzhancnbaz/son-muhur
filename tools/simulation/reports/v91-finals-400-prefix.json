@@ -1,0 +1,132 @@
+{
+  "r7_s10:optimized": {
+    "stageId": "r7_s10",
+    "profile": "optimized",
+    "runs": 100,
+    "wins": 8,
+    "winPct": 8,
+    "avgWave": 20,
+    "avgSec": 417.7,
+    "reachedBossPct": 100,
+    "avgBossMinHpPct": 50.5,
+    "avgInterrupts": 0.15,
+    "avgOc": 12.54,
+    "avgFusions": 1.47,
+    "star1Pct": 8,
+    "star2Pct": 8,
+    "star3Pct": 1,
+    "deathWaves": {
+      "20": 92
+    },
+    "deathCauses": [
+      [
+        "Arkhon",
+        92
+      ]
+    ]
+  },
+  "r7_s10:maxed": {
+    "stageId": "r7_s10",
+    "profile": "maxed",
+    "runs": 100,
+    "wins": 63,
+    "winPct": 63,
+    "avgWave": 20,
+    "avgSec": 407.9,
+    "reachedBossPct": 100,
+    "avgBossMinHpPct": 8.4,
+    "avgInterrupts": 0.15,
+    "avgOc": 12.74,
+    "avgFusions": 1.41,
+    "star1Pct": 63,
+    "star2Pct": 63,
+    "star3Pct": 1,
+    "deathWaves": {
+      "20": 37
+    },
+    "deathCauses": [
+      [
+        "Arkhon",
+        37
+      ]
+    ]
+  },
+  "r7_x02:optimized": {
+    "stageId": "r7_x02",
+    "profile": "optimized",
+    "runs": 100,
+    "wins": 0,
+    "winPct": 0,
+    "avgWave": 2.5,
+    "avgSec": 47.4,
+    "reachedBossPct": 10,
+    "avgBossMinHpPct": 96.5,
+    "avgInterrupts": 0,
+    "avgOc": 1.17,
+    "avgFusions": 0.06,
+    "star1Pct": 0,
+    "star2Pct": 0,
+    "star3Pct": 0,
+    "deathWaves": {
+      "1": 90,
+      "16": 10
+    },
+    "deathCauses": [
+      [
+        "ranged",
+        54
+      ],
+      [
+        "tank",
+        13
+      ],
+      [
+        "swarm",
+        11
+      ],
+      [
+        "Kadim Mimar",
+        10
+      ],
+      [
+        "shielder",
+        9
+      ]
+    ]
+  },
+  "r7_x02:maxed": {
+    "stageId": "r7_x02",
+    "profile": "maxed",
+    "runs": 100,
+    "wins": 30,
+    "winPct": 30,
+    "avgWave": 14.95,
+    "avgSec": 299.6,
+    "reachedBossPct": 93,
+    "avgBossMinHpPct": 25.3,
+    "avgInterrupts": 0.14,
+    "avgOc": 10.87,
+    "avgFusions": 0.82,
+    "star1Pct": 30,
+    "star2Pct": 30,
+    "star3Pct": 8,
+    "deathWaves": {
+      "1": 7,
+      "16": 63
+    },
+    "deathCauses": [
+      [
+        "Kadim Mimar",
+        63
+      ],
+      [
+        "ranged",
+        6
+      ],
+      [
+        "shielder",
+        1
+      ]
+    ]
+  }
+}

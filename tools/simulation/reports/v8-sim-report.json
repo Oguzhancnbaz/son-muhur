@@ -1,0 +1,431 @@
+{
+  "generatedAt": "2026-12-22T12:20:47.468Z",
+  "seeds": 100,
+  "totalRuns": 1860,
+  "elapsedSec": 237.49,
+  "summaries": [
+    {
+      "label": "v7.1|meta0",
+      "runs": 100,
+      "winRate": 0.2,
+      "avgWave": 16.84,
+      "avgDeathWave": 16.05,
+      "avgSec": 360.5,
+      "avgCrystals": 366.4,
+      "crystalsPerMin": 61,
+      "routeSuccessRate": null,
+      "routesTotal": 0,
+      "avgRouteGold": 0,
+      "avgRouteCr": 0,
+      "avgFusions": 1.78,
+      "avgFirstFusionWave": 6.83,
+      "routeByObj": {}
+    },
+    {
+      "label": "v8_safe|meta0",
+      "runs": 100,
+      "winRate": 0.26,
+      "avgWave": 17.2,
+      "avgDeathWave": 16.22,
+      "avgSec": 368.6,
+      "avgCrystals": 405.5,
+      "crystalsPerMin": 66,
+      "routeSuccessRate": 0.698,
+      "routesTotal": 245,
+      "avgRouteGold": 165.9,
+      "avgRouteCr": 18.4,
+      "avgFusions": 1.87,
+      "avgFirstFusionWave": 6.72,
+      "routeByObj": {
+        "survive": {
+          "n": 245,
+          "ok": 171
+        }
+      }
+    },
+    {
+      "label": "v8_risky|meta0",
+      "runs": 100,
+      "winRate": 0.23,
+      "avgWave": 17.3,
+      "avgDeathWave": 16.49,
+      "avgSec": 371,
+      "avgCrystals": 422.5,
+      "crystalsPerMin": 68.3,
+      "routeSuccessRate": 0.565,
+      "routesTotal": 246,
+      "avgRouteGold": 274.6,
+      "avgRouteCr": 33.3,
+      "avgFusions": 1.89,
+      "avgFirstFusionWave": 7.15,
+      "routeByObj": {
+        "boss_interrupt": {
+          "n": 56,
+          "ok": 7
+        },
+        "no_hp_loss_waves": {
+          "n": 67,
+          "ok": 50
+        },
+        "elite_kills": {
+          "n": 66,
+          "ok": 47
+        },
+        "shrine_echoes": {
+          "n": 57,
+          "ok": 35
+        }
+      }
+    },
+    {
+      "label": "v7.1|early",
+      "runs": 100,
+      "winRate": 0.73,
+      "avgWave": 19.85,
+      "avgDeathWave": 19.44,
+      "avgSec": 416.9,
+      "avgCrystals": 571.5,
+      "crystalsPerMin": 82.2,
+      "routeSuccessRate": null,
+      "routesTotal": 0,
+      "avgRouteGold": 0,
+      "avgRouteCr": 0,
+      "avgFusions": 2.38,
+      "avgFirstFusionWave": 8.29,
+      "routeByObj": {}
+    },
+    {
+      "label": "v8_safe|early",
+      "runs": 100,
+      "winRate": 0.72,
+      "avgWave": 19.8,
+      "avgDeathWave": 19.29,
+      "avgSec": 416.1,
+      "avgCrystals": 603.7,
+      "crystalsPerMin": 87.1,
+      "routeSuccessRate": 0.905,
+      "routesTotal": 296,
+      "avgRouteGold": 288.6,
+      "avgRouteCr": 35.9,
+      "avgFusions": 2.43,
+      "avgFirstFusionWave": 8.38,
+      "routeByObj": {
+        "survive": {
+          "n": 296,
+          "ok": 268
+        }
+      }
+    },
+    {
+      "label": "v8_risky|early",
+      "runs": 100,
+      "winRate": 0.72,
+      "avgWave": 19.65,
+      "avgDeathWave": 18.75,
+      "avgSec": 412.1,
+      "avgCrystals": 612.6,
+      "crystalsPerMin": 89.2,
+      "routeSuccessRate": 0.631,
+      "routesTotal": 293,
+      "avgRouteGold": 394.4,
+      "avgRouteCr": 53.6,
+      "avgFusions": 2.36,
+      "avgFirstFusionWave": 8.21,
+      "routeByObj": {
+        "no_hp_loss_waves": {
+          "n": 76,
+          "ok": 74
+        },
+        "boss_interrupt": {
+          "n": 70,
+          "ok": 1
+        },
+        "elite_kills": {
+          "n": 77,
+          "ok": 69
+        },
+        "shrine_echoes": {
+          "n": 70,
+          "ok": 41
+        }
+      }
+    },
+    {
+      "label": "v7.1|mid",
+      "runs": 100,
+      "winRate": 1,
+      "avgWave": 20,
+      "avgDeathWave": null,
+      "avgSec": 407.3,
+      "avgCrystals": 687.2,
+      "crystalsPerMin": 101.2,
+      "routeSuccessRate": null,
+      "routesTotal": 0,
+      "avgRouteGold": 0,
+      "avgRouteCr": 0,
+      "avgFusions": 2.4,
+      "avgFirstFusionWave": 8.54,
+      "routeByObj": {}
+    },
+    {
+      "label": "v8_safe|mid",
+      "runs": 100,
+      "winRate": 1,
+      "avgWave": 20,
+      "avgDeathWave": null,
+      "avgSec": 407.6,
+      "avgCrystals": 730.1,
+      "crystalsPerMin": 107.5,
+      "routeSuccessRate": 1,
+      "routesTotal": 300,
+      "avgRouteGold": 335,
+      "avgRouteCr": 48,
+      "avgFusions": 2.4,
+      "avgFirstFusionWave": 8.54,
+      "routeByObj": {
+        "survive": {
+          "n": 300,
+          "ok": 300
+        }
+      }
+    },
+    {
+      "label": "v8_risky|mid",
+      "runs": 100,
+      "winRate": 1,
+      "avgWave": 20,
+      "avgDeathWave": null,
+      "avgSec": 406.9,
+      "avgCrystals": 757.4,
+      "crystalsPerMin": 111.7,
+      "routeSuccessRate": 0.697,
+      "routesTotal": 300,
+      "avgRouteGold": 459.4,
+      "avgRouteCr": 71.6,
+      "avgFusions": 2.4,
+      "avgFirstFusionWave": 8.54,
+      "routeByObj": {
+        "boss_interrupt": {
+          "n": 73,
+          "ok": 3
+        },
+        "no_hp_loss_waves": {
+          "n": 77,
+          "ok": 77
+        },
+        "elite_kills": {
+          "n": 80,
+          "ok": 79
+        },
+        "shrine_echoes": {
+          "n": 70,
+          "ok": 50
+        }
+      }
+    },
+    {
+      "label": "ablation|gear0_only",
+      "runs": 100,
+      "winRate": 0.31,
+      "avgWave": 18.06,
+      "avgDeathWave": 17.19,
+      "avgSec": 386.4,
+      "avgCrystals": 426,
+      "crystalsPerMin": 66.1,
+      "routeSuccessRate": null,
+      "routesTotal": 0,
+      "avgRouteGold": 0,
+      "avgRouteCr": 0,
+      "avgFusions": 2.1,
+      "avgFirstFusionWave": 7.13,
+      "routeByObj": {}
+    },
+    {
+      "label": "ablation|offense_meta2",
+      "runs": 100,
+      "winRate": 0.45,
+      "avgWave": 18.65,
+      "avgDeathWave": 17.55,
+      "avgSec": 396.9,
+      "avgCrystals": 456.1,
+      "crystalsPerMin": 68.9,
+      "routeSuccessRate": null,
+      "routesTotal": 0,
+      "avgRouteGold": 0,
+      "avgRouteCr": 0,
+      "avgFusions": 2.19,
+      "avgFirstFusionWave": 7.66,
+      "routeByObj": {}
+    },
+    {
+      "label": "ablation|defense_meta2",
+      "runs": 100,
+      "winRate": 0.33,
+      "avgWave": 17.75,
+      "avgDeathWave": 16.64,
+      "avgSec": 382.1,
+      "avgCrystals": 412.6,
+      "crystalsPerMin": 64.8,
+      "routeSuccessRate": null,
+      "routesTotal": 0,
+      "avgRouteGold": 0,
+      "avgRouteCr": 0,
+      "avgFusions": 1.99,
+      "avgFirstFusionWave": 7.36,
+      "routeByObj": {}
+    },
+    {
+      "label": "ablation|economy_meta2",
+      "runs": 100,
+      "winRate": 0.32,
+      "avgWave": 17.63,
+      "avgDeathWave": 16.51,
+      "avgSec": 374.8,
+      "avgCrystals": 442.2,
+      "crystalsPerMin": 70.8,
+      "routeSuccessRate": null,
+      "routesTotal": 0,
+      "avgRouteGold": 0,
+      "avgRouteCr": 0,
+      "avgFusions": 1.98,
+      "avgFirstFusionWave": 7.32,
+      "routeByObj": {}
+    },
+    {
+      "label": "ablation|all_meta2_no_gear",
+      "runs": 100,
+      "winRate": 0.64,
+      "avgWave": 19.25,
+      "avgDeathWave": 17.92,
+      "avgSec": 407.7,
+      "avgCrystals": 537.5,
+      "crystalsPerMin": 79.1,
+      "routeSuccessRate": null,
+      "routesTotal": 0,
+      "avgRouteGold": 0,
+      "avgRouteCr": 0,
+      "avgFusions": 2.3,
+      "avgFirstFusionWave": 7.86,
+      "routeByObj": {}
+    },
+    {
+      "label": "ablation|meta1_only_hp",
+      "runs": 100,
+      "winRate": 0.29,
+      "avgWave": 17.29,
+      "avgDeathWave": 16.18,
+      "avgSec": 371.5,
+      "avgCrystals": 390.7,
+      "crystalsPerMin": 63.1,
+      "routeSuccessRate": null,
+      "routesTotal": 0,
+      "avgRouteGold": 0,
+      "avgRouteCr": 0,
+      "avgFusions": 1.87,
+      "avgFirstFusionWave": 7.1,
+      "routeByObj": {}
+    },
+    {
+      "label": "ablation|meta16_startgold",
+      "runs": 100,
+      "winRate": 0.24,
+      "avgWave": 16.99,
+      "avgDeathWave": 16.04,
+      "avgSec": 362.4,
+      "avgCrystals": 375.5,
+      "crystalsPerMin": 62.2,
+      "routeSuccessRate": null,
+      "routesTotal": 0,
+      "avgRouteGold": 0,
+      "avgRouteCr": 0,
+      "avgFusions": 1.92,
+      "avgFirstFusionWave": 7.1,
+      "routeByObj": {}
+    },
+    {
+      "label": "ablation|meta0_dmg_only",
+      "runs": 100,
+      "winRate": 0.27,
+      "avgWave": 17.72,
+      "avgDeathWave": 16.88,
+      "avgSec": 378.5,
+      "avgCrystals": 407.3,
+      "crystalsPerMin": 64.6,
+      "routeSuccessRate": null,
+      "routesTotal": 0,
+      "avgRouteGold": 0,
+      "avgRouteCr": 0,
+      "avgFusions": 2.03,
+      "avgFirstFusionWave": 7.18,
+      "routeByObj": {}
+    },
+    {
+      "label": "guard|cetin_meta0",
+      "runs": 40,
+      "winRate": 0.275,
+      "avgWave": 17.57,
+      "avgDeathWave": 16.66,
+      "avgSec": 376.1,
+      "avgCrystals": 404,
+      "crystalsPerMin": 64.5,
+      "routeSuccessRate": null,
+      "routesTotal": 0,
+      "avgRouteGold": 0,
+      "avgRouteCr": 0,
+      "avgFusions": 1.9,
+      "avgFirstFusionWave": 6.67,
+      "routeByObj": {}
+    },
+    {
+      "label": "guard|bossrush_late",
+      "runs": 40,
+      "winRate": 1,
+      "avgWave": 10,
+      "avgDeathWave": null,
+      "avgSec": 91.8,
+      "avgCrystals": 506,
+      "crystalsPerMin": 330.7,
+      "routeSuccessRate": null,
+      "routesTotal": 0,
+      "avgRouteGold": 0,
+      "avgRouteCr": 0,
+      "avgFusions": 2.52,
+      "avgFirstFusionWave": 4.08,
+      "routeByObj": {}
+    },
+    {
+      "label": "guard|heat3_late",
+      "runs": 40,
+      "winRate": 0.675,
+      "avgWave": 19.75,
+      "avgDeathWave": 19.23,
+      "avgSec": 397,
+      "avgCrystals": 1506.7,
+      "crystalsPerMin": 227.7,
+      "routeSuccessRate": null,
+      "routesTotal": 0,
+      "avgRouteGold": 0,
+      "avgRouteCr": 0,
+      "avgFusions": 2.27,
+      "avgFirstFusionWave": 7.67,
+      "routeByObj": {}
+    },
+    {
+      "label": "guard|heat4_late",
+      "runs": 40,
+      "winRate": 0.275,
+      "avgWave": 18.25,
+      "avgDeathWave": 17.59,
+      "avgSec": 369,
+      "avgCrystals": 1595.5,
+      "crystalsPerMin": 259.4,
+      "routeSuccessRate": null,
+      "routesTotal": 0,
+      "avgRouteGold": 0,
+      "avgRouteCr": 0,
+      "avgFusions": 2,
+      "avgFirstFusionWave": 7.03,
+      "routeByObj": {}
+    }
+  ]
+}

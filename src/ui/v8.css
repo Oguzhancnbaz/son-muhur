@@ -1,0 +1,183 @@
+#omen .encounter {
+  top: 43%;
+  padding: 13px 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #1e0919ed 18% 82%,
+    transparent
+  );
+}
+#omen .encounter.final {
+  border-image: linear-gradient(90deg, transparent, #ffcf69, transparent) 1;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #50151aee 20% 80%,
+    transparent
+  );
+}
+.boss-face {
+  height: clamp(64px, 12vh, 116px);
+  aspect-ratio: 1;
+  margin: -4vh auto 2px;
+  filter: drop-shadow(0 0 11px #ef803e90);
+}
+@media (max-width: 690px) {
+  #omen .encounter {
+    top: 64%;
+    padding: 5px 0;
+  }
+  .boss-face {
+    height: 58px;
+  }
+}
+.panel.draft .painted {
+  padding-top: 12px;
+  overflow: hidden;
+  gap: 7px;
+}
+.relic .etch {
+  position: relative;
+  flex: none;
+  width: 100%;
+  max-width: 205px;
+  aspect-ratio: 1.67;
+  background: url(../rendering/art/relics.webp) var(--x) var(--y) / 405% 451%;
+  mask-image:
+    linear-gradient(90deg, transparent, #000 12% 88%, transparent),
+    linear-gradient(transparent, #000 15% 79%, transparent);
+  mask-composite: intersect;
+  transition: transform 0.36s;
+}
+.painted:hover .etch {
+  transform: scale(1.05);
+}
+.painted .delta {
+  font-size: 13px;
+  color: #99f5d3;
+  font-variant-numeric: tabular-nums;
+}
+.prophecy {
+  font-size: 11px;
+  line-height: 1.5;
+  color: #e5ccff;
+  width: 100%;
+  padding: 6px 4px;
+  background: #b78aff10;
+}
+.pips {
+  display: flex;
+  gap: 3px;
+  margin: 4px 10%;
+}
+.pips i {
+  background: #fff2;
+  flex: 1;
+  height: 3px;
+}
+.pips .met {
+  background: #8af6d2;
+}
+.pips .next {
+  background: #ffd06b;
+}
+.prophecy.ready {
+  color: #ffdd8a;
+  background: #ffc56c1c;
+}
+.routePick .etch {
+  max-width: 100%;
+}
+.routePick .safe {
+  --rar: #ffdd91;
+}
+.routePick .risk {
+  --rar: #ff8975;
+}
+.routePick .relic aside {
+  font-size: 14px;
+}
+@keyframes gild {
+  0%,
+  100% {
+    box-shadow: inset 0 0 14px #ffbc4820;
+  }
+  50% {
+    box-shadow:
+      inset 0 0 26px #ffbc4845,
+      0 0 12px #ffbc4838;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.quiet) .panel.draft .painted:is(.t2, :has(.ready)) {
+    animation:
+      rise 0.42s both,
+      gild 3s infinite 0.45s;
+  }
+}
+#pathHud:not([hidden]) {
+  position: absolute;
+  right: 2.1vw;
+  top: calc(3vh + 105px);
+  width: min(210px, 19vw);
+  padding: 9px 12px;
+  background: #130f1ce8;
+  border: 1px solid #d1a86560;
+  border-radius: 5px;
+  color: #ffdc99;
+  font-size: 12px;
+  line-height: 1.45;
+}
+#pathHud span {
+  display: block;
+  font-size: 11px;
+  color: #d9cfdc;
+}
+#pathHud i {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  background: #f4bf61;
+}
+.hud:has(#pathHud:not([hidden])) #hunt {
+  top: 38%;
+}
+@media (max-width: 690px) {
+  .panel.draft .painted {
+    gap: 4px 8px;
+    grid-template-columns: 75px minmax(0, 1fr);
+    padding: 12px 9px;
+  }
+  .painted .etch {
+    grid-row: 1/7;
+    align-self: center;
+  }
+  .painted > *:not(.etch) {
+    grid-column: 2;
+  }
+  .panel.routePick .painted {
+    grid-template-columns: 30% minmax(0, 1fr);
+  }
+  #pathHud:not([hidden]) {
+    top: auto;
+    bottom: calc(22vh + 30px);
+    width: 36vw;
+    right: 6px;
+    font-size: 10px;
+    padding: 6px;
+    pointer-events: none;
+  }
+  #pathHud span {
+    display: none;
+  }
+}
+@media (max-height: 720px) and (min-width: 691px) {
+  .panel.draft .painted .etch {
+    max-width: 144px;
+  }
+  .panel.draft .painted {
+    gap: 4px;
+  }
+}

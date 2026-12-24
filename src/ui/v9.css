@@ -1,0 +1,396 @@
+/* ---------- V9 Kadim Krallıklar UI ---------- */
+.overlay {
+  z-index: 9;
+}
+
+.menu-v9-strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+}
+
+.menu-v9-strip button {
+  min-height: 40px;
+  padding: 0 10px;
+  font-size: 12.5px;
+  gap: 6px;
+}
+
+.btn-wmap {
+  position: relative;
+  justify-content: space-between !important;
+}
+
+.btn-wmap .wmap-star-badge {
+  margin-left: auto;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font: 700 12px "Barlow Condensed", Inter, sans-serif;
+  background: rgba(20, 12, 16, 0.24);
+  color: inherit;
+  white-space: nowrap;
+}
+
+/* ---------- Stage HUD (Campaign mode === 6) ---------- */
+#stageHud {
+  position: absolute;
+  top: calc(2.8vh + 104px);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: min(560px, 72vw);
+  pointer-events: none;
+  z-index: 2;
+}
+
+#stageHud[hidden] {
+  display: none;
+}
+
+.stage-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(12, 9, 22, 0.84);
+  border: 1px solid rgba(247, 204, 129, 0.32);
+  font-size: 11px;
+  color: #fff6e2;
+  white-space: nowrap;
+}
+
+.stage-pill.mod {
+  border-color: color-mix(in srgb, var(--mc, #ad72ff) 60%, transparent);
+  color: #e9e0f8;
+}
+
+.stage-pill .mdot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--mc, #ad72ff);
+}
+
+/* ---------- Relics & Mastery Wide Panels ---------- */
+.panel.relics,
+.panel.mastery {
+  width: min(640px, 95vw);
+}
+
+.v9-tabs {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.v9-tabs button {
+  min-height: 33px;
+  padding: 0 10px;
+  font-size: 12px;
+  border-radius: 999px;
+  flex: 1 0 auto;
+}
+
+.v9-summary {
+  padding: 9px 11px;
+  border-radius: 9px;
+  background: rgba(173, 114, 255, 0.09);
+  border: 1px solid rgba(247, 204, 129, 0.24);
+  font-size: 12px;
+  line-height: 1.5;
+  color: #ebe2f8;
+}
+
+.v9-summary strong {
+  color: var(--accent);
+}
+
+.v9-syn-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 5px;
+}
+
+.v9-syn {
+  font-size: 11.5px;
+  color: #ffe299;
+}
+
+.v9-relic-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.v9-relic-card {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 10px 11px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid color-mix(in srgb, var(--rc, #ad72ff) 36%, rgba(255, 255, 255, 0.1));
+}
+
+.v9-relic-card.equipped {
+  background: color-mix(in srgb, var(--rc, #f7cc81) 16%, rgba(18, 13, 30, 0.92));
+  border-color: var(--rc, #f7cc81);
+  box-shadow: 0 0 14px color-mix(in srgb, var(--rc, #f7cc81) 24%, transparent);
+}
+
+.v9-relic-card.locked {
+  opacity: 0.56;
+  border-style: dashed;
+}
+
+.v9-relic-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.v9-relic-head svg.i {
+  color: var(--rc, #f7cc81);
+  width: 20px;
+  height: 20px;
+}
+
+.v9-cos-swatch {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  flex: 0 0 18px;
+  display: inline-block;
+}
+
+.v9-relic-head strong {
+  font-size: 13px;
+  color: #fff6e4;
+}
+
+.v9-relic-head small {
+  margin-left: auto;
+  font-size: 10px;
+  text-transform: uppercase;
+  color: var(--rc, #f7cc81);
+  letter-spacing: 0.05em;
+}
+
+.v9-relic-card p {
+  margin: 0 !important;
+  font-size: 11.5px !important;
+  line-height: 1.45 !important;
+  color: #d6cbe8;
+  display: block !important;
+}
+
+.v9-relic-card .v9-hint {
+  font-size: 10.5px;
+  color: #b5a7cd;
+}
+
+.v9-relic-card button {
+  min-height: 32px;
+  font-size: 11.5px;
+  margin-top: auto;
+}
+
+/* ---------- Mastery ---------- */
+.v9-mast-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.v9-mast-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 11px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 12px;
+}
+
+.v9-mast-row.done {
+  border-color: rgba(255, 214, 102, 0.45);
+  background: rgba(255, 214, 102, 0.1);
+}
+
+.v9-mast-row strong {
+  display: block;
+  color: #fff5de;
+}
+
+.v9-mast-row small {
+  display: block;
+  font-size: 11px;
+  color: #c7badc;
+}
+
+.v9-mast-bonus {
+  text-align: right;
+  font-size: 11.5px;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.v9-lore-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.v9-lore-item {
+  padding: 6px 9px;
+  border-radius: 7px;
+  font-size: 11.5px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #dfd4f0;
+}
+
+/* ---------- Campaign Event Modal ---------- */
+.panel.campaignEvent {
+  width: min(560px, 95vw);
+}
+
+.v9-event-text {
+  font-size: 13.5px !important;
+  line-height: 1.58 !important;
+  color: #e4dbf2 !important;
+  display: block !important;
+}
+
+.v9-event-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.v9-event-choice {
+  flex-direction: column;
+  align-items: flex-start !important;
+  text-align: left;
+  padding: 11px 14px !important;
+  gap: 3px !important;
+}
+
+.v9-event-choice strong {
+  font-size: 13.5px;
+  color: #fff6e2;
+}
+
+.v9-event-choice small {
+  font-size: 11.5px;
+  color: #d6c8ea;
+}
+
+/* ---------- 3-Star Victory Display ---------- */
+.v9-victory-stars {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  padding: 8px 0 4px;
+}
+
+.v9-vstar {
+  font-size: 38px;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.16);
+  transform: scale(0.7);
+  opacity: 0;
+  animation: v9StarPop 0.42s cubic-bezier(0.2, 1.4, 0.4, 1) forwards;
+}
+
+.v9-vstar.lit {
+  color: #ffd85f;
+  text-shadow: 0 0 18px rgba(255, 216, 95, 0.78);
+}
+
+.v9-vstar:nth-child(2) { animation-delay: 0.16s; }
+.v9-vstar:nth-child(3) { animation-delay: 0.32s; }
+
+@keyframes v9StarPop {
+  from { opacity: 0; transform: scale(0.35) rotate(-18deg); }
+  to { opacity: 1; transform: scale(1) rotate(0); }
+}
+
+.v9-reward-box {
+  padding: 10px 12px;
+  border-radius: 9px;
+  background: rgba(255, 207, 110, 0.1);
+  border: 1px solid rgba(255, 207, 110, 0.36);
+  font-size: 12px;
+  line-height: 1.5;
+  color: #fff4d8;
+}
+
+/* ---------- Save Export / Import ---------- */
+.v9-save-io-box {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.v9-save-title {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.v9-save-io {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.v9-save-io button {
+  min-height: 36px;
+  font-size: 12px;
+}
+
+.v9-import-area {
+  width: 100%;
+  min-height: 76px;
+  padding: 8px;
+  margin-top: 8px;
+  border-radius: 7px;
+  border: 1px solid var(--line);
+  background: #0d0a17;
+  color: var(--text);
+  font: 11px/1.4 monospace;
+  resize: vertical;
+}
+
+@media (max-width: 660px) {
+  #stageHud {
+    top: 138px;
+    max-width: 94vw;
+  }
+  .v9-relic-grid {
+    grid-template-columns: 1fr;
+  }
+  .menu-v9-strip button {
+    min-height: 36px;
+    font-size: 11.5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .v9-vstar {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
