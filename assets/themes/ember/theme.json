@@ -1,0 +1,84 @@
+{
+  "id": "ember",
+  "name": "Cehennem Geçidi",
+  "previewColors": [
+    "#1c0e13",
+    "#ff7133",
+    "#ffc176"
+  ],
+  "unlockRule": [
+    "wave:20",
+    "crystal:600"
+  ],
+  "assets": {
+    "tower": "tower/atlas.json",
+    "turret": "turret/atlas.json",
+    "ground": "ground/atlas.json",
+    "swarm": "swarm/atlas.json",
+    "tank": "tank/atlas.json",
+    "ranged": "ranged/atlas.json",
+    "boss": "boss/atlas.json",
+    "projectile": "projectile/atlas.json",
+    "impact": "impact/atlas.json",
+    "death": "death/atlas.json",
+    "charge": "charge/atlas.json",
+    "heart": "heart/atlas.json",
+    "storm": "storm/atlas.json",
+    "sun": "sun/atlas.json",
+    "moon": "moon/atlas.json",
+    "boss0": "boss0/atlas.json",
+    "boss1": "boss1/atlas.json",
+    "boss2": "boss2/atlas.json",
+    "boss3": "boss3/atlas.json",
+    "boss4": "boss4/atlas.json",
+    "boss5": "boss5/atlas.json",
+    "boss6": "boss6/atlas.json",
+    "boss7": "boss7/atlas.json",
+    "boss8": "boss8/atlas.json",
+    "boss9": "boss9/atlas.json",
+    "splitter": "splitter/atlas.json",
+    "shielder": "shielder/atlas.json",
+    "dasher": "dasher/atlas.json",
+    "treasure": "treasure/atlas.json",
+    "ally0": "ally0/atlas.json",
+    "ally1": "ally1/atlas.json",
+    "towerglow": "towerglow/atlas.json",
+    "rotor": "rotor/atlas.json"
+  },
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "geometry": {
+    "shape": "diamond",
+    "stroke": 1,
+    "sides": 7
+  },
+  "vfx": {
+    "bg": "#1c0e13",
+    "pattern": "ember",
+    "primary": "#ff7133",
+    "accent": "#ffc176",
+    "particle": "diamond",
+    "trail": "#ff7133",
+    "bloom": 0.22,
+    "vignette": 0.75,
+    "shake": 0.55
+  },
+  "ui": {
+    "font": "Cinzel",
+    "panel": "#1c0e13",
+    "border": "solid",
+    "button": "#ffc176",
+    "health": "#ff7133",
+    "text": "#fff6e1"
+  },
+  "audio": {
+    "wave": "sine",
+    "hz": 221,
+    "shot": "",
+    "impact": "",
+    "kill": "",
+    "music": ""
+  }
+}
