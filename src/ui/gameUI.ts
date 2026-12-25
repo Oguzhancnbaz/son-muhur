@@ -62,7 +62,7 @@ import {
   unequipRelic,
 } from "../core/campaign";
 import {cardArt,preview,foresight,routeStatus} from "./paths";
-import {adapt, renderScale} from "../themes/options";
+import {adapt, relief, renderScale} from "../themes/options";
 import { settings as opt, looks, type Option } from "../themes/options";
 import {
   modes,
@@ -319,6 +319,44 @@ const guard = new LoopGuard(
     toast("Beklenmeyen bir hata oluştu. Ana menüye dönüp son kayıttan devam et");
   },
 );
+/** Görüntü yokken geçen görünür süre ve yapılan kurtarma denemesi. */
+const outage = { time: 0, tries: 0, busy: false };
+const REVIVE_AT = [1.5, 4, 8];
+/** Cihaz grafikleri kapattıysa oyunu bekletir, sahneyi geri getirmeyi dener. Oyun sürebilirse yanlış döner. */
+function blackout(dt: number) {
+  let veil = document.getElementById("veil");
+  if (!world.lost) {
+    if (veil) {
+      veil.remove();
+      outage.time = outage.tries = 0;
+    }
+    return false;
+  }
+  if (!veil) {
+    snapshot();
+    veil = document.createElement("div");
+    veil.id = "veil";
+    veil.setAttribute("role", "status");
+    veil.innerHTML = "<p>Görüntü yenileniyor…</p>";
+    document.body.append(veil);
+  }
+  outage.time += dt;
+  if (outage.busy || outage.tries > REVIVE_AT.length) return true;
+  if (outage.tries === REVIVE_AT.length) {
+    outage.tries++;
+    veil.innerHTML =
+      "<p>Telefon oyunun görüntüsünü kapattı.</p><small>İlerlemen kayıtlı. Yeniden yükledikten sonra Devam et ile sürdürebilirsin.</small><button>Yeniden yükle</button>";
+    veil.querySelector("button")!.onclick = () => location.reload();
+  } else if (outage.time >= REVIVE_AT[outage.tries]) {
+    outage.tries++;
+    outage.busy = true;
+    world
+      .revive()
+      .catch((e) => console.warn("Görüntü geri getirilemedi", e))
+      .finally(() => (outage.busy = false));
+  }
+  return true;
+}
 function snapshot() {
   if (importingLock || guard.failing) return;
   if (!g.practice && ["battle", "break"].includes(g.phase)) {
@@ -1208,7 +1246,8 @@ function update() {
           fx.pool.active.length +
           " efekt  /  %" +
           Math.round(renderScale() * 100) +
-          " çözünürlük"
+          " çözünürlük" +
+          (world.losses ? "  /  " + world.losses + " görüntü kaybı" : "")
       : "",
   );
 }
@@ -2008,7 +2047,7 @@ function act(k: string) {
     }
     return;
   }
-  if(k==="quality"){opt.quality=(opt.quality+1)%3;store();return panel("settings");}
+  if(k==="quality"){relief.set(false);opt.quality=(opt.quality+1)%3;store();return panel("settings");}
   if(k==="specSkill"){
     if(!modal && g.activateUltimate()){ snapshot(); update(); }
     return;
@@ -2817,6 +2856,10 @@ async function main() {
   function step(now: number) {
     const dt = Math.max(0, Math.min(0.08, (now - prev) / 1000));
     prev = now;
+    if (blackout(dt)) {
+      acc = 0;
+      return;
+    }
     if (dt > 0) fps += 0.06 * (1 / dt - fps);
     if (!paused) {
       portraitTime += dt;

@@ -1,4 +1,5 @@
 import type { Theme } from "./theme";
+import { handheld } from "./options";
 import { Texture } from "pixi.js";
 const pi = Math.PI,
   tau = 2 * pi;
@@ -23,7 +24,8 @@ export function paint(t: Theme) {
   function art(name: string, size: number, units: number, fn: () => void) {
     const el = document.createElement("canvas");
     el.width = el.height = size;
-    c = el.getContext("2d")!;
+    // Telefonda çizim ana bellekte kalır; yoksa her dokunun ikinci kopyası grafik belleğini doldurur.
+    c = el.getContext("2d", { willReadFrequently: handheld })!;
     c.translate(size / 2, size / 2);
     c.scale(size / units, size / units);
     c.lineJoin = "round";
@@ -122,7 +124,7 @@ export function paint(t: Theme) {
     if (i % 4 === 1) path([-3, 4, 3, 1], undefined, color, 1);
     c.restore();
   }
-  art("ground", 1792, 1792, () => {
+  art("ground", handheld ? 896 : 1792, 1792, () => {
     c.fillStyle = bg;
     c.fillRect(-896, -896, 1792, 1792);
     if (cy) {

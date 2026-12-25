@@ -148,7 +148,7 @@ import {
   Texture,
   Rectangle,
 } from "pixi.js";
-import { settings as opts, level, renderScale } from "../themes/options";
+import { handheld, relief, settings as opts, level, renderScale } from "../themes/options";
 import { hues } from "../core/expansion";
 import {landscape} from "./seal";
 import { AdvancedBloomFilter } from "pixi-filters";
@@ -1746,28 +1746,72 @@ class Scene {
   }
 }
 export class World {
-  app = new Application();
+  app!: Application;
+  /** Cihaz grafik belleğini geri aldıysa doğru: çizim durur, oyun beklemelidir. */
+  lost = false;
+  losses = 0;
   current!: Scene;
   motion = new Motion();
   old?: Scene;
   private transitionStart = 0;
   async init(t: Theme) {
-    await this.app.init({
-      canvas: document.querySelector("canvas")!,
-      preference: "webgl",
-      preferWebGLVersion: 2,
-      resizeTo: window,
-      resolution: Math.min(devicePixelRatio, 1.65),
-      autoDensity: true,
-      autoStart: false,
-      background: "#0a0811",
-      antialias: true,
-    });
+    this.app = await this.open(document.querySelector<HTMLCanvasElement>("#world")!);
     this.current = new Scene(t);
     this.app.stage.addChild(this.current.root);
     scanShared();
+    // Telefonda öteki temalar ancak seçilince hazırlanır: açılışta onlarca MB kazandırır.
+    if (handheld) return;
     for (const t of themes.slice(0, 3))
       if (t.id !== this.current.theme.id) paint(t);
+  }
+  private async open(canvas: HTMLCanvasElement) {
+    const app = new Application();
+    await app.init({
+      canvas,
+      preference: ["webgl"],
+      preferWebGLVersion: 2,
+      resizeTo: window,
+      resolution: Math.min(devicePixelRatio, 1.65) * (relief.on ? renderScale() : 1),
+      autoDensity: true,
+      autoStart: false,
+      background: "#0a0811",
+      antialias: !handheld,
+    });
+    canvas.addEventListener("webglcontextlost", () => {
+      if (this.app !== app) return;
+      this.lost = true;
+      this.losses++;
+      relief.set(true);
+    });
+    canvas.addEventListener("webglcontextrestored", () => {
+      if (this.app === app) this.lost = false;
+    });
+    return app;
+  }
+  /** Tarayıcı bağlamı geri vermezse sahneyi yeni bir tuvale taşır; açılamazsa hata fırlatır. */
+  async revive() {
+    const from = this.app.canvas as HTMLCanvasElement,
+      canvas = document.createElement("canvas");
+    canvas.id = from.id;
+    const app = await this.open(canvas);
+    if (!this.lost) {
+      // Beklerken eski bağlam geri geldi.
+      app.destroy();
+      return;
+    }
+    const before = this.app;
+    this.old?.destroy();
+    this.old = undefined;
+    this.current.root.filters = null;
+    app.stage.addChild(this.current.root);
+    from.replaceWith(canvas);
+    this.app = app;
+    this.lost = false;
+    try {
+      before.destroy();
+    } catch (e) {
+      console.warn("Eski tuval kapatılamadı", e);
+    }
   }
   change(t: Theme) {
     if (t.id === this.current.theme.id) return;

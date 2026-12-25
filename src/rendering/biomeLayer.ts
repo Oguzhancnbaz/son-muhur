@@ -1,5 +1,5 @@
 import { Container, Sprite, Texture } from "pixi.js";
-import { level, settings } from "../themes/options";
+import { handheld, level, settings } from "../themes/options";
 
 export type BiomeKey =
   | "obsidian"
@@ -164,7 +164,7 @@ function makeRng(seedStart: number) {
 function createCanvas(size: number, draw: (c: CanvasRenderingContext2D) => void) {
   const el = document.createElement("canvas");
   el.width = el.height = size;
-  const ctx = el.getContext("2d")!;
+  const ctx = el.getContext("2d", { willReadFrequently: handheld })!;
   ctx.translate(size / 2, size / 2);
   ctx.lineJoin = "round";
   ctx.lineCap = "round";

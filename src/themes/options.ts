@@ -90,12 +90,37 @@ export function adapt(dt: number, inactive: boolean) {
   if (inactive || settings.quality !== 0) governor.pause();
   else governor.tick(dt);
 }
+/** Telefon ve tabletlerde grafik belleği dardır: dokular küçük tutulur, kenar yumuşatma kapanır. */
+export const handheld = typeof matchMedia === "function" && matchMedia("(pointer: coarse)").matches;
+/** Cihaz görüntüyü bir kez kapattıysa bu sekmede, yeniden yüklense de, hafif çizim sürer. */
+const RELIEF = "son-muhur:hafif";
+const tab = () => {
+  try {
+    return sessionStorage;
+  } catch {
+    return undefined;
+  }
+};
+export const relief = {
+  on: tab()?.getItem(RELIEF) === "1",
+  set(on: boolean) {
+    this.on = on;
+    try {
+      if (on) tab()?.setItem(RELIEF, "1");
+      else tab()?.removeItem(RELIEF);
+    } catch {
+      // Depolama kapalıysa yalnızca bu oturumda geçerli olur.
+    }
+  },
+};
 /** Savaş alanının çizim çözünürlüğü çarpanı; yazılar ve düğmeler etkilenmez. */
-export const renderScale = () =>
-  settings.quality === 1 ? ECONOMY[1] : settings.quality === 2 ? 1 : governor.scale;
+export const renderScale = () => {
+  const scale = settings.quality === 1 ? ECONOMY[1] : settings.quality === 2 ? 1 : governor.scale;
+  return relief.on ? Math.min(scale, ECONOMY[1]) : scale;
+};
 export function level(k: Option) {
   const factor =
-    settings.quality === 1 ? ECONOMY[0] : settings.quality === 2 ? 1 : governor.effects;
+    relief.on || settings.quality === 1 ? ECONOMY[0] : settings.quality === 2 ? 1 : governor.effects;
   return (
     (Number(settings[k]) / 100) *
     (k === "density" ? factor : k === "bloom" ? 0.5 + 0.5 * factor : 1)

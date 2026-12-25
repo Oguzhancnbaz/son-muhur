@@ -635,7 +635,7 @@ h2 {
   font-size: 13px;
 }
 #toast.on {
-  opacity: 1;
+  color: inherit;
 }
 #stats {
   position: absolute;
@@ -1052,3 +1052,30 @@ h2 {
 }
 @media(max-width:640px){.hud .shrine span{font-size:9px;padding:2px 4px}}
 .hud .shrine.marked span::before { content:"◆ ";color:#ffdc84 }
+#veil {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 14px;
+  padding: 24px;
+  text-align: center;
+  background: #0a0811f2;
+  color: var(--accent);
+}
+#veil p {
+  margin: 0;
+  color: inherit;
+  font-size: 18px;
+}
+#veil small {
+  max-width: 300px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #d9d3e6;
+}
+#veil button {
+  padding: 0 22px;
+}

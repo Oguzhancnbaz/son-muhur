@@ -1,6 +1,7 @@
 import { Texture } from "pixi.js";
 import type { Save } from "../core/game";
 import { castleOf } from "../core/castle";
+import { handheld } from "../themes/options";
 
 type Painter = {
   sprite(tex: Texture, x: number, y: number, w: number, h?: number, rot?: number, tint?: number, alpha?: number, add?: boolean): unknown;
@@ -20,7 +21,7 @@ function canvas(w: number, h: number, draw: (c: CanvasRenderingContext2D) => voi
   const el = document.createElement("canvas");
   el.width = w;
   el.height = h;
-  draw(el.getContext("2d")!);
+  draw(el.getContext("2d", { willReadFrequently: handheld })!);
   return Texture.from(el, true);
 }
 function stone(c: CanvasRenderingContext2D, x: number, y: number, w: number, h: number, seed: number) {

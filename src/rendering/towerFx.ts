@@ -2,6 +2,7 @@ import { Texture } from "pixi.js";
 import type { Game } from "../core/game";
 import { EVOLVE_TIME, SHOT_TIME, UPGRADE_TIME, type TowerState } from "../vfx/towerState";
 import { hues } from "../core/expansion";
+import { handheld } from "../themes/options";
 type Painter = {
   sprite: (
     tex: Texture, x: number, y: number, w: number, h?: number,
@@ -42,7 +43,7 @@ export const damageOf = (g: Game) => {
 function crackCanvas(seed: number, arms: number) {
   const el = document.createElement("canvas");
   el.width = el.height = 256;
-  const c = el.getContext("2d")!;
+  const c = el.getContext("2d", { willReadFrequently: handheld })!;
   let s = seed;
   const rnd = () => (s = Math.imul(s, 16807) >>> 0) / 4294967296;
   c.translate(128, 128);

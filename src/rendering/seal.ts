@@ -1,6 +1,6 @@
 import { Texture } from "pixi.js";
 import type { Game } from "../core/game";
-import { settings } from "../themes/options";
+import { handheld, settings } from "../themes/options";
 import type { Theme } from "../themes/theme";
 const tau = 2 * Math.PI;
 const motion = matchMedia("(prefers-reduced-motion: reduce)");
@@ -30,8 +30,10 @@ function motif(style: string) {
   const cached = cache.get(style);
   if (cached) return cached;
   const canvas = document.createElement("canvas");
-  canvas.width = canvas.height = 768;
-  const ctx = canvas.getContext("2d")!;
+  const size = handheld ? 512 : 768;
+  canvas.width = canvas.height = size;
+  const ctx = canvas.getContext("2d", { willReadFrequently: handheld })!;
+  ctx.scale(size / 768, size / 768);
   ctx.translate(384, 384);
   ctx.strokeStyle = ctx.fillStyle = "#fff";
   ctx.lineCap = "round";

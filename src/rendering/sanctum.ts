@@ -1,7 +1,7 @@
 import { Texture } from "pixi.js";
 import ruins from "./art/ruins.webp";
 import court from "./art/court.webp";
-import { level,settings } from "../themes/options";
+import { handheld,level,settings } from "../themes/options";
 import type {Theme} from "../themes/theme";
 
 type Layer={sprite:(tex:Texture,x:number,y:number,w:number,h?:number,angle?:number,tint?:number,alpha?:number,add?:boolean)=>unknown};
@@ -10,8 +10,10 @@ const still=matchMedia("(prefers-reduced-motion: reduce)");
 const tau=2*Math.PI;
 function dial(){
  const canvas=document.createElement("canvas");
- canvas.width=canvas.height=1024;
- const c=canvas.getContext("2d")!;
+ const size=handheld?512:1024;
+ canvas.width=canvas.height=size;
+ const c=canvas.getContext("2d",{willReadFrequently:handheld})!;
+ c.scale(size/1024,size/1024);
  c.translate(512,512);
  c.strokeStyle=c.fillStyle="white";
  for(const r of [403,416,465,470]){
