@@ -3,7 +3,8 @@ import { level } from "../themes/options";
 declare const __AMBIENCE__: Record<string, string>;
 
 export const trackNames = {
-  menu: "Peace of a Journey",
+  menu: "Son Mühür · Eşik",
+  journey: "Peace of a Journey",
   town: "Streets of the Common",
   explore: "Off the Horizon",
   dungeon: "Unknown Echoes",
@@ -204,7 +205,9 @@ export class Score {
     if (!this.master) {
       this.master = c.createGain();
       this.master.gain.value = 0;
-      this.master.connect(this.limiter);
+      this.duck=c.createGain();
+      this.master.connect(this.duck);
+      this.duck.connect(this.limiter);
     }
     if (!this.ambientBus) {
       this.ambientBus = c.createGain();
@@ -213,6 +216,16 @@ export class Score {
     }
   }
 
+  private duck?: GainNode;
+  duckForAlert(c:AudioContext){
+    this.ensureBus(c);
+    const p=this.duck!.gain,t=c.currentTime;
+    const value=p.value;
+    p.cancelScheduledValues(t);
+    p.setValueAtTime(value,t);
+    p.linearRampToValueAtTime(.62,t+.045);
+    p.setTargetAtTime(1,t+.32,.26);
+  }
   getLimiter(c: AudioContext): AudioNode {
     this.ensureBus(c);
     return this.limiter!;
@@ -224,7 +237,8 @@ export class Score {
     const pending = this.loading.get(name);
     if (pending) return pending;
     const job = (async () => {
-      const el = document.getElementById("score-" + name);
+      const file = name === "menu" ? "esik" : name === "journey" ? "menu" : name;
+      const el = document.getElementById("score-" + file);
       if (!el?.textContent) throw new Error("Missing audio: " + name);
       const buffer = await c.decodeAudioData(decodeBase64(el.textContent));
       this.cache.set(name, buffer);
@@ -466,7 +480,7 @@ export class Score {
     fade.connect(this.master!);
     fade.gain.setValueAtTime(0, at);
     fade.gain.linearRampToValueAtTime(
-      1,
+      piece==="battle" ? .86 : piece==="boss" ? .92 : piece==="defeat" ? .85 : 1,
       at + (once ? 0.015 : hadVoice ? fadeSeconds : 0.55),
     );
     const voice: Voice = { fade, sources: [] };
@@ -568,8 +582,8 @@ export class Score {
                 ? 0.72
                 : 0.95;
     const targetAmb =
-      ambMult === 0 ? 0 : Math.min(maxAmbientGain, musicLvl * 0.38 * ambMult);
-    if (Math.abs(targetAmb - this.ambientVolume) > 0.003) {
+      ambMult === 0 ? 0 : Math.min(maxAmbientGain, level("ambience") * 0.38 * ambMult);
+    if (Math.abs(targetAmb - this.ambientVolume) > 0.0001) {
       this.ambientVolume = targetAmb;
       this.ambientBus!.gain.setTargetAtTime(targetAmb, c.currentTime, 0.12);
     }

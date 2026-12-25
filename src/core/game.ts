@@ -184,6 +184,8 @@ export type Signal =
   | "echo"
   | "arc"
   | "resonance"
+  | "allyTank"
+  | "allyGuard"
   | "shot"
   | "impact"
   | "kill"

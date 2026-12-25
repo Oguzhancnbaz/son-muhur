@@ -2,7 +2,9 @@
 
 ## Hızlı başlangıç
 
-**Göz konforu** için sağ üstteki ayarlara girin. Ön ayar parlaklığı %79’a ve parçacıkları %22’ye indirir. Parlama, sarsıntı ve hasar sayıları kapanır. Yedi kaydırıcı ile kendi ayarınızı yapabilirsiniz. Eski Antik Mürekkep görünümü yerini Gece Mürekkebi'ne bıraktı. Tema kimliği değişmedi.
+**Göz konforu** için sağ üstteki ayarlara girin. Ön ayar parlaklığı %79’a ve parçacıkları %22’ye indirir. Parlama, sarsıntı ve hasar sayıları kapanır. Kaydırıcılarla kendi ayarınızı yapabilirsiniz. Eski Antik Mürekkep görünümü yerini Gece Mürekkebi'ne bıraktı. Tema kimliği değişmedi.
+
+**Ses ayarları** üzerinden müziği, ortam seslerini, savaş efektlerini ve arayüz ile ödül seslerini ayrı ayrı ayarlayabilirsiniz. Hoparlör düğmesi tüm sesleri açıp kapatır. Otomatik müzik seçiminde ana menüde 30 saniyelik **Eşik** çalar. Önceki menü müziğini dinlemek için listeden **Peace of a Journey** seçin.
 
 **Kule atölyesine** ana menüdeki element düğmesinden girin. Gövde, kristal, taret, mermi ve aura seçenekleri görsel amaçlıdır. Ateş, Buz, Yıldırım, Zehir, Karanlık ve Işık ise oynanışı etkiler. Seçtiğiniz element 4, 9 ve 15. dalgada evrilir. Taret hedefini atölyede veya duraklatma menüsünde değiştirebilirsiniz.
 

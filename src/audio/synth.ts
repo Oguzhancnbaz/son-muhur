@@ -1,13 +1,22 @@
+import { soldiersOf } from "../data/soldiers";
 import { Score } from "./score";
 import { level } from "../themes/options";
 import { type Theme, root } from "../themes/theme";
 declare const __AMBIENCE__: Record<string, string>;
 
 const CHANNEL_COOLDOWNS: Record<string, number> = {
-  coin: 0.06,
-  impact: 0.06,
+  coin: .14,
+  critical: .115,
+  allyGuard: .125,
+  allyTank: .28,
+  warning: .42,
+  hurt: .18,
+  upgrade: .105,
+  breakArmor: .115,
+  burst: .24,
+  impact: .076,
   kill: 0.065,
-  shot: 0.045,
+  shot: .082,
   arc: 0.055,
   fireBurst: 0.08,
   shieldAura: 0.16,
@@ -33,6 +42,7 @@ const CHANNEL_COOLDOWNS: Record<string, number> = {
 };
 
 const LOW_PRIORITY_SFX = new Set([
+  "allyGuard",
   "coin",
   "impact",
   "kill",
@@ -50,6 +60,8 @@ function normalizeRoot(hz: number, min = 180, max = 360): number {
   return f;
 }
 
+const rewards=new Set(["uiClick","star","upgrade","draft","coin","mapMove","interest","chest","cosmeticEquip","relicEquip","realmDiscover","jackpot","eventOpen","clear"]);
+const alerts=new Set(["boss","bossPhase","bossTelegraph","warning","hurt","bossDeath"]);
 export class Sound {
   ctx?: AudioContext;
   bank = new Map<string, AudioBuffer>();
@@ -61,7 +73,25 @@ export class Sound {
   private activeVoices = 0;
   private noiseBuffer?: AudioBuffer;
   private mapStepParity = 0;
-  last = 0;
+  private combat?:GainNode;
+  private ui?:GainNode;
+  private variation=0;
+  updateMix(){
+    const c=this.ctx;
+    if(!c)return;
+    if(!this.combat || !this.ui){
+      this.combat=c.createGain();
+      this.ui=c.createGain();
+      for(const bus of [this.combat,this.ui]){
+        bus.gain.value=0;
+        bus.connect(this.score.getLimiter(c));
+      }
+    }
+    const audible=this.enabled && !document.hidden;
+    this.combat.gain.setTargetAtTime(audible?level("volume")*.86:0,c.currentTime,.012);
+    this.ui.gain.setTargetAtTime(audible?level("interfaceVolume")*.82:0,c.currentTime,.012);
+    if(!audible)this.score.hide(c);
+  }
 
   unlock() {
     if (!this.ctx) {
@@ -73,6 +103,7 @@ export class Sound {
 
   use(t: Theme) {
     this.theme = t;
+    this.updateMix();
     this.bank.clear();
     const generation = ++this.generation;
     if (!this.ctx || !this.enabled || !t?.audio) return;
@@ -200,9 +231,13 @@ export class Sound {
     src.stop(start + dur + 0.02);
   }
 
-  play(s: string, pitch = 1) {
+  play(s: string, pitch = 1, x=0) {
     const c = this.ctx;
-    if (!c || !this.enabled) return;
+    if (!c || !this.enabled || document.hidden) return;
+    const ui=rewards.has(s);
+    const alert=alerts.has(s);
+    if(level(ui?"interfaceVolume":"volume")<=0)return;
+    if(!this.combat || !this.ui)this.updateMix();
     const now = c.currentTime;
     const cooldown = CHANNEL_COOLDOWNS[s];
     if (cooldown !== undefined) {
@@ -210,19 +245,18 @@ export class Sound {
       if (now - prev < cooldown) return;
       this.channelLast.set(s, now);
     }
-    if (["coin", "impact", "kill"].includes(s)) {
-      if (now - this.last < 0.051) return;
-      this.last = now;
-    }
-    if (this.activeVoices >= 14 && LOW_PRIORITY_SFX.has(s)) return;
-    if (this.activeVoices >= 20) return;
-
-    const sfxVol = Math.min(0.85, Math.max(0, level("volume")));
-    if (sfxVol <= 0.001) return;
-
-    const master = c.createGain();
-    master.gain.value = sfxVol;
-    master.connect(this.score.getLimiter(c));
+    if (this.activeVoices >= 10 && LOW_PRIORITY_SFX.has(s)) return;
+    if (this.activeVoices >= (alert?22:17)) return;
+    if(alert && s!=="hurt")this.score.duckForAlert(c);
+    const master=c.createGain();
+    master.gain.value=LOW_PRIORITY_SFX.has(s)?1/(1+.085*this.activeVoices):alert?.88:1;
+    const dest=ui?this.ui!:this.combat!;
+    if(!ui && x && c.createStereoPanner){
+      const pan=c.createStereoPanner();
+      pan.pan.value=Math.max(-.63,Math.min(.63,x/430));
+      master.connect(pan).connect(dest);
+    }else master.connect(dest);
+    const wobble=LOW_PRIORITY_SFX.has(s)?[1,.973,1.028,.986,1.016][this.variation++%5]:1;
 
     const buf = this.bank.get(s);
     if (buf) {
@@ -231,6 +265,7 @@ export class Sound {
       gain.connect(master);
       const src = c.createBufferSource();
       src.buffer = buf;
+      src.playbackRate.value=wobble;
       src.connect(gain);
       src.start(now);
       this.trackVoice(c, buf.duration);
@@ -241,7 +276,73 @@ export class Sound {
     const wave = this.theme?.audio?.wave ?? "triangle";
     const base = normalizeRoot(hz, 196, 330);
 
-    // Rich V9 musical & tactile SFX
+    const f=base*wobble;
+    const hit=(low:number,high:number,len:number,amp:number,delay=0,type:OscillatorType="sine")=>
+      this.tone(c,master,type,low,high,now+delay,len,amp,.003);
+    const air=(from:number,to:number,len:number,amp:number,delay=0)=>
+      this.noiseBurst(c,master,now+delay,len,"bandpass",from,to,1.25,amp,.002);
+    const finish=(d:number)=>this.trackVoice(c,d);
+    switch(s){
+      case "shot":
+        hit(f*1.58,f*.53,.105,.057,0,wave==="sawtooth"?"triangle":wave);
+        air(2700,680,.066,.087);
+        hit(f*2.25,f*1.09,.09,.014,.011);
+        return finish(.11);
+      case "allyGuard":
+      case "allyTank": {
+        const heavy = s==="allyTank";
+        const shape = soldiersOf(this.theme?.id)[heavy?1:0].shape;
+        if(shape==="ink"){
+          const m=heavy?.55:1;
+          air(620*m,3150*m,.09,.13);
+          air(2200*m,380*m,.16,.15,.04);
+          hit(360*m,110*m,.095,.053,.049);
+          return finish(.22);
+        }
+        if(shape==="beam"){
+          hit(f*3.6,f*.59,.14,.052);
+          hit(f*2.4,f*.42,.12,.026,.01);
+          return finish(.16);
+        }
+        if(shape==="orb"){
+          hit(f*.55,f*1.35,.18,.078);
+          hit(f*.85,48,.32,.12,.055);
+          air(940,165,.31,.16,.035);
+          return finish(.39);
+        }
+        if(heavy){
+          hit(158,43,.38,.165);air(1700,185,.3,.26);
+          hit(84,55,.31,.089,.041);air(870,390,.12,.11,.13);
+          return finish(.39);
+        }
+        air(4100,680,.135,.126);
+        hit(635*wobble,168,.075,.032,.012,"triangle");
+        return finish(.15);
+      }
+      case "impact":case "critical":case "kill":{
+        const crit=s==="critical",dead=s==="kill";
+        hit(f*(crit?1.7:.94),dead?46:70,dead?.2:.12,crit?.12:.073);
+        air(crit?3400:1450,dead?130:420,dead?.19:.085,crit?.22:.14);
+        if(crit)hit(f*3.01,f*2.94,.235,.036,.012);
+        if(dead)air(660,130,.16,.12,.035);
+        return finish(crit?.26:dead?.22:.13);
+      }
+      case "coin":case "upgrade":case "fortify":{
+        const small=s==="coin",root=small?f*2.25*Math.min(1.5,pitch):f;
+        const notes=small?[1,1.5]:s==="fortify"?[.75,1,1.5]:[1,1.25,1.5];
+        notes.forEach((n,i)=>hit(root*n,root*n*.998,small?.14:.36,small?.027:.058,i*(small?.035:.066)));
+        if(!small)air(1200,300,.18,.07);
+        return finish(small?.18:.5);
+      }
+      case "hurt":case "breakArmor":
+        air(2250,210,.22,.18);hit(174,52,.24,.135);
+        hit(s==="hurt"?115:745,s==="hurt"?72:690,.22,.041,.035,"triangle");
+        return finish(.27);
+      case "burst":case "nova":case "resonance":
+        air(250,2900,.42,.24);hit(183,42,.51,.165);
+        hit(f*.75,f*1.5,.55,.067,.055);hit(f*1.125,f*2.25,.52,.085,.075);
+        return finish(.63);
+    }
     if (s === "star") {
       // Accepts star index (1, 2, 3) OR pitch multiplier.
       const mult =
@@ -438,28 +539,18 @@ export class Sound {
       return;
     }
 
-    // Legacy V1–V8 SFX table (100% preserved)
+    // Remaining theme-pitched cues.
     const gain = c.createGain();
     gain.connect(master);
     const notes: Record<string, number[]> = {
-      resonance: [1, 4, 0.66, 0.095],
       link: [1.3, 3.2, 0.32, 0.065],
       echo: [2.5, 0.65, 0.54, 0.09],
       arc: [2.2, 1.2, 0.1, 0.034],
       boss: [1.5, 0.18, 0.95, 0.16],
       draft: [1, 3, 0.62, 0.1],
       warning: [2, 0.4, 0.5, 0.1],
-      breakArmor: [0.7, 0.08, 0.42, 0.12],
-      nova: [0.18, 3, 0.6, 0.1],
-      shot: [1.8, 0.48, 0.14, 0.064],
-      impact: [0.7, 0.2, 0.07, 0.08],
       hostile: [0.6, 1.1, 0.25, 0.056],
-      kill: [0.82, 0.12, 0.2, 0.07],
-      coin: [3, 4, 0.115, 0.034],
       wave: [1, 2, 0.56, 0.06],
-      burst: [2, 0.13, 0.65, 0.13],
-      hurt: [0.6, 0.2, 0.24, 0.14],
-      upgrade: [1.5, 3, 0.31, 0.083],
       interrupt: [3.4, 0.55, 0.34, 0.13],
       overcharge: [1.2, 3.6, 0.58, 0.11],
       fever: [1, 2, 0.55, 0.11],
@@ -476,7 +567,7 @@ export class Sound {
     osc.type =
       s === "shieldAura" || s === "interest"
         ? "sine"
-        : s === "hurt" || s === "impact" || s === "fireBurst"
+        : s === "fireBurst"
           ? "triangle"
           : wave;
     osc.frequency.setValueAtTime(hz * n[0] * pitch, now);

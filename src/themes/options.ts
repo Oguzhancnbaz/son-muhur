@@ -14,6 +14,8 @@ export const settings = {
   aura: 0,
   volume: 55,
   music: 40,
+  ambience: 35,
+  interfaceVolume: 48,
 };
 export type Option = keyof typeof settings;
 export const looks: Partial<Record<Option, string[]>> = {

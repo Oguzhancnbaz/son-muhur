@@ -39,6 +39,19 @@ try {
     });
   await act("settings");
   await heard("menu");
+  await p.waitForFunction(()=>window.master.value>0.1);
+  await p.locator('#layer [data-act="sound"]').click();
+  await p.waitForFunction(()=>window.master.value<0.0001);
+  await p.locator('#layer [data-act="sound"]').click();
+  await p.waitForFunction(()=>window.master.value>0.1);
+  assert(Math.abs(await p.evaluate(()=>window.played.at(-1).seconds)-30)<.1);
+  for(const channel of ["volume","ambience","interfaceVolume"]){
+    const control=p.locator("[data-range="+channel+"]");
+    await control.press("Home");
+    await control.press("ArrowRight");
+    assert.equal(await control.inputValue(),"1");
+    await control.press("End");
+  }
   const cues = await p.evaluate(async () => {
     const c = new OfflineAudioContext(2, 44100, 44100);
     return Promise.all(
@@ -59,7 +72,7 @@ try {
   await p.waitForFunction(() => window.master.value < 0.0001);
   await slider.press("End");
   await p.waitForFunction(() => window.master.value > 0.9);
-  for (const name of ["town", "loss", "dungeon", "battle", "boss"]) {
+  for (const name of ["journey", "town", "loss", "dungeon", "battle", "boss"]) {
     await pick(name);
     await heard(name);
   }

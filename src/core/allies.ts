@@ -68,6 +68,7 @@ export function patrol(g: Game, dt: number) {
       shot.target = enemy.id;
       shot.bounce = 0;
       shot.source = a.kind ? "allyTank" : "allyGuard";
+      g.signal(a.kind ? "allyTank" : "allyGuard",shot);
       a.cooldown = t.interval * troopShot(g, a.kind, shot, enemy);
     }
   }

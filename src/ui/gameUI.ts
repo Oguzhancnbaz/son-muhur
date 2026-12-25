@@ -202,6 +202,8 @@ function applyEnvelopeToRuntime(env: StoredEnvelope) {
   prefs.heat = Math.min(save.maxHeat, Math.max(0, Number(prefs.heat) || 0));
   if (env.options && typeof env.options === "object") {
     Object.assign(opt, env.options);
+    if(!("ambience" in env.options))opt.ambience=Math.min(35,opt.music);
+    if(!("interfaceVolume" in env.options))opt.interfaceVolume=Math.min(48,opt.volume);
   }
   checkpoints = {
     standard: env.checkpoints?.standard ? structuredClone(env.checkpoints.standard) : null,
@@ -341,7 +343,9 @@ function ranges() {
     density: "Parçacıklar",
     flash: "Vuruş parlaması",
     shake: "Sarsıntı",
-    volume: "Efekt sesi",
+    volume: "Savaş efektleri",
+    interfaceVolume: "Arayüz ve ödüller",
+    ambience: "Ortam sesi",
     music: "Müzik",
   })
     .map(
@@ -1646,7 +1650,7 @@ function panel(id: string) {
   }
   if (id === "settings") {
     body = [
-      ["sound", "Ses efektleri", prefs.sound],
+      ["sound", "Tüm sesler", prefs.sound],
       ["comfort", "Göz konforu", opt.comfort],
       ["numbers", "Hasar sayıları", opt.numbers],
     ]
@@ -1663,7 +1667,7 @@ function panel(id: string) {
     body = '<label class="music-select">Müzik seçimi<select id="musicPick">' +
       Object.entries(choices).map(([id,title]) =>
         '<option value="'+id+'"'+(prefs.track===id?' selected':'')+'>'+title+'</option>'
-      ).join("") + '</select></label><div class="score-credit">A Heroic Journey · Cattus</div>' + btn("quality","Grafik kalitesi · "+["Otomatik","Ekonomik","Yüksek"][opt.quality],"","row") + ranges() + body;
+      ).join("") + '</select></label><div class="score-credit">Eşik · Son Mühür / A Heroic Journey · Cattus</div>' + btn("quality","Grafik kalitesi · "+["Otomatik","Ekonomik","Yüksek"][opt.quality],"","row") + ranges() + body;
     const tools =
       btn("debug", "Performans göstergesi<span>" + (debug ? "Açık" : "Kapalı") + "</span>", "", "row") +
       btn("dev", "Önizleme / Dev Unlock<span>" + (dev ? "Açık" : "Kapalı") + "</span>", "", "row");
@@ -2523,6 +2527,10 @@ g.signal = (s, b, n, crit) => {
     (s === "kill" && b?.kind === "boss")
   )
     queueMicrotask(snapshot);
+  if(s==="allyGuard"||s==="allyTank"){
+    sound.play(s,1,b?.x);
+    return;
+  }
   fx.event(g, s, b, n, crit);
   const pitch =
     s === "kill" || s === "coin"
@@ -2530,7 +2538,7 @@ g.signal = (s, b, n, crit) => {
           Math.min(5, Math.floor(g.streak / 3))
         ]
       : 1;
-  if (s !== "end" || prefs.track !== "auto" || !opt.music) sound.play(s, s==="boss" ? (g.wave===20?.68:.84+.04*(g.bossIndex%6)) : pitch);
+  if (s !== "end" || prefs.track !== "auto" || !opt.music) sound.play(s==="impact" && crit ? "critical" : s, s==="boss" ? (g.wave===20?.68:.84+.04*(g.bossIndex%6)) : pitch,b?.x);
   if (s === "fever")
     toast("🔥 TAŞKINLIK! +%55 hız · +%35 hasar · 2× altın");
   if (s === "jackpot")
@@ -2686,6 +2694,11 @@ async function main() {
     const k = input.dataset.range;
     (opt as any)[k] = Number(input.value);
     input.nextElementSibling!.textContent = input.value + "%";
+    if(k==="volume"||k==="interfaceVolume"){
+      sound.unlock();
+      sound.updateMix();
+      sound.play(k==="volume"?"shot":"uiClick");
+    }
     visual();
     store();
   });
@@ -2770,7 +2783,8 @@ async function main() {
     if (e.key.toLowerCase() === "p") panel("pause");
   });
   document.addEventListener("visibilitychange", () => {
-    if (document.hidden) { if(sound.ctx) sound.score.hide(sound.ctx); snapshot(); }
+    sound.updateMix();
+    if (document.hidden) snapshot();
     if (
       document.hidden &&
       !g.offers.length && !isChoice(modal) &&
@@ -2832,7 +2846,7 @@ async function main() {
       const boss=g.boss;
       const syncPhase = worldMap ? "map" : g.phase;
       const syncBiome = g.mode === 6 ? g.activeBiome : g.mode === 1 && g.activeBiome && g.phase !== "menu" && !worldMap ? g.activeBiome : worldMap ? (getRealm(masteryRealm)?.biomeKey ?? "obsidian") : undefined;
-      sound.score.sync(sound.ctx,prefs.track,syncPhase,g.wave,!!boss,g.mobs.active.length,paused || document.hidden,boss?.bossPhase??0,g.fever>0,syncBiome,boss?.v9BossId==="rb_final_seal"||boss?.v9BossId==="sb_eternal_architect");
+      sound.score.sync(sound.ctx,prefs.track,syncPhase,g.wave,!!boss,g.mobs.active.length,paused || document.hidden || !sound.enabled,boss?.bossPhase??0,g.fever>0,syncBiome,boss?.v9BossId==="rb_final_seal"||boss?.v9BossId==="sb_eternal_architect");
     }
     adapt(dt,paused||document.hidden||g.phase==="menu");
     moveCamera(dt);
